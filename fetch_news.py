@@ -1,6 +1,7 @@
 import feedparser
 import json
 import os
+import re
 import time
 import calendar
 from datetime import datetime, timezone, timedelta
@@ -59,6 +60,27 @@ def parse_entry_date(entry, now):
         return datetime.fromtimestamp(ts, tz=timezone.utc)
     return now
 
+def extract_image(entry):
+    if entry.get("media_content"):
+        for m in entry["media_content"]:
+            url = m.get("url", "")
+            if url:
+                return url
+    if entry.get("media_thumbnail"):
+        for m in entry["media_thumbnail"]:
+            url = m.get("url", "")
+            if url:
+                return url
+    if entry.get("enclosures"):
+        for enc in entry["enclosures"]:
+            if enc.get("type", "").startswith("image") and enc.get("href"):
+                return enc["href"]
+    for field in [entry.get("summary", ""), str(entry.get("content", ""))]:
+        match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', field)
+        if match:
+            return match.group(1)
+    return ""
+
 def load_existing_recent_articles(now):
     existing = []
     if not os.path.exists("news.json"):
@@ -100,12 +122,14 @@ def get_raw_news(now):
                 if not is_within_days(pub_dt, now):
                     continue
                 seen_links.add(link)
+                clean_summary = re.sub(r'<[^>]+>', '', entry.get("summary", ""))[:250].strip()
                 articles.append({
                     "source": source,
                     "title": entry.get("title", ""),
-                    "summary": entry.get("summary", "")[:250],
+                    "summary": clean_summary,
                     "link": link,
-                    "date": pub_dt.strftime("%d.%m.%Y %H:%M")
+                    "date": pub_dt.strftime("%d.%m.%Y %H:%M"),
+                    "image": extract_image(entry)
                 })
         except Exception as e:
             print(f"Viga voo lugemisel {url}: {e}")
@@ -114,6 +138,8 @@ def get_raw_news(now):
         link = old_item.get("link", "").strip()
         if link and link not in seen_links:
             seen_links.add(link)
+            if "image" not in old_item:
+                old_item["image"] = ""
             articles.append(old_item)
 
     return articles
@@ -125,7 +151,7 @@ def categorize_news(articles):
         "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
         "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
     }
-    schema["Eesti uudised"]["Poliitika"] = [{"title": "...", "summary": "...", "source": "...", "link": "...", "date": "04.12.2026 14:30"}]
+    schema["Eesti uudised"]["Poliitika"] = [{"title": "...", "summary": "...", "source": "...", "link": "...", "date": "04.12.2026 14:30", "image": "https://..."}]
 
     instructions = [
         f"Sorteeri allolevad viimase {DAYS_LIMIT} päeva uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
@@ -134,7 +160,7 @@ def categorize_news(articles):
         "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 25 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
         "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 25 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
         "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
-        "4. Eemalda duplikaadid mõlema rühma sees, järjesta uudised uuemast vanemani ja säilita iga uudise algne 'date' väärtus. Kirjuta igale uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
+        "4. Eemalda duplikaadid mõlema rühma sees, järjesta uudised uuemast vanemani ning säilita muutumatuna iga uudise algne 'date' ja 'image' väärtus. Kirjuta igale uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
         "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
         "Uudised: " + json.dumps(articles, ensure_ascii=False)
     ]
