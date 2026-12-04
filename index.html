@@ -123,6 +123,10 @@
             text-transform: uppercase;
             letter-spacing: 0.5px;
             margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 6px;
         }
         .news-number { color: var(--accent); font-weight: 700; margin-right: 6px; }
         .news-title { margin: 0 0 8px 0; font-size: 1.15rem; line-height: 1.35; }
@@ -196,7 +200,7 @@
             const response = await fetch('news.json?t=' + new Date().getTime());
             const data = await response.json();
             
-            document.getElementById('updated-time').textContent = 'Uuendatud: ' + data.updated_at;
+            document.getElementById('updated-time').textContent = 'Viimase 3 päeva uudised · Uuendatud: ' + data.updated_at;
             regionsData = data.regions || {};
             renderHome();
         } catch (err) {
@@ -233,18 +237,21 @@
     }
 
     function openCategory(region, category) {
-        const articles = ((regionsData[region] || {})[category] || []).slice(0, 10);
+        const articles = ((regionsData[region] || {})[category] || []).slice(0, 25);
         document.getElementById('selected-category-title').textContent = `${region} — ${category}`;
         
         const list = document.getElementById('news-list');
         if (articles.length === 0) {
-            list.innerHTML = '<p>Selles valdkonnas täna olulisi uudiseid ei leitud.</p>';
+            list.innerHTML = '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
         } else {
             list.innerHTML = articles.map((item, idx) => `
                 <article class="news-card">
                     <div class="news-meta">
-                        <span class="news-number">#${idx + 1}</span>
-                        <span>${item.source}</span>
+                        <div>
+                            <span class="news-number">#${idx + 1}</span>
+                            <span>${item.source}</span>
+                        </div>
+                        ${item.date ? `<span>${item.date}</span>` : ''}
                     </div>
                     <h3 class="news-title">
                         <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
