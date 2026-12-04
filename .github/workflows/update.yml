@@ -2,7 +2,8 @@ name: Uuenda uudiseid
 
 on:
   schedule:
-    - cron: '30 5 * * *'
+    # Eesti aja järgi talvel 08:00, 12:00 ja 16:00 (suvel 09:00, 13:00 ja 17:00)
+    - cron: '0 6,10,14 * * *'
   workflow_dispatch:
 
 permissions:
