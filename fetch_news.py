@@ -4,6 +4,7 @@ import os
 import re
 import time
 import calendar
+import urllib.request
 from datetime import datetime, timezone, timedelta
 from google import genai
 
@@ -85,6 +86,34 @@ def extract_image(entry):
         match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', field)
         if match:
             return match.group(1)
+    return ""
+
+def fetch_og_image(url):
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; NewsAggregator/1.0)"}
+        )
+        with urllib.request.urlopen(req, timeout=5) as resp:
+            html = resp.read(35000).decode("utf-8", errors="ignore")
+        match = re.search(
+            r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+            html,
+            re.IGNORECASE
+        )
+        if not match:
+            match = re.search(
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']og:image["\']',
+                html,
+                re.IGNORECASE
+            )
+        if match:
+            img_url = match.group(1).strip()
+            if img_url.startswith("//"):
+                img_url = "https:" + img_url
+            return img_url
+    except Exception:
+        pass
     return ""
 
 def load_existing_recent_articles(now):
@@ -208,13 +237,17 @@ def categorize_news(articles):
                         for entry in src_region.get(cat_name, []):
                             orig = lookup.get(entry.get("id"))
                             if orig:
+                                img = orig.get("image", "")
+                                if not img:
+                                    img = fetch_og_image(orig["link"])
+                                    orig["image"] = img
                                 final_regions[region_name][cat_name].append({
                                     "title": orig["title"],
                                     "summary": entry.get("summary") or orig["summary"],
                                     "source": orig["source"],
                                     "link": orig["link"],
                                     "date": orig["date"],
-                                    "image": orig["image"]
+                                    "image": img
                                 })
                 return final_regions
             except Exception as e:
