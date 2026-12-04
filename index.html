@@ -80,7 +80,7 @@
             border-color: var(--accent);
             background: var(--hover);
         }
-        .category-title { font-size: 1.25rem; font-weight: 600; }
+        .category-title { font-size: 1.15rem; font-weight: 600; }
         .category-count {
             background: var(--bg);
             color: var(--accent);
@@ -149,18 +149,30 @@
 </section>
 
 <script>
-    const REGION_ORDER = [
-        "Eesti uudised",
-        "Tartu uudised"
-    ];
-    const CATEGORY_ORDER = [
-        "Poliitika",
-        "Majandus",
-        "Tehnoloogia",
-        "Kaitsetööstus",
-        "Sport",
-        "Varia"
-    ];
+    const REGION_CATEGORIES = {
+        "Eesti uudised": [
+            "Poliitika",
+            "Majandus",
+            "Tehnoloogia",
+            "Teadus & tehnika",
+            "Kaitsetööstus",
+            "Välispoliitika",
+            "Kultuur",
+            "Sport",
+            "Varia"
+        ],
+        "Tartu uudised": [
+            "Poliitika",
+            "Majandus",
+            "Tehnoloogia",
+            "Kaitsetööstus",
+            "Haridus",
+            "Kultuur",
+            "Liiklus",
+            "Sport",
+            "Varia"
+        ]
+    };
     let regionsData = {};
 
     async function init() {
@@ -179,9 +191,10 @@
 
     function renderHome() {
         const home = document.getElementById('home-view');
-        home.innerHTML = REGION_ORDER.map(region => {
+        home.innerHTML = Object.keys(REGION_CATEGORIES).map(region => {
             const catMap = regionsData[region] || {};
-            const cardsHtml = CATEGORY_ORDER.map(cat => {
+            const categories = REGION_CATEGORIES[region];
+            const cardsHtml = categories.map(cat => {
                 const count = (catMap[cat] || []).length;
                 return `
                     <button class="category-card" onclick="openCategory('${region}', '${cat}')">
