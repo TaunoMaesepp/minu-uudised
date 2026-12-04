@@ -64,57 +64,24 @@ def get_raw_news():
 def categorize_news(articles):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     
-    prompt = f'''
-Siin on nimekiri viimastest Eesti ja Tartu uudistest:
-{json.dumps(articles, ensure_ascii=False)}
+    schema = {
+        "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
+        "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
+    }
+    schema["Eesti uudised"]["Poliitika"] = [{"title": "...", "summary": "...", "source": "...", "link": "..."}]
 
-Sinu ülesanne on sorteerida uudised kahte suurde rühma: "Eesti uudised" ja "Tartu uudised", järgmistesse valdkondadesse:
-- "Eesti uudised" valdkonnad: {", ".join(ESTONIA_CATEGORIES)}
-- "Tartu uudised" valdkonnad: {", ".join(TARTU_CATEGORIES)}
-
-Reeglid:
-1. "Eesti uudised" alla vali üleriigilised ja olulisemad päevauudised (kuni 10 uudist igasse valdkonda).
-   - "Teadus" alla pane teadusuuringud, teaduspõhised avastused, kosmos, tehnoloogia ja innovatsioon.
-   - "Välismaailm" alla pane rahvusvahelised sündmused, välispoliitika, EL-i, NATO ja maailma olulised uudised.
-   - "Kultuur" alla pane teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised.
-   - "Meelelahutus" alla pane seltskonna-, tele-, meelelahutus- ja elustiiliuudised (väldi labast klikimeediat).
-   - "Varia" alla pane olulised ühiskonna-, sisejulgeoleku-, keskkonna- ja elulised uudised, mis ei sobi teistesse kategooriatesse.
-2. "Tartu uudised" alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised (kuni 10 uudist igasse valdkonda).
-   - "Teadus" alla pane Tartu teadlaste avastused, teadusprojektid ja teadusasutuste uudised.
-   - "Haridus" alla pane Tartu Ülikooli, Eesti Maaülikooli, Tartu koolide, lasteaedade ja õppetööga seotud uudised.
-   - "Kultuur" alla pane Vanemuise, Tartu muuseumide, näituste, kirjandus- ja kultuurielu uudised.
-   - "Meelelahutus" alla pane Tartu kontsertide, festivalide, vaba aja veetmise ja seltskonnaelu uudised.
-   - "Liiklus" alla pane Tartu ja Tartumaa teetööd, ühistransport, liikluskorralduse muudatused, kergliiklusteed ja liiklusõnnetused.
-   - "Varia" alla pane muud Tartuga seotud olulised kohalikud uudised.
-3. Kui mõnes valdkonnas (eriti Tartu uudiste all) on vähem asjakohaseid uudiseid, pane ainult need, mis tõesti olemas on – ära lisa täitematerjali.
-4. Eemalda duplikaadid mõlema rühma sees: kui mitu portaali kirjutab samast sündmusest, vali kõige sisukam versioon.
-5. Kirjuta igale uudisele 1-2 lauseline selge ja neutraalne kokkuvõte eesti keeles.
-6. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul:
-{{
-  "Eesti uudised": {{
-    "Poliitika": [{{"title": "...", "summary": "...", "source": "...", "link": "..."}}],
-    "Majandus": [],
-    "Teadus": [],
-    "Kaitsetööstus": [],
-    "Välismaailm": [],
-    "Kultuur": [],
-    "Sport": [],
-    "Meelelahutus": [],
-    "Varia": []
-  }},
-  "Tartu uudised": {{
-    "Poliitika": [],
-    "Majandus": [],
-    "Teadus": [],
-    "Haridus": [],
-    "Kultuur": [],
-    "Sport": [],
-    "Meelelahutus": [],
-    "Varia": [],
-    "Liiklus": []
-  }}
-}}
-'''
+    instructions = [
+        "Sorteeri allolevad uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
+        f"Eesti uudised valdkonnad: {', '.join(ESTONIA_CATEGORIES)}.",
+        f"Tartu uudised valdkonnad: {', '.join(TARTU_CATEGORIES)}.",
+        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 10 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
+        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised (kuni 10 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
+        "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
+        "4. Eemalda duplikaadid mõlema rühma sees ja kirjuta igale uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
+        "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
+        "Uudised: " + json.dumps(articles, ensure_ascii=False)
+    ]
+    prompt = "\n".join(instructions)
 
     for attempt in range(3):
         try:
@@ -122,4 +89,26 @@ Reeglid:
                 model="gemini-3.5-flash-lite",
                 contents=prompt,
             )
-            text =
+            text = response.text.strip()
+            if text.startswith("```"):
+                lines = text.splitlines()
+                text = "\n".join(lines[1:-1]).strip()
+            return json.loads(text)
+        except Exception as e:
+            if attempt < 2:
+                print(f"Ajutine tõrge ({e}), proovin 10 sekundi pärast uuesti...")
+                time.sleep(10)
+            else:
+                raise
+
+if __name__ == "__main__":
+    raw = get_raw_news()
+    categorized = categorize_news(raw)
+    
+    output = {
+        "updated_at": datetime.now().strftime("%d.%m.%Y %H:%M"),
+        "regions": categorized
+    }
+    
+    with open("news.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
