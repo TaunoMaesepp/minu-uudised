@@ -8,10 +8,13 @@
         :root {
             --bg: #0f172a;
             --card-bg: #1e293b;
+            --card-older-bg: #131b2e;
             --text: #f1f5f9;
+            --text-older: #cbd5e1;
             --muted: #94a3b8;
             --accent: #38bdf8;
             --border: #334155;
+            --border-older: #232e42;
 
             /* Pehmemad pastelsed teemavärvid (ühtsed nii Eesti kui Tartu plokkides) */
             --cat-poliitika: #2a4d6e;
@@ -110,13 +113,48 @@
         }
         .back-btn:hover { border-color: var(--accent); }
         .view-title { margin: 0; font-size: 1.35rem; color: var(--accent); }
+
+        /* Tänased uudised (põhivärvid) */
         .news-card {
             background: var(--card-bg);
             border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
             border-radius: 10px;
             padding: 18px;
             margin-bottom: 14px;
         }
+
+        /* Varasemate päevade uudised (eristuv tumedam/summutatud stiil) */
+        .news-card.older-news {
+            background: var(--card-older-bg);
+            border: 1px solid var(--border-older);
+            border-left: 4px solid #475569;
+            color: var(--text-older);
+        }
+        .news-card.older-news .news-number {
+            color: var(--muted);
+        }
+        .news-card.older-news .news-title a {
+            color: var(--text-older);
+        }
+        .news-card.older-news .news-title a:hover {
+            color: var(--accent);
+        }
+        .news-card.older-news .news-summary {
+            opacity: 0.78;
+        }
+
+        .badge-today {
+            background: rgba(56, 189, 248, 0.18);
+            color: var(--accent);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            padding: 1px 7px;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            margin-right: 6px;
+        }
+
         .news-meta {
             font-size: 0.8rem;
             color: var(--muted);
@@ -125,6 +163,7 @@
             margin-bottom: 6px;
             display: flex;
             justify-content: space-between;
+            align-items: center;
             flex-wrap: wrap;
             gap: 6px;
         }
@@ -194,8 +233,18 @@
     };
 
     let regionsData = {};
+    let todayDatePrefix = "";
+
+    function getTodayPrefix() {
+        const now = new Date();
+        const dd = String(now.getDate()).padStart(2, '0');
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const yyyy = now.getFullYear();
+        return `${dd}.${mm}.${yyyy}`;
+    }
 
     async function init() {
+        todayDatePrefix = getTodayPrefix();
         try {
             const response = await fetch('news.json?t=' + new Date().getTime());
             const data = await response.json();
@@ -244,21 +293,30 @@
         if (articles.length === 0) {
             list.innerHTML = '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
         } else {
-            list.innerHTML = articles.map((item, idx) => `
-                <article class="news-card">
-                    <div class="news-meta">
-                        <div>
-                            <span class="news-number">#${idx + 1}</span>
-                            <span>${item.source}</span>
+            list.innerHTML = articles.map((item, idx) => {
+                const isToday = !item.date || item.date.startsWith(todayDatePrefix);
+                const cardClass = isToday ? 'news-card' : 'news-card older-news';
+                const todayBadge = isToday ? '<span class="badge-today">Täna</span>' : '';
+
+                return `
+                    <article class="${cardClass}">
+                        <div class="news-meta">
+                            <div>
+                                <span class="news-number">#${idx + 1}</span>
+                                <span>${item.source}</span>
+                            </div>
+                            <div>
+                                ${todayBadge}
+                                ${item.date ? `<span>${item.date}</span>` : ''}
+                            </div>
                         </div>
-                        ${item.date ? `<span>${item.date}</span>` : ''}
-                    </div>
-                    <h3 class="news-title">
-                        <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
-                    </h3>
-                    <p class="news-summary">${item.summary}</p>
-                </article>
-            `).join('');
+                        <h3 class="news-title">
+                            <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
+                        </h3>
+                        <p class="news-summary">${item.summary}</p>
+                    </article>
+                `;
+            }).join('');
         }
 
         document.getElementById('home-view').classList.add('hidden');
