@@ -10,6 +10,7 @@ RSS_URLS = [
     "https://sport.err.ee/rss",
     "https://kultuur.err.ee/rss",
     "https://novaator.err.ee/rss",
+    "https://menu.err.ee/rss",
     "https://www.err.ee/rss/kategooria/valismaa",
     "https://www.err.ee/rss/kategooria/tartu",
     "https://www.postimees.ee/rss",
@@ -22,25 +23,25 @@ RSS_URLS = [
 ESTONIA_CATEGORIES = [
     "Poliitika",
     "Majandus",
-    "Tehnoloogia",
-    "Teadus & tehnika",
+    "Teadus",
     "Kaitsetööstus",
-    "Välispoliitika",
+    "Välismaailm",
     "Kultuur",
     "Sport",
+    "Meelelahutus",
     "Varia"
 ]
 
 TARTU_CATEGORIES = [
     "Poliitika",
     "Majandus",
-    "Tehnoloogia",
-    "Kaitsetööstus",
+    "Teadus",
     "Haridus",
     "Kultuur",
-    "Liiklus",
     "Sport",
-    "Varia"
+    "Meelelahutus",
+    "Varia",
+    "Liiklus"
 ]
 
 def get_raw_news():
@@ -73,70 +74,11 @@ def categorize_news(articles):
 
     Reeglid:
     1. "Eesti uudised" alla vali üleriigilised ja olulisemad päevauudised (kuni 10 uudist igasse valdkonda).
-       - "Välispoliitika" alla pane rahvusvahelised suhted, EL-i, NATO ja maailmapoliitika olulised uudised.
-       - "Teadus & tehnika" alla pane teadusuuringud, kosmos, inseneeria, teaduspõhised avastused ja uued tehnoloogiad.
-       - "Kultuur" alla pane teatri-, muusika-, kirjandus-, filmi- ja kunstiuudised.
+       - "Teadus" alla pane teadusuuringud, teaduspõhised avastused, kosmos, tehnoloogia ja innovatsioon.
+       - "Välismaailm" alla pane rahvusvahelised sündmused, välispoliitika, EL-i, NATO ja maailma olulised uudised.
+       - "Kultuur" alla pane teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised.
+       - "Meelelahutus" alla pane seltskonna-, tele-, meelelahutus- ja elustiiliuudised (väldi labast klikimeediat).
+       - "Varia" alla pane olulised ühiskonna-, sisejulgeoleku-, keskkonna- ja elulised uudised, mis ei sobi teistesse kategooriatesse.
     2. "Tartu uudised" alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised (kuni 10 uudist igasse valdkonda).
-       - "Haridus" alla pane Tartu Ülikooli, Eesti Maaülikooli, Tartu koolide, lasteaedade ja hariduselu uudised.
-       - "Kultuur" alla pane Vanemuise, Tartu muuseumide, kontsertide, festivalide ja kohaliku kultuurielu uudised.
-       - "Liiklus" alla pane Tartu ja Tartumaa teetööd, ühistransport, liikluskorralduse muudatused, kergliiklusteed ja liiklusõnnetused.
-    3. Kui mõnes valdkonnas (eriti Tartu uudiste all) on vähem asjakohaseid uudiseid, pane ainult need, mis tõesti olemas on – ära lisa täitematerjali.
-    4. Eemalda duplikaadid mõlema rühma sees: kui mitu portaali kirjutab samast sündmusest, vali kõige sisukam versioon.
-    5. Kirjuta igale uudisele 1-2 lauseline selge ja neutraalne kokkuvõte eesti keeles.
-    6. Tagasta ainult puhas JSON-objekt (ilma markdowni ```json märgenditeta) täpselt sellisel kujul:
-       {{
-         "Eesti uudised": {{
-           "Poliitika": [{{"title": "...", "summary": "...", "source": "...", "link": "..."}}],
-           "Majandus": [],
-           "Tehnoloogia": [],
-           "Teadus & tehnika": [],
-           "Kaitsetööstus": [],
-           "Välispoliitika": [],
-           "Kultuur": [],
-           "Sport": [],
-           "Varia": []
-         }},
-         "Tartu uudised": {{
-           "Poliitika": [],
-           "Majandus": [],
-           "Tehnoloogia": [],
-           "Kaitsetööstus": [],
-           "Haridus": [],
-           "Kultuur": [],
-           "Liiklus": [],
-           "Sport": [],
-           "Varia": []
-         }}
-       }}
-    """
-
-    for attempt in range(3):
-        try:
-            response = client.models.generate_content(
-                model="gemini-3.5-flash-lite",
-                contents=prompt,
-            )
-            text = response.text.strip()
-            if text.startswith("```json"):
-                text = text[7:-3].strip()
-            elif text.startswith("```"):
-                text = text[3:-3].strip()
-            return json.loads(text)
-        except Exception as e:
-            if attempt < 2:
-                print(f"Ajutine tõrge ({e}), proovin 10 sekundi pärast uuesti...")
-                time.sleep(10)
-            else:
-                raise
-
-if __name__ == "__main__":
-    raw = get_raw_news()
-    categorized = categorize_news(raw)
-    
-    output = {
-        "updated_at": datetime.now().strftime("%d.%m.%Y %H:%M"),
-        "regions": categorized
-    }
-    
-    with open("news.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+       - "Teadus" alla pane Tartu teadlaste avastused, teadusprojektid ja teadusasutuste uudised.
+       - "Haridus" alla pane Tartu Ülikooli, Eesti Maaülikooli, Tartu koolide, lasteaedade
