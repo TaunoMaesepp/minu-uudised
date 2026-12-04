@@ -15,6 +15,8 @@ RSS_URLS = [
     "https://www.err.ee/rss/kategooria/tartu",
     "https://www.postimees.ee/rss",
     "https://tartu.postimees.ee/rss",
+    "https://tartu.ee/et/uudised/rss",
+    "https://tartu.ee/rss",
     "https://feeds.feedburner.com/delfiuudised",
     "https://digi.geenius.ee/feed/",
     "https://arileht.delfi.ee/rss"
@@ -50,6 +52,8 @@ def get_raw_news():
         try:
             feed = feedparser.parse(url)
             source = feed.feed.get("title", url)
+            if "tartu.ee" in url:
+                source = "Tartu Linnavalitsus"
             for entry in feed.entries[:30]:
                 articles.append({
                     "source": source,
@@ -75,7 +79,7 @@ def categorize_news(articles):
         f"Eesti uudised valdkonnad: {', '.join(ESTONIA_CATEGORIES)}.",
         f"Tartu uudised valdkonnad: {', '.join(TARTU_CATEGORIES)}.",
         "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 10 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
-        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised (kuni 10 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
+        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 10 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
         "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
         "4. Eemalda duplikaadid mõlema rühma sees ja kirjuta igale uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
         "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
