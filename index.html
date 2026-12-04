@@ -6,24 +6,25 @@
     <title>Päevauudised – Eesti ja Tartu</title>
     <style>
         :root {
-            --bg: #f4f6f8;
-            --card-bg: #ffffff;
-            --text: #1a1a1a;
-            --muted: #64748b;
-            --accent: #0f4c81;
-            --border: #e2e8f0;
-            --hover: #f8fafc;
-        }
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #0f172a;
-                --card-bg: #1e293b;
-                --text: #f1f5f9;
-                --muted: #94a3b8;
-                --accent: #38bdf8;
-                --border: #334155;
-                --hover: #263349;
-            }
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+
+            /* Pehmemad pastelsed teemavärvid (ühtsed nii Eesti kui Tartu plokkides) */
+            --cat-poliitika: #2a4d6e;
+            --cat-majandus: #2a5948;
+            --cat-teadus: #4e3b63;
+            --cat-kaitsetoostus: #3d4854;
+            --cat-valismaailm: #295c70;
+            --cat-kultuur: #73395c;
+            --cat-sport: #28666b;
+            --cat-meelelahutus: #665e33;
+            --cat-varia: #3f543a;
+            --cat-haridus: #3b4675;
+            --cat-liiklus: #754036;
         }
         * { box-sizing: border-box; }
         body {
@@ -63,13 +64,13 @@
             gap: 16px;
         }
         .category-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 12px;
             padding: 24px 20px;
             cursor: pointer;
             text-align: left;
-            transition: transform 0.15s, border-color 0.15s, background-color 0.15s;
+            transition: transform 0.15s, border-color 0.15s, filter 0.15s;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -78,17 +79,17 @@
         .category-card:hover {
             transform: translateY(-2px);
             border-color: var(--accent);
-            background: var(--hover);
+            filter: brightness(1.08);
         }
         .category-title { font-size: 1.15rem; font-weight: 600; }
         .category-count {
-            background: var(--bg);
-            color: var(--accent);
+            background: rgba(15, 23, 42, 0.45);
+            color: var(--text);
             font-weight: 600;
             font-size: 0.9rem;
             padding: 4px 10px;
             border-radius: 20px;
-            border: 1px solid var(--border);
+            border: 1px solid rgba(255, 255, 255, 0.16);
         }
         .view-header {
             display: flex;
@@ -173,6 +174,21 @@
             "Liiklus"
         ]
     };
+
+    const CATEGORY_COLORS = {
+        "Poliitika": "var(--cat-poliitika)",
+        "Majandus": "var(--cat-majandus)",
+        "Teadus": "var(--cat-teadus)",
+        "Kaitsetööstus": "var(--cat-kaitsetoostus)",
+        "Välismaailm": "var(--cat-valismaailm)",
+        "Kultuur": "var(--cat-kultuur)",
+        "Sport": "var(--cat-sport)",
+        "Meelelahutus": "var(--cat-meelelahutus)",
+        "Varia": "var(--cat-varia)",
+        "Haridus": "var(--cat-haridus)",
+        "Liiklus": "var(--cat-liiklus)"
+    };
+
     let regionsData = {};
 
     async function init() {
@@ -196,8 +212,9 @@
             const categories = REGION_CATEGORIES[region];
             const cardsHtml = categories.map(cat => {
                 const count = (catMap[cat] || []).length;
+                const bgColor = CATEGORY_COLORS[cat] || "var(--card-bg)";
                 return `
-                    <button class="category-card" onclick="openCategory('${region}', '${cat}')">
+                    <button class="category-card" style="background-color: ${bgColor};" onclick="openCategory('${region}', '${cat}')">
                         <span class="category-title">${cat}</span>
                         <span class="category-count">${count}</span>
                     </button>
@@ -207,49 +224,4 @@
             return `
                 <section class="region-section">
                     <h2 class="region-title">${region}</h2>
-                    <div class="category-grid">
-                        ${cardsHtml}
-                    </div>
-                </section>
-            `;
-        }).join('');
-    }
-
-    function openCategory(region, category) {
-        const articles = ((regionsData[region] || {})[category] || []).slice(0, 10);
-        document.getElementById('selected-category-title').textContent = `${region} — ${category}`;
-        
-        const list = document.getElementById('news-list');
-        if (articles.length === 0) {
-            list.innerHTML = '<p>Selles valdkonnas täna olulisi uudiseid ei leitud.</p>';
-        } else {
-            list.innerHTML = articles.map((item, idx) => `
-                <article class="news-card">
-                    <div class="news-meta">
-                        <span class="news-number">#${idx + 1}</span>
-                        <span>${item.source}</span>
-                    </div>
-                    <h3 class="news-title">
-                        <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
-                    </h3>
-                    <p class="news-summary">${item.summary}</p>
-                </article>
-            `).join('');
-        }
-
-        document.getElementById('home-view').classList.add('hidden');
-        document.getElementById('articles-view').classList.remove('hidden');
-        window.scrollTo(0, 0);
-    }
-
-    function showHome() {
-        document.getElementById('articles-view').classList.add('hidden');
-        document.getElementById('home-view').classList.remove('hidden');
-        window.scrollTo(0, 0);
-    }
-
-    init();
-</script>
-
-</body>
-</html>
+                    <div class="category-grid
