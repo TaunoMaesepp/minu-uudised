@@ -8,19 +8,37 @@ from google import genai
 RSS_URLS = [
     "https://www.err.ee/rss",
     "https://sport.err.ee/rss",
+    "https://kultuur.err.ee/rss",
+    "https://novaator.err.ee/rss",
+    "https://www.err.ee/rss/kategooria/valismaa",
+    "https://www.err.ee/rss/kategooria/tartu",
     "https://www.postimees.ee/rss",
     "https://tartu.postimees.ee/rss",
     "https://feeds.feedburner.com/delfiuudised",
     "https://digi.geenius.ee/feed/",
-    "https://arileht.delfi.ee/rss",
-    "https://www.err.ee/rss/kategooria/tartu"
+    "https://arileht.delfi.ee/rss"
 ]
 
-CATEGORIES = [
+ESTONIA_CATEGORIES = [
+    "Poliitika",
+    "Majandus",
+    "Tehnoloogia",
+    "Teadus & tehnika",
+    "Kaitsetööstus",
+    "Välispoliitika",
+    "Kultuur",
+    "Sport",
+    "Varia"
+]
+
+TARTU_CATEGORIES = [
     "Poliitika",
     "Majandus",
     "Tehnoloogia",
     "Kaitsetööstus",
+    "Haridus",
+    "Kultuur",
+    "Liiklus",
     "Sport",
     "Varia"
 ]
@@ -49,13 +67,20 @@ def categorize_news(articles):
     Siin on nimekiri viimastest Eesti ja Tartu uudistest:
     {json.dumps(articles, ensure_ascii=False)}
 
-    Sinu ülesanne on sorteerida uudised kahte suurde rühma: "Eesti uudised" ja "Tartu uudised", ning mõlema rühma sees järgmistesse valdkondadesse:
-    {", ".join(CATEGORIES)}
+    Sinu ülesanne on sorteerida uudised kahte suurde rühma: "Eesti uudised" ja "Tartu uudised", järgmistesse valdkondadesse:
+    - "Eesti uudised" valdkonnad: {", ".join(ESTONIA_CATEGORIES)}
+    - "Tartu uudised" valdkonnad: {", ".join(TARTU_CATEGORIES)}
 
     Reeglid:
-    1. "Eesti uudised" alla vali üleriigilised ja olulisemad Eesti päevauudised (kuni 10 uudist igasse valdkonda).
-    2. "Tartu uudised" alla vali AINULT Tartu linna, Tartu maakonna (sh Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud asutuste (nt Tartu Ülikool, Maaülikool, Kliinikum, Tartu ettevõtted, kohalikud spordiklubid) uudised (kuni 10 uudist igasse valdkonda).
-    3. Kui mõnes valdkonnas (eriti Tartu uudiste all) on vähem asjakohaseid uudiseid, pane ainult need, mis tõesti olemas on – ära lisa täitematerjali ega kaugemaid maakonnauudiseid.
+    1. "Eesti uudised" alla vali üleriigilised ja olulisemad päevauudised (kuni 10 uudist igasse valdkonda).
+       - "Välispoliitika" alla pane rahvusvahelised suhted, EL-i, NATO ja maailmapoliitika olulised uudised.
+       - "Teadus & tehnika" alla pane teadusuuringud, kosmos, inseneeria, teaduspõhised avastused ja uued tehnoloogiad.
+       - "Kultuur" alla pane teatri-, muusika-, kirjandus-, filmi- ja kunstiuudised.
+    2. "Tartu uudised" alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised (kuni 10 uudist igasse valdkonda).
+       - "Haridus" alla pane Tartu Ülikooli, Eesti Maaülikooli, Tartu koolide, lasteaedade ja hariduselu uudised.
+       - "Kultuur" alla pane Vanemuise, Tartu muuseumide, kontsertide, festivalide ja kohaliku kultuurielu uudised.
+       - "Liiklus" alla pane Tartu ja Tartumaa teetööd, ühistransport, liikluskorralduse muudatused, kergliiklusteed ja liiklusõnnetused.
+    3. Kui mõnes valdkonnas (eriti Tartu uudiste all) on vähem asjakohaseid uudiseid, pane ainult need, mis tõesti olemas on – ära lisa täitematerjali.
     4. Eemalda duplikaadid mõlema rühma sees: kui mitu portaali kirjutab samast sündmusest, vali kõige sisukam versioon.
     5. Kirjuta igale uudisele 1-2 lauseline selge ja neutraalne kokkuvõte eesti keeles.
     6. Tagasta ainult puhas JSON-objekt (ilma markdowni ```json märgenditeta) täpselt sellisel kujul:
@@ -64,7 +89,10 @@ def categorize_news(articles):
            "Poliitika": [{{"title": "...", "summary": "...", "source": "...", "link": "..."}}],
            "Majandus": [],
            "Tehnoloogia": [],
+           "Teadus & tehnika": [],
            "Kaitsetööstus": [],
+           "Välispoliitika": [],
+           "Kultuur": [],
            "Sport": [],
            "Varia": []
          }},
@@ -73,6 +101,9 @@ def categorize_news(articles):
            "Majandus": [],
            "Tehnoloogia": [],
            "Kaitsetööstus": [],
+           "Haridus": [],
+           "Kultuur": [],
+           "Liiklus": [],
            "Sport": [],
            "Varia": []
          }}
