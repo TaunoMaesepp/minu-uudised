@@ -56,9 +56,16 @@ MODELS_TO_TRY = [
 ]
 
 DAYS_LIMIT = 3
+MAX_PER_CATEGORY = 25
 
 def is_within_days(dt, now, days=DAYS_LIMIT):
     return (now - dt) <= timedelta(days=days)
+
+def parse_date_str(date_str):
+    try:
+        return datetime.strptime(date_str, "%d.%m.%Y %H:%M").replace(tzinfo=timezone.utc)
+    except Exception:
+        return datetime.min.replace(tzinfo=timezone.utc)
 
 def parse_entry_date(entry, now):
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
@@ -116,32 +123,44 @@ def fetch_og_image(url):
         pass
     return ""
 
-def load_existing_recent_articles(now):
-    existing = []
+def load_existing_structure(now):
+    regions = {
+        "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
+        "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
+    }
+    seen_links = set()
+
     if not os.path.exists("news.json"):
-        return existing
+        return regions, seen_links
+
     try:
         with open("news.json", "r", encoding="utf-8") as f:
             data = json.load(f)
-        regions = data.get("regions", {})
-        for region_cats in regions.values():
-            for items in region_cats.values():
-                for item in items:
+        old_regions = data.get("regions", {})
+        for region_name, cats in regions.items():
+            src_region = old_regions.get(region_name, {})
+            for cat_name in cats:
+                for item in src_region.get(cat_name, []):
+                    link = item.get("link", "").strip()
                     date_str = item.get("date", "")
+                    if not link:
+                        continue
                     if date_str:
-                        try:
-                            dt = datetime.strptime(date_str, "%d.%m.%Y %H:%M").replace(tzinfo=timezone.utc)
-                            if is_within_days(dt, now):
-                                existing.append(item)
-                        except ValueError:
-                            pass
+                        dt = parse_date_str(date_str)
+                        if not is_within_days(dt, now):
+                            continue
+                    if not item.get("image"):
+                        item["image"] = fetch_og_image(link)
+                    regions[region_name][cat_name].append(item)
+                    seen_links.add(link)
     except Exception as e:
         print(f"Vana news.json lugemine ebaõnnestus: {e}")
-    return existing
 
-def get_raw_news(now):
+    return regions, seen_links
+
+def get_new_raw_news(now, existing_links):
     articles = []
-    seen_links = set()
+    seen_links = set(existing_links)
 
     for url in RSS_URLS:
         try:
@@ -149,7 +168,7 @@ def get_raw_news(now):
             source = feed.feed.get("title", url)
             if "tartu.ee" in url:
                 source = "Tartu Linnavalitsus"
-            for entry in feed.entries[:50]:
+            for entry in feed.entries[:60]:
                 link = entry.get("link", "").strip()
                 if not link or link in seen_links:
                     continue
@@ -159,6 +178,7 @@ def get_raw_news(now):
                 seen_links.add(link)
                 clean_summary = re.sub(r'<[^>]+>', '', entry.get("summary", ""))[:220].strip()
                 articles.append({
+                    "id": len(articles),
                     "source": source,
                     "title": entry.get("title", ""),
                     "summary": clean_summary,
@@ -169,22 +189,14 @@ def get_raw_news(now):
         except Exception as e:
             print(f"Viga voo lugemisel {url}: {e}")
 
-    for old_item in load_existing_recent_articles(now):
-        link = old_item.get("link", "").strip()
-        if link and link not in seen_links:
-            seen_links.add(link)
-            if "image" not in old_item:
-                old_item["image"] = ""
-            articles.append(old_item)
-
-    for idx, item in enumerate(articles):
-        item["id"] = idx
-
     return articles
 
-def categorize_news(articles):
+def categorize_and_merge(new_articles, existing_regions):
+    if not new_articles:
+        return existing_regions
+
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    lookup = {item["id"]: item for item in articles}
+    lookup = {item["id"]: item for item in new_articles}
 
     compact_articles = [
         {
@@ -193,7 +205,7 @@ def categorize_news(articles):
             "title": item["title"],
             "summary": item["summary"]
         }
-        for item in articles[:250]
+        for item in new_articles[:300]
     ]
 
     schema = {
@@ -203,11 +215,11 @@ def categorize_news(articles):
     schema["Eesti uudised"]["Poliitika"] = [{"id": 0, "summary": "1-2 lauseline kokkuvõte"}]
 
     instructions = [
-        f"Sorteeri allolevad viimase {DAYS_LIMIT} päeva uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
+        f"Sorteeri allolevad uued viimase {DAYS_LIMIT} päeva uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
         f"Eesti uudised valdkonnad: {', '.join(ESTONIA_CATEGORIES)}.",
         f"Tartu uudised valdkonnad: {', '.join(TARTU_CATEGORIES)}.",
-        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 15 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
-        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 15 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
+        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 20 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
+        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 20 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
         "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
         "4. Eemalda duplikaadid mõlema rühma sees ja kirjuta igale valitud uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
         "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
@@ -226,22 +238,18 @@ def categorize_news(articles):
                     config={"response_mime_type": "application/json"}
                 )
                 raw_result = json.loads(response.text.strip())
-                
-                final_regions = {
-                    "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
-                    "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
-                }
-                for region_name, cats in final_regions.items():
+
+                for region_name, cats in existing_regions.items():
                     src_region = raw_result.get(region_name, {})
                     for cat_name in cats:
+                        existing_links_in_cat = {x["link"] for x in existing_regions[region_name][cat_name]}
                         for entry in src_region.get(cat_name, []):
                             orig = lookup.get(entry.get("id"))
-                            if orig:
+                            if orig and orig["link"] not in existing_links_in_cat:
                                 img = orig.get("image", "")
                                 if not img:
                                     img = fetch_og_image(orig["link"])
-                                    orig["image"] = img
-                                final_regions[region_name][cat_name].append({
+                                existing_regions[region_name][cat_name].append({
                                     "title": orig["title"],
                                     "summary": entry.get("summary") or orig["summary"],
                                     "source": orig["source"],
@@ -249,7 +257,16 @@ def categorize_news(articles):
                                     "date": orig["date"],
                                     "image": img
                                 })
-                return final_regions
+                                existing_links_in_cat.add(orig["link"])
+
+                        # Järjesta uuemast vanemani ja hoia kuni MAX_PER_CATEGORY uudist
+                        existing_regions[region_name][cat_name].sort(
+                            key=lambda x: parse_date_str(x.get("date", "")),
+                            reverse=True
+                        )
+                        existing_regions[region_name][cat_name] = existing_regions[region_name][cat_name][:MAX_PER_CATEGORY]
+
+                return existing_regions
             except Exception as e:
                 last_error = e
                 print(f"Mudel {model_name} andis tõrke ({e}), ootan 8 sekundit...")
@@ -259,12 +276,13 @@ def categorize_news(articles):
 
 if __name__ == "__main__":
     now_utc = datetime.now(timezone.utc)
-    raw = get_raw_news(now_utc)
-    categorized = categorize_news(raw)
+    existing_regions, existing_links = load_existing_structure(now_utc)
+    new_raw = get_new_raw_news(now_utc, existing_links)
+    merged = categorize_and_merge(new_raw, existing_regions)
     
     output = {
         "updated_at": datetime.now().strftime("%d.%m.%Y %H:%M"),
-        "regions": categorized
+        "regions": merged
     }
     
     with open("news.json", "w", encoding="utf-8") as f:
