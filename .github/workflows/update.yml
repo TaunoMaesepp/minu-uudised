@@ -2,7 +2,6 @@ name: Uuenda uudiseid
 
 on:
   schedule:
-    # Eesti aja järgi talvel 08:00, 12:00 ja 16:00 (suvel 09:00, 13:00 ja 17:00)
     - cron: '0 6,10,14 * * *'
   workflow_dispatch:
 
@@ -12,22 +11,29 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
       - name: Seadista Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
+          python-version: '3.12'
+
       - name: Paigalda teegid
-        run: pip install feedparser google-genai
+        run: |
+          pip install feedparser google-genai
+
       - name: Kogu ja filtreeri uudised
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python fetch_news.py
+        run: |
+          python fetch_news.py
+
       - name: Salvesta tulemus
         run: |
-          git config user.name "UudisteBot"
-          git config user.email "bot@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
           git add news.json
-          git commit -m "Uudised uuendatud" || exit 0
-          git push
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Uuenda uudiseid" && git push)
