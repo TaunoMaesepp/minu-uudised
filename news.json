@@ -1,143 +1,133 @@
 {
-  "updated_at": "04.12.2026 14:27",
-  "categories": {
-    "Poliitika": [
-      {
-        "title": "Opositsioon peab valitsuse kolimistoetust läbimõtlematuks ja ohtlikuks",
-        "summary": "Riigikogu opositsioonierakonnad kritiseerivad valitsuse kava maksta Setomaa ajaloolistelt aladelt Eestisse ümberasuvatele Eesti kodanikele 10 000 eurot toetust, pidades seda kiirustades tehtud sammuks.",
-        "source": "uudised | ERR",
-        "link": "https://www.err.ee/1610215927/opositsioon-peab-valitsuse-kolimistoetust-labimotlematuks-ja-ohtlikuks"
-      },
-      {
-        "title": "Rootsi uus valitsus asub uurima euro kasutuselevõttu",
-        "summary": "Rootsi peaminister Ulf Kristersson tutvustas uut valitsust ja teatas komisjoni moodustamisest, mis hakkab uurima riigi võimalikku üleminekut eurole.",
-        "source": "uudised | ERR",
-        "link": "https://www.err.ee/1610215858/kristersson-rootsi-uus-valitsus-asub-uurima-euro-kasutuselevottu"
-      },
-      {
-        "title": "MARTIN HELME ⟩ President Madise hirmutab valijaid Venemaaga, et õigustada e-valimiste eksimatust",
-        "summary": "Polititik Martin Helme kritiseerib teravalt president Ülle Madise seisukohti ja e-valimiste korraldust.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595709"
-      },
-      {
-        "title": "LAVLY PERLING ⟩ Eesti vajab konkreetsust, mitte Vseviovi ümmargust juttu",
-        "summary": "Parempoolsete juht Lavly Perling nõuab Jonatan Vseviovilt selget seisukohta maksutõusude küsimuses.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595450"
-      }
-    ],
-    "Majandus": [
-      {
-        "title": "Eesti sissemakse Euroopa Liidu eelarvesse võib kasvada 65 protsenti",
-        "summary": "EL-i järgmise seitsmeaastase eelarve kava kohaselt võib Eesti sissemakse suureneda 2,6 miljardilt eurolt 4,3 miljardile eurole.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595803"
-      },
-      {
-        "title": "Norra ettevõte otsib Eestis maad andmekeskuste rajamiseks",
-        "summary": "Norra andmekeskuste arendaja Arcem valis Eestis välja 31 potentsiaalset kinnistut suurte alajaamade läheduses, kuid maa- ja ruumiamet asub otsima alternatiivseid lahendusi.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595759"
-      }
-    ],
-    "Tehnologia": [
-      {
-        "title": "PPA loodab võtta kasutusele kvantarvutikindlad ID-kaardid aastaks 2030",
-        "summary": "Politsei- ja piirivalveamet arendab välja kvantarvutikindlaid kiipe, et tagada ID-kaartide turvalisus aastaks 2030.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595720"
-      },
-      {
-        "title": "E-valimiste looja ei näe praegu põhjust krüpteerimissüsteemide pärast muretseda",
-        "summary": "Tarvi Martensi sõnul on USA julgeolekuagentuuri hoiatus krüpteerimissüsteemide võimalike ohtude kohta praegu pigem teoreetiline.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595798"
-      }
-    ],
-    "Kaitsetööstus": [
-      {
-        "title": "Kalmus: sõjalise ohu tase piiri taga kasvanud ei ole",
-        "summary": "Kaitseväe diviisi ülema asetäitja kolonel Aron Kalmus kinnitas, et Eesti idapiiri taga ei ole märgata sõjalise ohu kasvu viitavaid tegevusi.",
-        "source": "uudised | ERR",
-        "link": "https://www.err.ee/1610215762/kalmus-sojalise-ohu-tase-piiri-taga-kasvanud-ei-ole"
-      },
-      {
-        "title": "Tsahkna: Venemaa rünnaku korral sulgeme Läänemere",
-        "summary": "Välisminister Margus Tsahkna teatas välismeedias antud intervjuus, et mõne EL-i või NATO liikmesriigi ründamisel suletakse Läänemeri Vene laevadele.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595721"
-      }
-    ],
-    "Sport": [
-      {
-        "title": "Kurve peljanud Tuuli Tomingas tuli Hochfilzeni sprindis 11. kohale",
-        "summary": "Eesti laskesuusataja Tuuli Tomingas saavutas Hochfilzeni maailmakarikaetapil naiste 7,5 km sprindis tugeva 11. koha.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610215441/kurve-peljanud-tuuli-tomingas-tuli-hochfilzeni-sprindis-11-kohale"
-      },
-      {
-        "title": "Alev ei mahtunud Trondheimis 50 parema sekka: siin polnud lootustki",
-        "summary": "Murdmaasuusatamise MK-etapil Trondheimis oli Eesti kiireim mees Alvar Johannes Alev, kes lõpetas 10 km klassikasõidu 53. kohal.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610215924/alev-ei-mahtunud-trondheimis-50-parema-sekka-siin-polnud-lootustki"
-      },
-      {
-        "title": "Tallinna aasta sportlasteks valiti Niina Petrõkina ja Henry Sildaru",
-        "summary": "Tallinna linn tunnustas pidulikul üritusel pealinna aasta parimaid sportlasi, kelleks valiti iluuisutaja Niina Petrõkina ja vigursuusataja Henry Sildaru.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610214826/tallinna-aasta-sportlasteks-valiti-niina-petrokina-ja-henry-sildaru"
-      },
-      {
-        "title": "Kristjan Ilves näitas proovivõistlusel parimat lendu",
-        "summary": "Eesti kahevõistleja Kristjan Ilves tegi Trondheimi maailmakarikaetapi proovivõistlusel päeva pikima ja parima hüppe.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610215642/kristjan-ilves-naitas-proovivoistlusel-parimat-lendu"
-      },
-      {
-        "title": "Bigbank pääses pärast kuuegeimilist lahingut karikafinaali",
-        "summary": "Tartu Bigbank alistas kuldses geimis Võru Barruse ning kindlustas koha Aadu Luukase karikavõistluste finaalis.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610214862/bigbank-paases-parast-kuuegeimilist-lahingut-karikafinaali"
-      },
-      {
-        "title": "Eesti võrkpallikoondis kohtub MM-il valitseva maailmameistriga",
-        "summary": "Wieliczkas toimunud loosimisel selgusid 2027. aasta meeste võrkpalli MM-i alagrupid, kus Eesti koondis satub vastamisi tiitlikaitsjaga.",
-        "source": "sport | ERR",
-        "link": "https://sport.err.ee/1610214844/eesti-vorkpallikoondis-kohtub-mm-il-valitseva-maailmameistriga"
-      }
-    ],
-    "Varia": [
-      {
-        "title": "Lasteaiad peavad koostama kriisiplaani",
-        "summary": "Riigikogus vastu võetud seadusemuudatus teeb Eesti lasteaedadele ja lastehoidudele kriisiplaani koostamise kohustuslikuks.",
-        "source": "uudised | ERR",
-        "link": "https://www.err.ee/1610215895/lasteaiad-peavad-koostama-kriisiplaani"
-      },
-      {
-        "title": "Suri graafik ja raamatuillustraator Iivi Raudsepp",
-        "summary": "84-aastasena lahkus meie seast tunnustatud Eesti graafik ja raamatuillustraator Iivi Raudsepp.",
-        "source": "uudised | ERR",
-        "link": "https://kultuur.err.ee/1610215891/suri-graafik-ja-raamatuillustraator-iivi-raudsepp"
-      },
-      {
-        "title": "Hardi Volmeri käe all valmis Georg Lurichist animafilm \"Lurichi sild\"",
-        "summary": "Georg Lurichi 150. sünniaastapäeva tähistamiseks valmis režissöör Hardi Volmeril eksperimentaalne animafilm.",
-        "source": "uudised | ERR",
-        "link": "https://kultuur.err.ee/1610215885/hardi-volmeri-kae-all-valmis-georg-lurichist-animafilm-lurichi-sild"
-      },
-      {
-        "title": "2027. aasta mullaks valiti lammi-madalsoomuld",
-        "summary": "Eesti Maaülikoolis toimunud mullapäeval kuulutati järgmise aasta mullaks haruldane lammi-madalsoomuld, mis täidab olulist ökoloogilist rolli.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595714"
-      },
-      {
-        "title": "TOOMAS ASSER, ANDRES VÕRK ⟩ Teaduspõhised valikud Eestile: Eesti tervishoid ootab raviplaani",
-        "summary": "Eksperdid analüüsivad TAI raporti põhjal Eesti tervishoiusüsteemi kitsaskohti ja vajadust põhjaliku reformi järele.",
-        "source": "Postimees",
-        "link": "https://pmo.ee/8595463"
-      }
-    ]
+  "updated_at": "04.12.2026 14:49",
+  "regions": {
+    "Eesti uudised": {
+      "Poliitika": [
+        {
+          "title": "Repsi ja Keskerakonna karistusandmed püsivad registris veel aastaid",
+          "summary": "Mailis Repsi ja Keskerakonna kriminaalkaristusega seotud andmed püsivad karistusregistris veel aastaid, enne kui need kustutatakse ja arhiivi kantakse.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215594/repsi-ja-keskerakonna-karistusandmed-pusivad-registris-veel-aastaid"
+        },
+        {
+          "title": "Opositsioon peab valitsuse kolimistoetust läbimõtlematuks ja ohtlikuks",
+          "summary": "Riigikogu opositsioon kritiseerib teravalt valitsuse plaani maksta Setomaa aladelt Eestisse ümberasuvatele peredele 10 000 euro suurust toetust.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215927/opositsioon-peab-valitsuse-kolimistoetust-labimotlematuks-y-ohtlikuks"
+        },
+        {
+          "title": "Prokuratuur saadab 5 inimest Isamaa rahastamise asjas kohtu ette",
+          "summary": "Prokuratuur saatis kohtusse erakonna Isamaa rahastamist puudutava kriminaalasja, esitades süüdistuse viiele inimesele.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215748/prokuratuur-saadab-5-inimest-isamaa-rahastamise-asjas-kohtu-ette"
+        }
+      ],
+      "Majandus": [
+        {
+          "title": "Eesti sissemakse Euroopa Liidu eelarvesse võib kasvada 65 protsenti",
+          "summary": "EL-i järgmise seitsmeaastase eelarve kava kohaselt võib Eesti sissemakse suureneda 2,6 miljardilt eurolt 4,3 miljardile eurole.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595803"
+        },
+        {
+          "title": "Norra ettevõte otsib Eestis maad andmekeskuste rajamiseks",
+          "summary": "Andmekeskuste arendaja Arcem soovis Eestis rajada rajatisi suurte elektrialajaamade lähedusse, kuid maa- ja ruumiamet suunas otsima teisi maatükke.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595759"
+        }
+      ],
+      "Tehnoloogia": [
+        {
+          "title": "E-valimiste looja ei näe praegu põhjust krüpteerimissüsteemide pärast muretseda",
+          "summary": "Tarvi Martensi sõnul on hoiatused krüpteerimissüsteeme ähvardavate ohtude kohta praegu pigem teoreetilised ja suurt muret pole vaja tunda.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595798"
+        }
+      ],
+      "Kaitsetööstus": [
+        {
+          "title": "Kalmus: sõjalise ohu tase piiri taga kasvanud ei ole",
+          "summary": "Kaitseväe diviisi ülema asetäitja Aron Kalmus kinnitas, et Eesti idapiiri taga ei ole näha sõjalise ohu taseme kasvu.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215762/kalmus-sojalise-ohu-tase-piiri-taga-kasvanud-ei-ole"
+        },
+        {
+          "title": "Tsahkna: Venemaa rünnaku korral sulgeme Läänemere",
+          "summary": "Välisminister Margus Tsahkna rõhutas Saksa meediale antud intervjuus, et Venemaa rünnaku korral NATO riigi vastu suletakse tema jaoks Läänemeri.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215717/tsahkna-venemaa-runnaku-korral-sulgeme-laanemere"
+        }
+      ],
+      "Sport": [
+        {
+          "title": "Kurve peljanud Tuuli Tomingas tuli Hochfilzeni sprindis 11. kohale",
+          "summary": "Eesti laskesuusataja Tuuli Tomingas tegi Hochfilzeni MK-etapil tugeva sõidu, tulles naiste 7,5 km sprindis 11. kohale.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610215441/kurve-peljanud-tuuli-tomingas-tuli-hochfilzeni-sprindis-11-kohale"
+        },
+        {
+          "title": "MK-debüüdi teinud Eesti lumelaudur: see võistlus jääb elu lõpuni meelde",
+          "summary": "Eesti lumelaudur Robin-Christopher Raimo debüteeris Pekingi maailmakarikaetapil Big Airis ja saavutas 30 võistleja seas 28. koha.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610215624/mk-debuudi-teinud-eesti-lumelaudur-see-voistlus-jaab-elu-lopuni-meelde"
+        }
+      ],
+      "Varia": [
+        {
+          "title": "Lasteaiad peavad koostama kriisiplaani",
+          "summary": "Riigikogus vastu võetud seadusemuudatus teeb lasteaedadele ja lastehoidudele kriisiplaani koostamise kohustuslikuks.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215895/lasteaiad-peavad-koostama-kriisiplaani"
+        },
+        {
+          "title": "Suri graafik ja raamatuillustraator Iivi Raudsepp",
+          "summary": "84-aastasena lahkus meie seast Eesti tunnustatud raamatuillustraator ja graafik Iivi Raudsepp.",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610215891/suri-graafik-ja-raamatuillustraator-iivi-raudsepp"
+        }
+      ]
+    },
+    "Tartu uudised": {
+      "Poliitika": [
+        {
+          "title": "Tartu maksab aastas 7,1 miljonit eurot laenuintressideks",
+          "summary": "Tartu linna tuleva aasta eelarve eelnõu on tekitanud opositsioonis muret eelarvedefitsiidi ja kasvavate intressikulude pärast.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8594939"
+        }
+      ],
+      "Majandus": [
+        {
+          "title": "Jõululaat toob Tartu Näituste messikeskusse kokku 160 kauplejat",
+          "summary": "Tartu Näituste messikeskuses algas kolm päeva kestab traditsiooniline jõululaat, mis toob kokku arvukalt kauplejaid toidust käsitööni.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595526"
+        }
+      ],
+      "Tehnoloogia": [],
+      "Kaitsetööstus": [],
+      "Sport": [
+        {
+          "title": "Bigbank pääses pärast kuuegeimilist lahingut karikafinaali",
+          "summary": "Tartu Bigbank tagas Aadu Luukase karikavõistluste finaalkoha, alistades Võru Barrus Võrkpalliklubi dramaatilises kohtumises.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610214862/bigbank-paases-parast-kuuegeimilist-lahingut-karikafinaali"
+        }
+      ],
+      "Varia": [
+        {
+          "title": "Nick Cave esineb tuleval suvel Tartu lauluväljakul",
+          "summary": "Maailmakuulus muusik Nick Cave annab tuleva aasta 29. augustil kontserdi Tartu lauluväljakul koos Radioheadi kitarristi Colin Greenwoodiga.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595610"
+        },
+        {
+          "title": "Rongiga saab peagi sõita Daugavpilsi",
+          "summary": "Elron pikendab koostöös Läti operaatoriga Tallinna-Tartu-Riia liini, võimaldades juba varsti rongiga otse Daugavpilsi sõita.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8594976"
+        }
+      ]
+    }
   }
 }
