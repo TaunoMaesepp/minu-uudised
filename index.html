@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Päevauudised valdkonniti</title>
+    <title>Päevauudised – Eesti ja Tartu</title>
     <style>
         :root {
             --bg: #f4f6f8;
@@ -47,6 +47,16 @@
         }
         h1 { margin: 0; font-size: 1.6rem; }
         .updated { color: var(--muted); font-size: 0.85rem; }
+        .region-section {
+            margin-bottom: 36px;
+        }
+        .region-title {
+            font-size: 1.35rem;
+            margin: 0 0 14px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            color: var(--accent);
+        }
         .category-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -85,6 +95,7 @@
             align-items: center;
             gap: 14px;
             margin-bottom: 20px;
+            flex-wrap: wrap;
         }
         .back-btn {
             background: var(--card-bg);
@@ -97,7 +108,7 @@
             font-weight: 500;
         }
         .back-btn:hover { border-color: var(--accent); }
-        .view-title { margin: 0; font-size: 1.4rem; color: var(--accent); }
+        .view-title { margin: 0; font-size: 1.35rem; color: var(--accent); }
         .news-card {
             background: var(--card-bg);
             border: 1px solid var(--border);
@@ -127,17 +138,21 @@
     <div class="updated" id="updated-time">Laadin andmeid...</div>
 </header>
 
-<section id="home-view" class="category-grid"></section>
+<main id="home-view"></main>
 
 <section id="articles-view" class="hidden">
     <div class="view-header">
-        <button class="back-btn" onclick="showHome()">&larr; Valdkonnad</button>
+        <button class="back-btn" onclick="showHome()">&larr; Tagasi</button>
         <h2 class="view-title" id="selected-category-title"></h2>
     </div>
     <div id="news-list"></div>
 </section>
 
 <script>
+    const REGION_ORDER = [
+        "Eesti uudised",
+        "Tartu uudised"
+    ];
     const CATEGORY_ORDER = [
         "Poliitika",
         "Majandus",
@@ -146,7 +161,7 @@
         "Sport",
         "Varia"
     ];
-    let newsData = {};
+    let regionsData = {};
 
     async function init() {
         try {
@@ -154,30 +169,42 @@
             const data = await response.json();
             
             document.getElementById('updated-time').textContent = 'Uuendatud: ' + data.updated_at;
-            newsData = data.categories || {};
+            regionsData = data.regions || {};
             renderHome();
         } catch (err) {
             document.getElementById('home-view').innerHTML = 
-                '<p>Uudiste laadimine ebaõnnestus. Kontrolli, et news.json fail on genereeritud.</p>';
+                '<p>Uudiste laadimine ebaõnnestus. Kontrolli, et news.json fail on uuendatud.</p>';
         }
     }
 
     function renderHome() {
-        const grid = document.getElementById('home-view');
-        grid.innerHTML = CATEGORY_ORDER.map(cat => {
-            const count = (newsData[cat] || []).length;
+        const home = document.getElementById('home-view');
+        home.innerHTML = REGION_ORDER.map(region => {
+            const catMap = regionsData[region] || {};
+            const cardsHtml = CATEGORY_ORDER.map(cat => {
+                const count = (catMap[cat] || []).length;
+                return `
+                    <button class="category-card" onclick="openCategory('${region}', '${cat}')">
+                        <span class="category-title">${cat}</span>
+                        <span class="category-count">${count}</span>
+                    </button>
+                `;
+            }).join('');
+
             return `
-                <button class="category-card" onclick="openCategory('${cat}')">
-                    <span class="category-title">${cat}</span>
-                    <span class="category-count">${count}</span>
-                </button>
+                <section class="region-section">
+                    <h2 class="region-title">${region}</h2>
+                    <div class="category-grid">
+                        ${cardsHtml}
+                    </div>
+                </section>
             `;
         }).join('');
     }
 
-    function openCategory(category) {
-        const articles = (newsData[category] || []).slice(0, 10);
-        document.getElementById('selected-category-title').textContent = category;
+    function openCategory(region, category) {
+        const articles = ((regionsData[region] || {})[category] || []).slice(0, 10);
+        document.getElementById('selected-category-title').textContent = `${region} — ${category}`;
         
         const list = document.getElementById('news-list');
         if (articles.length === 0) {
