@@ -224,4 +224,49 @@
             return `
                 <section class="region-section">
                     <h2 class="region-title">${region}</h2>
-                    <div class="category-grid
+                    <div class="category-grid">
+                        ${cardsHtml}
+                    </div>
+                </section>
+            `;
+        }).join('');
+    }
+
+    function openCategory(region, category) {
+        const articles = ((regionsData[region] || {})[category] || []).slice(0, 10);
+        document.getElementById('selected-category-title').textContent = `${region} — ${category}`;
+        
+        const list = document.getElementById('news-list');
+        if (articles.length === 0) {
+            list.innerHTML = '<p>Selles valdkonnas täna olulisi uudiseid ei leitud.</p>';
+        } else {
+            list.innerHTML = articles.map((item, idx) => `
+                <article class="news-card">
+                    <div class="news-meta">
+                        <span class="news-number">#${idx + 1}</span>
+                        <span>${item.source}</span>
+                    </div>
+                    <h3 class="news-title">
+                        <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
+                    </h3>
+                    <p class="news-summary">${item.summary}</p>
+                </article>
+            `).join('');
+        }
+
+        document.getElementById('home-view').classList.add('hidden');
+        document.getElementById('articles-view').classList.remove('hidden');
+        window.scrollTo(0, 0);
+    }
+
+    function showHome() {
+        document.getElementById('articles-view').classList.add('hidden');
+        document.getElementById('home-view').classList.remove('hidden');
+        window.scrollTo(0, 0);
+    }
+
+    init();
+</script>
+
+</body>
+</html>
