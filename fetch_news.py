@@ -48,6 +48,12 @@ TARTU_CATEGORIES = [
     "Liiklus"
 ]
 
+MODELS_TO_TRY = [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite"
+]
+
 DAYS_LIMIT = 3
 
 def is_within_days(dt, now, days=DAYS_LIMIT):
@@ -114,7 +120,7 @@ def get_raw_news(now):
             source = feed.feed.get("title", url)
             if "tartu.ee" in url:
                 source = "Tartu Linnavalitsus"
-            for entry in feed.entries[:60]:
+            for entry in feed.entries[:50]:
                 link = entry.get("link", "").strip()
                 if not link or link in seen_links:
                     continue
@@ -122,7 +128,7 @@ def get_raw_news(now):
                 if not is_within_days(pub_dt, now):
                     continue
                 seen_links.add(link)
-                clean_summary = re.sub(r'<[^>]+>', '', entry.get("summary", ""))[:250].strip()
+                clean_summary = re.sub(r'<[^>]+>', '', entry.get("summary", ""))[:220].strip()
                 articles.append({
                     "source": source,
                     "title": entry.get("title", ""),
@@ -142,47 +148,81 @@ def get_raw_news(now):
                 old_item["image"] = ""
             articles.append(old_item)
 
+    for idx, item in enumerate(articles):
+        item["id"] = idx
+
     return articles
 
 def categorize_news(articles):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    
+    lookup = {item["id"]: item for item in articles}
+
+    compact_articles = [
+        {
+            "id": item["id"],
+            "source": item["source"],
+            "title": item["title"],
+            "summary": item["summary"]
+        }
+        for item in articles[:250]
+    ]
+
     schema = {
         "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
         "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
     }
-    schema["Eesti uudised"]["Poliitika"] = [{"title": "...", "summary": "...", "source": "...", "link": "...", "date": "04.12.2026 14:30", "image": "https://..."}]
+    schema["Eesti uudised"]["Poliitika"] = [{"id": 0, "summary": "1-2 lauseline kokkuvõte"}]
 
     instructions = [
         f"Sorteeri allolevad viimase {DAYS_LIMIT} päeva uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
         f"Eesti uudised valdkonnad: {', '.join(ESTONIA_CATEGORIES)}.",
         f"Tartu uudised valdkonnad: {', '.join(TARTU_CATEGORIES)}.",
-        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 25 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
-        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 25 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
+        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 15 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
+        "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 15 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
         "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
-        "4. Eemalda duplikaadid mõlema rühma sees, järjesta uudised uuemast vanemani ning säilita muutumatuna iga uudise algne 'date' ja 'image' väärtus. Kirjuta igale uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
+        "4. Eemalda duplikaadid mõlema rühma sees ja kirjuta igale valitud uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
         "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
-        "Uudised: " + json.dumps(articles, ensure_ascii=False)
+        "Uudised: " + json.dumps(compact_articles, ensure_ascii=False)
     ]
     prompt = "\n".join(instructions)
 
-    for attempt in range(3):
-        try:
-            response = client.models.generate_content(
-                model="gemini-3.5-flash-lite",
-                contents=prompt,
-            )
-            text = response.text.strip()
-            if text.startswith("```"):
-                lines = text.splitlines()
-                text = "\n".join(lines[1:-1]).strip()
-            return json.loads(text)
-        except Exception as e:
-            if attempt < 2:
-                print(f"Ajutine tõrge ({e}), proovin 10 sekundi pärast uuesti...")
-                time.sleep(10)
-            else:
-                raise
+    last_error = None
+    for model_name in MODELS_TO_TRY:
+        for attempt in range(2):
+            try:
+                print(f"Kasutan mudelit: {model_name} (katse {attempt + 1})")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config={"response_mime_type": "application/json"}
+                )
+                raw_result = json.loads(response.text.strip())
+                
+                final_regions = {
+                    "Eesti uudised": {cat: [] for cat in ESTONIA_CATEGORIES},
+                    "Tartu uudised": {cat: [] for cat in TARTU_CATEGORIES}
+                }
+                for region_name, cats in final_regions.items():
+                    src_region = raw_result.get(region_name, {})
+                    for cat_name in cats:
+                        for entry in src_region.get(cat_name, []):
+                            orig = lookup.get(entry.get("id"))
+                            if orig:
+                                final_regions[region_name][cat_name].append({
+                                    "title": orig["title"],
+                                    "summary": entry.get("summary") or orig["summary"],
+                                    "source": orig["source"],
+                                    "link": orig["link"],
+                                    "date": orig["date"],
+                                    "image": orig["image"]
+                                })
+                return final_regions
+            except Exception as e:
+                last_error = e
+                print(f"Mudel {model_name} andis tõrke ({e}), ootan 8 sekundit...")
+                time.sleep(8)
+
+    raise last_error
 
 if __name__ == "__main__":
     now_utc = datetime.now(timezone.utc)
