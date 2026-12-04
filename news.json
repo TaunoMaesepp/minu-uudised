@@ -1,8 +1,32 @@
 {
-  "updated_at": "04.12.2026 19:42",
+  "updated_at": "04.12.2026 19:46",
   "regions": {
     "Eesti uudised": {
       "Poliitika": [
+        {
+          "title": "Võrklaev tunnistas, et avaldas Teini kohta valeväiteid",
+          "summary": "Reformierakonna saadik Mart Võrklaev tunnistas nõudekirja tõttu, et avaldas Tanel Teini kohta valeväiteid.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216113/vorklaev-tunnistas-et-avaldas-teini-kohta-valevaiteid",
+          "date": "04.12.2026 18:01",
+          "image": "https://s.err.ee/photo/crop/2026/11/06/3874438hc1fat4.jpg"
+        },
+        {
+          "title": "Repsi ja Keskerakonna karistusandmed püsivad registris veel aastaid",
+          "summary": "Mailis Repsi ja Keskerakonna kriminaalkaristusega seotud andmed püsivad karistusregistris veel aastaid.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215594/repsi-ja-keskerakonna-karistusandmed-pusivad-registris-veel-aastaid",
+          "date": "04.12.2026 14:45",
+          "image": "https://s.err.ee/photo/crop/2026/11/19/3887797h9c6ft4.jpg"
+        },
+        {
+          "title": "Opositsioon peab valitsuse kolimistoetust läbimõtlematuks ja ohtlikuks",
+          "summary": "Riigikogu opositsioon kritiseerib teravalt valitsuse kava maksta Venemaalt Eestisse kolivatele peredele toetust.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215927/opositsioon-peab-valitsuse-kolimistoetust-labimotlematuks-ja-ohtlikuks",
+          "date": "04.12.2026 14:02",
+          "image": "https://s.err.ee/photo/crop/2026/12/01/3904324hd3fft4.jpg"
+        },
         {
           "title": "Prokuratuur saadab Pruunsilla ja veel hulga isikuid Isamaa rahastamise asjas kohtu ette",
           "summary": "Prokuratuur saatis kohtusse erakonna Isamaa rahastamise kriminaalasja, esitades süüdistuse viiele inimesele ja kahele juriidilisele isikule.",
@@ -14,15 +38,63 @@
       ],
       "Majandus": [
         {
+          "title": "Sel aastal võib idapiiri sulgemise toetuse saada kuni 15 perekonda",
+          "summary": "Idapiiri sulgemise tõttu Venemaale lõksu jäänud eestlastele pakutakse kodumaale naasmiseks kuni 10 000 eurot toetust.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216122/sel-aastal-voib-idapiiri-sulgemise-toetuse-saada-kuni-15-perekonda",
+          "date": "04.12.2026 19:05",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907702h620et4.jpg"
+        },
+        {
+          "title": "Maksuamet muutis oma lahenduse meelega osadele ettevõtjatele keeruliseks. Nüüd sekkus vaidlusesse ka õiguskantsler",
+          "summary": "Maksuameti uus tulu- ja sotsiaalmaksu deklaratsiooni lahendus tekitas ettevõtjates pahameelt ja tõi kaasa õiguskantsleri sekkumise.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595112",
+          "date": "04.12.2026 18:39",
+          "image": "https://f9.pmo.ee/qeKlxvOvJQN2OqGvgJPzKjK6--g=/480x270/filters:focal(255x422:1054x922)/nginx/o/2026/04/26/17594071t1ha9d7.jpg"
+        },
+        {
           "title": "Töötleva tööstuse kasvu taga on eelkõige välisnõudluse suurenemine",
           "summary": "Statistikaameti andmetel kasvas töötleva tööstuse toodang oktoobris eelneva aasta sama kuuga võrreldes 8,2 protsenti, mida toetas peamiselt välisnõudluse kasv.",
           "source": "uudised | ERR",
           "link": "https://www.err.ee/1610216014/tootleva-toostuse-kasvu-taga-on-eelkoige-valisnoudluse-suurenemine",
           "date": "04.12.2026 16:48",
           "image": "https://s.err.ee/photo/crop/2026/02/06/3185645hd608t4.jpg"
+        },
+        {
+          "title": "Maksuamet parandab andmepõhise maksudeklaratsiooni esitamist",
+          "summary": "Maksuamet asus parandama andmepõhise maksudeklaratsiooni esitamist, mis tekitas raamatupidajatele probleeme.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216032/maksuamet-parandab-andmepohise-maksudeklaratsiooni-esitamist",
+          "date": "04.12.2026 16:48",
+          "image": "https://s.err.ee/photo/crop/2024/02/10/2253852h712ft4.jpg"
         }
       ],
       "Teadus": [
+        {
+          "title": "RIA: kvantkindlatele krüpteerimislahendustele tuleb üle minna esimesel võimalusel",
+          "summary": "RIA rõhutab vajadust minna võimalikult kiiresti üle kvantkindlatele krüpteerimislahendustele.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595872",
+          "date": "04.12.2026 16:20",
+          "image": "https://f9.pmo.ee/N39e97gh6g9zrNaPJHAudVlft54=/480x270/filters:focal(1402x300:3111x2688)/nginx/o/2026/12/04/18072448t1h149e.jpg"
+        },
+        {
+          "title": "Emakakaelavähki haigestumine väheneb, teised HPV-ga seotud vähid sagenevad",
+          "summary": "Uuringust selgub, et emakakaelavähki haigestumine Eestis väheneb, kuid teised HPV-ga seotud vähid sagenevad.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610215687/emakakaelavahki-haigestumine-vaheneb-teised-hpv-ga-seotud-vahid-sagenevad",
+          "date": "04.12.2026 11:15",
+          "image": "https://s.err.ee/photo/crop/2025/07/07/2929338h2b2at4.jpg"
+        },
+        {
+          "title": "Noorma: USA ja Hiina on jõudnud kosmoses patiseisuni",
+          "summary": "Professor Mart Noorma hinnangul on USA ja Hiina kosmoses patiseisuni jõudnud ja kumbki ei soovi teist rünnata.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610215555/noorma-usa-ja-hiina-on-joudnud-kosmoses-patiseisuni",
+          "date": "03.12.2026 14:20",
+          "image": "https://s.err.ee/photo/crop/2024/08/26/2524573hab5ft4.jpg"
+        },
         {
           "title": "Gaia teleskoop tõi avalikkuse ette ajaloo täpseima Linnutee 3D-kaardi",
           "summary": "Euroopa Kosmoseagentuur avaldas Gaia kosmoseteleskoobi andmekogu neljad versiooni, mis pakub ajaloo täpseimat 3D-kaarti miljarditest taevakehadest.",
@@ -30,6 +102,14 @@
           "link": "https://novaator.err.ee/1610213095/gaia-teleskoop-toi-avalikkuse-ette-ajaloo-tapseima-linnutee-3d-kaardi",
           "date": "02.12.2026 11:58",
           "image": "https://s.err.ee/photo/crop/2026/12/02/3905128hfcf0t4.jpg"
+        },
+        {
+          "title": "SWOT-satelliit aitas leida Läänemere lähtenivoomudelite nõrgad kohad",
+          "summary": "TalTechi teadlased näitasid uue satelliidiandmete abil Läänemere geoidi mudelpinna täpsust.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610212990/swot-satelliit-aitas-leida-laanemere-lahtenivoomudelite-norgad-kohad",
+          "date": "02.12.2026 08:56",
+          "image": "https://s.err.ee/photo/crop/2026/12/02/3904831hedd5t4.jpg"
         },
         {
           "title": "Teadlased leidsid kohvimarja kestadest tõhusaid antibakteriaalseid ühendeid",
@@ -56,9 +136,25 @@
           "link": "https://www.err.ee/1610215762/kalmus-sojalise-ohu-tase-piiri-taga-kasvanud-ei-ole",
           "date": "04.12.2026 12:52",
           "image": "https://s.err.ee/photo/crop/2026/04/26/3399055hc278t4.jpg"
+        },
+        {
+          "title": "Ukraina relvajõud teatasid 37 asula vabastamisest",
+          "summary": "Ukraina relvajõud teatasid 37 asula vabastamisest ning ründasid öösel Venemaal asuvaid objekte.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215384/ukraina-relvajoud-teatasid-37-asula-vabastamisest",
+          "date": "04.12.2026 04:08",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908011h9718t4.jpg"
         }
       ],
       "Välismaailm": [
+        {
+          "title": "OSCE on kriisis – puudub selgus, kuidas edasi",
+          "summary": "OSCE lõpetas oma aastakohtumise sügavas kriisis ja Ukraina sõja tõttu lõhestatuna.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595933",
+          "date": "04.12.2026 19:27",
+          "image": "https://f10.pmo.ee/5ZIdZMli97DjHWanUPrFLkX6UKs=/480x270/smart/nginx/o/2026/03/25/17527313t1hfe54.jpg"
+        },
         {
           "title": "ERR Ukrainas: Venemaa ründab pidevalt Kiievi sildu",
           "summary": "Kiiev valmistub järjekordseks sõjatalveks, kuna Venemaa rünnakud sihivad pidevalt linna sildu ja muud elutähtsat taristut.",
@@ -68,15 +164,71 @@
           "image": "https://s.err.ee/photo/crop/2026/12/04/3908041h8fcbt4.png"
         },
         {
+          "title": "Kohus mõistis Boltoni salastatud teabe ebaseadusliku säilitamise eest vangi",
+          "summary": "USA kohus mõistis endise riikliku julgeoleku nõuniku John Boltoni salastatud teabe säilitamise eest vangi.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216164/kohus-moistis-boltoni-salastatud-teabe-ebaseadusliku-sailitamise-eest-vangi",
+          "date": "04.12.2026 19:01",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908014ha3c4t4.jpg"
+        },
+        {
           "title": "Kreml üritab võltsitud telefonivestluse abil tõrjuda Euroopat Ukraina rahukõnelustelt",
           "summary": "Kreml kasutab propagandaks võltsitud telefonivestlust ja püüab tõrjuda Euroopat eemale tulevastest Ukraina rahukõnelustest.",
           "source": "uudised | ERR",
           "link": "https://www.err.ee/1610216035/kreml-uritab-voltsitud-telefonivestluse-abil-torjuda-euroopat-ukraina-rahukonelustelt",
           "date": "04.12.2026 16:47",
           "image": "https://s.err.ee/photo/crop/2026/09/20/3812761h8f3dt4.jpg"
+        },
+        {
+          "title": "ERR Brüsselis: venelaste viisataotlusi kontrollitakse edaspidi rangemalt",
+          "summary": "Euroopa Liit plaanib Vene kodanike viisataotlusi edaspidi rangemalt kontrollida ja piirata.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216008/err-brusselis-venelaste-viisataotlusi-kontrollitakse-edaspidi-rangemalt",
+          "date": "04.12.2026 16:36",
+          "image": "https://s.err.ee/photo/crop/2023/09/18/2080940h3901t4.jpg"
+        },
+        {
+          "title": "Bloomberg: Stubb ja Støre võtsid oktoobris Abramovitši abil ühendust Putiniga",
+          "summary": "Bloomberg: Stubb ja Støre võtsid oktoobris Abramovitši vahendusel ühendust Putiniga.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215969/bloomberg-stubb-ja-st-re-votsid-oktoobris-abramovitsi-abil-uhendust-putiniga",
+          "date": "04.12.2026 15:01",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907954h4779t4.jpg"
+        },
+        {
+          "title": "Aastaid rivaalitsenud Meloni ja Le Pen püüavad Roomas jõud ühendada",
+          "summary": "Itaalia peaminister Meloni ja Prantsusmaa poliitik Le Pen püüavad Roomas jõud ühendada.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215948/aastaid-rivaalitsenud-meloni-ja-le-pen-puuavad-roomas-joud-uhendada",
+          "date": "04.12.2026 14:29",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907909h07bdt4.jpg"
         }
       ],
       "Kultuur": [
+        {
+          "title": "Eesti Filharmoonia Kammerkoor esitleb Erkki-Sven Tüüri uut kooriteost",
+          "summary": "Eesti Filharmoonia Kammerkoor toob Valter Soosalu juhatusel esiettekandele Erkki-Sven Tüüri uue teose.",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610214724/eesti-filharmoonia-kammerkoor-esitleb-erkki-sven-tuuri-uut-kooriteost",
+          "date": "04.12.2026 16:53",
+          "image": "https://s.err.ee/photo/crop/2026/11/24/3894619h9303t4.webp"
+        },
+        {
+          "title": "Theatrumis jõuab lavale Jon Fosse eksistentsiaalne draama \"Kesk musta metsa\"",
+          "summary": "Lembit Peterson toob Theatrumis lavale oma neljanda Jon Fosse lavastuse \"Kesk musta metsa\".",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610215942/theatrumis-jouab-lavale-jon-fosse-eksistentsiaalne-draama-kesk-musta-metsa",
+          "date": "04.12.2026 16:52",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907915h86b6t4.jpg"
+        },
+        {
+          "title": "Hardi Volmeri käe all valmis Georg Lurichist animafilm \"Lurichi sild\"",
+          "summary": "Georg Juliuse 150. sünniaastapäeva puhul valmis Hardi Volmeri animafilm \"Lurichi sild\".",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610215885/hardi-volmeri-kae-all-valmis-georg-lurichist-animafilm-lurichi-sild",
+          "date": "04.12.2026 13:26",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907834he314t4.png"
+        },
         {
           "title": "Eesti lugejate ette jõudis kaks Arvo Pärdi elu ja loomingut avavat teost",
           "summary": "Eesti lugejateni jõudis kaks uut teost, mis avavad helilooja Arvo Pärdi elu ja loomemaailma.",
@@ -86,15 +238,63 @@
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907615h0238t4.jpg"
         },
         {
+          "title": "Teatri- ja muusikamuuseum pälvis Euroopa muuseumide aastaauhinna nominatsiooni",
+          "summary": "Eesti Teatri- ja muusikamuuseum pälvis Euroopa muuseumide aastaauhinna nominatsiooni.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610215654/teatri-ja-muusikamuuseum-palvis-euroopa-muuseumide-aastaauhinna-nominatsiooni",
+          "date": "04.12.2026 09:45",
+          "image": "https://s.err.ee/photo/crop/2026/03/26/3278184hf0f3t4.jpg"
+        },
+        {
+          "title": "Publikurekordi purustanud PÖFF-i külastas üle 96 000 filmisõbra",
+          "summary": "PÖFF püstitas tänavu uue publikurekordi, festivali külastas üle 96 000 filmisõbra.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214193/publikurekordi-purustanud-poff-i-kulastas-ule-96-000-filmisobra",
+          "date": "03.12.2026 09:54",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906382hc1cdt4.jpg"
+        },
+        {
           "title": "Mardi- ja kadrisandiks käimine lisati UNESCO vaimse kultuuripärandi nimekirja",
           "summary": "UNESCO lisas Hiinas toimunud istungil Eesti mardi- ja kadrisandiks käimise traditsiooni vaimse kultuuripärandi nimekirja.",
           "source": "kultuur | ERR",
           "link": "https://kultuur.err.ee/1610213887/mardi-ja-kadrisandiks-kaimine-lisati-unesco-vaimse-kultuuriparandi-nimekirja",
           "date": "03.12.2026 07:42",
           "image": "https://s.err.ee/photo/crop/2019/11/25/713305h975et4.jpg"
+        },
+        {
+          "title": "Galerii: Adamson-Ericu muuseumis näeb Eesti kunstiloo ühe suurima müstiku loomingut",
+          "summary": "Adamson-Ericu muuseumis avati Hermann Talviku loomingule pühendatud näitus \"Valguse teel\".",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610213416/galerii-adamson-ericu-muuseumis-naeb-eesti-kunstiloo-uhe-suurima-mustiku-loomingut",
+          "date": "02.12.2026 16:34",
+          "image": "https://s.err.ee/photo/crop/2026/12/01/3904147h6317t4.jpg"
+        },
+        {
+          "title": "Pildid: Tallinnas esilinastus Eesti kaastootmisel valminud ajalooline komöödia \"Presidendirööv\"",
+          "summary": "Tallinnas toimus Eesti kaastootmisel valminud Soome ajaloolise komöödia \"Presidendirööv\" esilinastus.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610213173/pildid-tallinnas-esilinastus-eesti-kaastootmisel-valminud-ajalooline-komoodia-presidendiroov",
+          "date": "02.12.2026 11:33",
+          "image": "https://s.err.ee/photo/crop/2026/12/02/3905110h4566t4.jpg"
+        },
+        {
+          "title": "Muba klaverikonkursil \"Eesti kõla\" osaleb tänavu üle 120 noore pianisti",
+          "summary": "Tallinna muusika- ja balletikoolis algas 14. üle-eestiline noorte pianistide konkurss \"Eesti kõla\".",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610212051/muba-klaverikonkursil-eesti-kola-osaleb-tanavu-ule-120-noore-pianisti",
+          "date": "02.12.2026 09:22",
+          "image": "https://s.err.ee/photo/crop/2026/12/01/3903730h0b3at4.jpg"
         }
       ],
       "Sport": [
+        {
+          "title": "Aigro oli Poolas kvalifikatsioonis 17., rootslanna tegi ajalugu",
+          "summary": "Artti Aigro ja Kaimar Vagul tagasid Poolas Wislas suusahüpete MK-etapil koha põhivõistlusele.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216170/aigro-oli-poolas-kvalifikatsioonis-17-rootslanna-tegi-ajalugu",
+          "date": "04.12.2026 19:25",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908044h3358t4.jpg"
+        },
         {
           "title": "Vassiljev MM-i loosist: maailmameistriga mängimine on eriline sündmus",
           "summary": "Eesti võrkpallikoondis pääses esmakordselt maailmameistrivõistlustele ning loositi alagruppi tiitlikaitsja Itaalia, Kanada ja Tšehhiga.",
@@ -104,12 +304,68 @@
           "image": "https://s.err.ee/photo/crop/2026/09/22/3815638h6f24t4.jpg"
         },
         {
+          "title": "Coetze püstitas lühirajaujumise MM-il teise maailmarekordi",
+          "summary": "Pieter Coetze püstitas lühirajaujumise MM-il Pekingis oma teise maailmarekordi.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216029/coetze-pustitas-luhirajaujumise-mm-il-teise-maailmarekordi",
+          "date": "04.12.2026 16:35",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907993h55a1t4.jpg"
+        },
+        {
+          "title": "Eesti jalgpallikohtunikud mõistavad õigust otsustavates MM-valikmängudes",
+          "summary": "Kaks Eesti jalgpallikohtunikku mõistavad õigust naiste MM-valiksarja play-off'is.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216011/eesti-jalgpallikohtunikud-moistavad-oigust-otsustavates-mm-valikmangudes",
+          "date": "04.12.2026 16:05",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907984hacb9t4.jpg"
+        },
+        {
+          "title": "Suurturniiri kaotusega alustanud Kooli tiim kogub Singapuris enesekindlust",
+          "summary": "E-sportlane Robin \"ropz\" Kool kogub Singapuris toimuval turniiril Team Vitalityga enesekindlust.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610215726/suurturniiri-kaotusega-alustanud-kooli-tiim-kogub-singapuris-enesekindlust",
+          "date": "04.12.2026 12:11",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907681hd9e2t4.jpg"
+        },
+        {
+          "title": "Kristjan Ilves näitas proovivõistlusel parimat lendu",
+          "summary": "Kristjan Ilves näitas Trondheimi maailmakarikaetapi proovivõistlusel parimat lendu.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610215642/kristjan-ilves-naitas-proovivoistlusel-parimat-lendu",
+          "date": "04.12.2026 09:38",
+          "image": "https://s.err.ee/photo/crop/2026/11/27/3899608hd5c2t4.jpg"
+        },
+        {
           "title": "Kurve peljanud Tuuli Tomingas tuli Hochfilzeni sprindis 11. kohale",
           "summary": "Laskesuusataja Tuuli Tomingas saavutas Hochfilzeni MK-etapil naiste sprindis 11. koha.",
           "source": "sport | ERR",
           "link": "https://sport.err.ee/1610215441/kurve-peljanud-tuuli-tomingas-tuli-hochfilzeni-sprindis-11-kohale",
           "date": "04.12.2026 06:51",
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907351he8a4t4.jpg"
+        },
+        {
+          "title": "Tribuntsov: vahel oled Euroopa meister, vahel ei saa poolfinaalist edasi",
+          "summary": "Eneli Jefimova saavutas lühiraja MM-il 100 meetri rinnuliujumises neljanda koha.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610214715/tribuntsov-vahel-oled-euroopa-meister-vahel-ei-saa-poolfinaalist-edasi",
+          "date": "03.12.2026 15:25",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3907090h37a0t4.jpg"
+        },
+        {
+          "title": "Ironman Tallinna täispikk distants müüdi esmakordselt välja",
+          "summary": "Ironman Tallinna täispikk distants müüdi esimest korda ajaloos välja.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610214439/ironman-tallinna-taispikk-distants-muudi-esmakordselt-valja",
+          "date": "03.12.2026 13:41",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906931he079t4.jpg"
+        },
+        {
+          "title": "Max Verstappen debüteerib kuulsal 24 tunni sõidul",
+          "summary": "Max Verstappen debüteerib jaanuaris mainekal Daytona 24 tunni sõidul.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610213980/max-verstappen-debuteerib-kuulsal-24-tunni-soidul",
+          "date": "03.12.2026 09:17",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906355hb66at4.jpg"
         }
       ],
       "Meelelahutus": [
@@ -128,6 +384,38 @@
           "link": "https://kultuur.err.ee/1610215876/kikumu-festivalil-esinevad-tuleval-aastal-princess-nokia-paris-jackson-ja-mahavok",
           "date": "04.12.2026 13:09",
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907822h88fft4.jpg"
+        },
+        {
+          "title": "Maovähendusoperatsiooni läbinud: elustiili muutmata pole võimalik kaalu hoida",
+          "summary": "Maovähendusoperatsiooni läbinud Kätlin Ilves rääkis \"Terevisioonis\", et kaalu hoidmiseks on vajalik elustiili muuta.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610215699/maovahendusoperatsiooni-labinud-elustiili-muutmata-pole-voimalik-kaalu-hoida",
+          "date": "04.12.2026 11:07",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907693h4ec2t4.png"
+        },
+        {
+          "title": "Martin Villig: püüan annetada poole oma aastasest sissetulekust heategevuseks",
+          "summary": "Ettevõtja Martin Villig rääkis heategevuseks annetamisest ja läbipaistvate organisatsioonide usaldamisest.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610213932/martin-villig-puuan-annetada-poole-oma-aastasest-sissetulekust-heategevuseks",
+          "date": "03.12.2026 09:08",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906193hc986t4.png"
+        },
+        {
+          "title": "85-aastane Tiina Park: huvi maailma vastu ei kao mul kunagi",
+          "summary": "Täna 85. sünnipäeva tähistav ajakirjanik Tiina Park jagas oma elurõõmu ja huvi maailma vastu.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610213794/85-aastane-tiina-park-huvi-maailma-vastu-ei-kao-mul-kunagi",
+          "date": "03.12.2026 06:43",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906064h5ec2t4.png"
+        },
+        {
+          "title": "Russell Crowe: minu jaoks on näitlemine ja muusika omavahel põimunud",
+          "summary": "Russell Crowe rääkis intervjuus, kuidas näitlemine ja muusika on tema jaoks omavahel põimunud.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610212798/russell-crowe-minu-jaoks-on-naitlemine-ja-muusika-omavahel-poimunud",
+          "date": "02.12.2026 08:22",
+          "image": "https://s.err.ee/photo/crop/2026/07/15/3704191h7a4dt4.jpg"
         }
       ],
       "Varia": [
@@ -146,6 +434,38 @@
           "link": "https://www.err.ee/1610216158/laupaeval-pusib-ilma-sajuta-kuid-udune",
           "date": "04.12.2026 19:26",
           "image": "https://s.err.ee/photo/crop/2025/12/04/3115339ha088t4.jpg"
+        },
+        {
+          "title": "NIMEKIRI ⟩ Mis on eestlaste lemmitoit? Raadio Elmar selgitas välja",
+          "summary": "Raadio Elmar selgitas kuulajate seas välja Eesti lemmiktoidu.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595670",
+          "date": "04.12.2026 17:50",
+          "image": "https://f9.pmo.ee/kjXcHMyXP11A9UmQVaissJG4wyA=/480x270/filters:focal(369x259:663x432)/nginx/o/2023/12/20/15791988t1hda75.jpg"
+        },
+        {
+          "title": "UUS TREND ⟩ Kust saab head kraami? Linnakorilased teavad täpselt, kuidas säästa hunnik raha",
+          "summary": "Eestlased on elukalliduse tõustes hakanud rohkem kasutama nutikaid säästunippe ja korilust.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8594389",
+          "date": "04.12.2026 17:35",
+          "image": "https://f8.pmo.ee/LTocAl6dT35v94qMR57RSjs9kSw=/480x270/filters:focal(281x194:1046x460)/nginx/o/2026/12/03/18069741t1hdb5c.jpg"
+        },
+        {
+          "title": "NÄDALA REIS ⟩ Maailma suurimas «stanis»",
+          "summary": "Kasahstan on maailma suurim sisemaaline riik, kus on ilusad loodusvaated ja mäed.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8594358",
+          "date": "04.12.2026 16:30",
+          "image": "https://f7.pmo.ee/ZVwPpUDhb6-YntCIfoYewmBgRZY=/480x270/smart/nginx/o/2026/12/02/18068785t1hdd65.jpg"
+        },
+        {
+          "title": "Keelesäuts. Oinarumal ohlokraat läks oopiumikõrtsi",
+          "summary": "Eesti Keele Instituudi nooremteadlane tutvustab o-tähega algavaid vanu sõnu.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610215675/keelesauts-oinarumal-ohlokraat-laks-oopiumikortsi",
+          "date": "04.12.2026 10:04",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907624h456bt4.jpg"
         }
       ]
     },
@@ -158,6 +478,14 @@
           "link": "https://pmo.ee/8595849",
           "date": "04.12.2026 15:26",
           "image": "https://f10.pmo.ee/bLtQ_ZC6FTZIYtPm4A2f_6TYmt8=/480x270/filters:focal(404x2047:2180x3312)/nginx/o/2026/12/04/18072301t1h2aa5.jpg"
+        },
+        {
+          "title": "Kaspar Kokk nimetas Isamaa keelatud rahastamise kohtuasja farsiks",
+          "summary": "Kaspar Kokk nimetas Isamaa keelatud rahastamise kohtuasja farsiks.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595644",
+          "date": "04.12.2026 12:22",
+          "image": "https://f11.pmo.ee/P9pTqk0U7yVgan3iWd327hvN6GM=/480x270/smart/nginx/o/2025/10/27/17243931t1h144a.jpg"
         }
       ],
       "Majandus": [
@@ -168,6 +496,14 @@
           "link": "https://pmo.ee/8595526",
           "date": "04.12.2026 11:28",
           "image": "https://f12.pmo.ee/zDB8imP7C0Euw45BMaF826bo4fs=/480x270/smart/nginx/o/2025/12/06/17322445t1h7f23.jpg"
+        },
+        {
+          "title": "REEDENE RÕÕM ⟩ Aasta tööstur Jüri Külvik: raha liigub sinna, kus ettevõtja tunneb, et teda oodatakse",
+          "summary": "Aasta tööstur Jüri Külvik leiab, et raha liigub sinna, kus ettevõtja tunneb end oodatuna.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8593995",
+          "date": "04.12.2026 05:41",
+          "image": "https://f10.pmo.ee/fNGLT41qx--JQEsT4-Aigipre20=/480x270/filters:focal(2466x477:3906x1377)/nginx/o/2026/12/02/18067993t1h0586.jpg"
         }
       ],
       "Teadus": [
@@ -182,15 +518,55 @@
       ],
       "Haridus": [
         {
+          "title": "Tartu teadlase kogu 1423 vetsupaberiümbrist andsid tõuke veidraks näituseks",
+          "summary": "Tartu Ülikooli raamatukogus on vaatamiseks väljas omapärane näitus vetsupaberiümbristest.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8594833",
+          "date": "04.12.2026 07:45",
+          "image": "https://f12.pmo.ee/GqbhFYh-vYkvDd6jtEKlcMfd6iE=/480x270/filters:focal(2277x151:4025x2069)/nginx/o/2026/12/03/18069843t1h7aeb.jpg"
+        },
+        {
+          "title": "Spordivõistluste medalipaelad sobivad ka juustesse või õlale",
+          "summary": "Tartu Mart Reiniku kooli õpilaste idee anda spordimedalipaeltele uus elu võitis noortehäkatoni.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595032",
+          "date": "03.12.2026 14:22",
+          "image": "https://f10.pmo.ee/oQ2N7whWCdNnVOnNn_LinkdSO_U=/480x270/smart/nginx/o/2026/12/03/18070311t1h7b98.jpg"
+        },
+        {
           "title": "Tartu Ülikooli muuseumis märgitakse ära oluline tähtpäev ajalookonverentsiga Nõukogude ülikoolielust",
           "summary": "Tartu Ülikooli muuseumis toimub aastakonverents, mis keskendub Nõukogudeaegsele ülikoolielule ja mälupraktikatele.",
           "source": "Tartu Linnavalitsus",
           "link": "https://tartu.ee/uudised/tartu-ulikooli-muuseumis-margitakse-ara-oluline-tahtpaev-ajalookonverentsiga-noukogude",
           "date": "03.12.2026 12:30",
           "image": "https://tartu.ee/sites/default/files/2026-12/T%C3%9CM_aastakonverents2025_MariaKilk.jpg"
+        },
+        {
+          "title": "Tartu 2024 Extended noorteprogramm ootab uusi lennulisi",
+          "summary": "Tartu 2024 Extended noorteprogramm ootab uusi osalejaid oma kuuendasse lendu.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/tartu-2024-extended-noorteprogramm-ootab-uusi-lennulisi",
+          "date": "03.12.2026 09:29",
+          "image": "https://tartu.ee/sites/default/files/2026-12/IMG_7320-Enhanced-NR.jpg"
         }
       ],
       "Kultuur": [
+        {
+          "title": "Eesti Filharmoonia Kammerkoor esitleb Erkki-Sven Tüüri uut kooriteost",
+          "summary": "Eesti Filharmoonia Kammerkoor esitab Tartus Erkki-Sven Tüüri uut kooriteost.",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610214724/eesti-filharmoonia-kammerkoor-esitleb-erkki-sven-tuuri-uut-kooriteost",
+          "date": "04.12.2026 16:53",
+          "image": "https://s.err.ee/photo/crop/2026/11/24/3894619h9303t4.webp"
+        },
+        {
+          "title": "PILDID ⟩ Rongisõidunäitus avanes lauluga vanast vaksalist",
+          "summary": "Tartu raudteevaksalis avati näitus, mis tähistab Tallinna-Tapa-Tartu raudteeliini 150. aastapäeva.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595618",
+          "date": "04.12.2026 11:45",
+          "image": "https://f10.pmo.ee/-eNikOAS-tQxMFbEGyGJ7EjeZ8g=/480x270/filters:focal(1296x720:1387x874)/nginx/o/2026/12/04/18071783t1hcbd7.jpg"
+        },
         {
           "title": "Nick Cave esineb tuleval aastal Tartus koos Radioheadi bassistiga",
           "summary": "Tuleva aasta augustis astub Tartu lauluväljakul üles muusik Nick Cave koos Radioheadi bassimehe Colin Greenwoodiga.",
@@ -198,6 +574,30 @@
           "link": "https://kultuur.err.ee/1610215735/nick-cave-esineb-tuleval-aastal-tartus-koos-radioheadi-bassistiga",
           "date": "04.12.2026 11:18",
           "image": "https://s.err.ee/photo/crop/2022/08/20/1575805hf013t4.jpg"
+        },
+        {
+          "title": "Nick Cave esineb tuleval suvel Tartu lauluväljakul",
+          "summary": "Nick Cave esineb järgmise aasta augustis Tartu lauluväljakul.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595610",
+          "date": "04.12.2026 11:02",
+          "image": "https://f10.pmo.ee/aEMMu2hHUp2xhr9pF64ZYaWTDQw=/480x270/smart/nginx/o/2022/08/19/14769696t1hc745.jpg"
+        },
+        {
+          "title": "PILDID ⟩ Müüki tuli röögatult kallis korter. Kas vääriline hind või odav reklaamitrikk?",
+          "summary": "Tartu vanalinna ajaloolises Knorringu aadlimajas tuli müüki erakordselt kallis luksuskorter.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595103",
+          "date": "03.12.2026 16:14",
+          "image": "https://f10.pmo.ee/-krNqkd2dWZYZPUVxlB_LrPjx2E=/480x270/smart/nginx/o/2026/12/03/18070511t1haccc.jpg"
+        },
+        {
+          "title": "Tartu Uues Teatris jõuab publiku ette noortele vaatajatele mõeldud lavastus \"Niinagu\"",
+          "summary": "Tartu Uues Teatris esietendus lastele mõeldud lavastus \"Niinagu\".",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610212840/tartu-uues-teatris-jouab-publiku-ette-noortele-vaatajatele-moeldud-lavastus-niinagu",
+          "date": "02.12.2026 12:49",
+          "image": "https://s.err.ee/photo/crop/2026/12/02/3904660he231t4.jpg"
         },
         {
           "title": "Tartu Elektriteater tähistab David Bowie 80. sünniaastapäeva retrospektiiviga",
@@ -210,15 +610,39 @@
       ],
       "Sport": [
         {
+          "title": "FC Elvat hakkab Premium liiga poole vedama Roman Kožuhhovski",
+          "summary": "FC Elva uueks peatreeneriks saab kogenud Roman Kožuhhovski.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216074/fc-elvat-hakkab-premium-liiga-poole-vedama-roman-kozuhhovski",
+          "date": "04.12.2026 17:11",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907996ha286t4.jpg"
+        },
+        {
           "title": "Bigbank pääses pärast kuuegeimilist lahingut karikafinaali",
           "summary": "Tartu Bigbank alistas pingelises Aadu Luukase karikavõistluste poolfinaalis Võru Barruse kuldse geimiga ja tagas koha finaalis.",
           "source": "sport | ERR",
           "link": "https://sport.err.ee/1610214862/bigbank-paases-parast-kuuegeimilist-lahingut-karikafinaali",
           "date": "03.12.2026 20:38",
           "image": "https://s.err.ee/photo/crop/2026/12/03/3907297h02det4.jpg"
+        },
+        {
+          "title": "Rae naiskond jõudis esimesena karikafinaali",
+          "summary": "Tartu Ülikool/Bigbank haaras võrkpalli naiste karikavõistluste poolfinaalis edu.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610214196/rae-naiskond-joudis-esimesena-karikafinaali",
+          "date": "03.12.2026 10:13",
+          "image": "https://s.err.ee/photo/crop/2026/10/17/3847496hcdd6t4.jpg"
         }
       ],
       "Meelelahutus": [
+        {
+          "title": "Sündmusterohke nädalalõpp toob Tartu jõululinnas lavale armastatud muusikud",
+          "summary": "Tartu jõululinn pakub nädalavahetusel külastajatele tantsuõpet ja meeleolukaid kontserte.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/sundmusterohke-nadalalopp-toob-tartu-joululinnas-lavale-armastatud-muusikud",
+          "date": "04.12.2026 11:56",
+          "image": "https://tartu.ee/sites/default/files/2026-12/Peeter-Paaver_DJI_20261114132925_0143_D-%282%29.jpg"
+        },
         {
           "title": "Eurovisiooni võitnud Kalush Orchestra astub veebruaris üles ka Tartus",
           "summary": "Ukraina folk-räpiansambel Kalush Orchestra annab veebruaris kontserdi Tartu Genialistide klubis.",
@@ -228,12 +652,20 @@
           "image": "https://f11.pmo.ee/puIi9ebU9SK9z0uUJcRPNged4OE=/480x270/smart/nginx/o/2026/12/04/18071809t1hf1a4.jpg"
         },
         {
-          "title": "Sündmusterohke nädalalõpp toob Tartu jõululinnas lavale armastatud muusikud",
-          "summary": "Tartu jõululinn pakub nädalavahetusel külastajatele tantsuõpet ja meeleolukaid kontserte.",
+          "title": "Tartu linn kutsub vähekindlustatud linnaelanikke jõululõunale",
+          "summary": "Tartu linn ja Tartu Pauluse kogudus korraldavad vähekindlustatud linnaelanikele tasuta jõululõuna.",
           "source": "Tartu Linnavalitsus",
-          "link": "https://tartu.ee/uudised/sundmusterohke-nadalalopp-toob-tartu-joululinnas-lavale-armastatud-muusikud",
-          "date": "04.12.2026 11:56",
-          "image": "https://tartu.ee/sites/default/files/2026-12/Peeter-Paaver_DJI_20261114132925_0143_D-%282%29.jpg"
+          "link": "https://tartu.ee/uudised/tartu-linn-kutsub-vahekindlustatud-linnaelanikke-joululounale",
+          "date": "03.12.2026 10:48",
+          "image": "https://tartu.ee/sites/default/files/2026-12/2023_05_27%20Kodu%2C%20Elva%2C%20J%C3%B5geva%2C%20P%C3%B5ltsamaa%2C%20Tartu%205%20Tartu%20DJI_0152%20nw%2B%20Tartu%2C%20Riia%20tn%2C%20Pauluse%20kirik_1680.jpg"
+        },
+        {
+          "title": "Tartu tõstab lastetoetusi",
+          "summary": "Tartu linnavolikogu otsusega tõusevad uuest aastast laste sünnitoetus ja koolitoetus.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/tartu-tostab-lastetoetusi",
+          "date": "03.12.2026 06:36",
+          "image": "https://tartu.ee/sites/default/files/2026-10/20260615_ManaKaasik_Ta%CC%88heTERA-lasteaed-28.jpg"
         }
       ],
       "Varia": [
@@ -244,6 +676,22 @@
           "link": "https://pmo.ee/8595868",
           "date": "04.12.2026 16:23",
           "image": "https://f10.pmo.ee/AKDoOP-lrIpdm1Vki6v08Nwee_g=/480x270/filters:focal(154x259:1151x943)/nginx/o/2026/12/04/18072457t1h34d0.jpg"
+        },
+        {
+          "title": "Selgusid konkursi HEA TEGU 2026 laureaadid ja Aasta küla 2026",
+          "summary": "Selgusid Tartumaa konkursi Hea Tegu 2026 laureaadid ja Aasta küla 2026.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/selgusid-konkursi-hea-tegu-2026-laureaadid-ja-aasta-kula-2026",
+          "date": "04.12.2026 12:49",
+          "image": "https://tartu.ee/sites/default/files/2026-12/Tartumaa-Hea-tegu-2026_Autor-Katrin-Sisask.jpg"
+        },
+        {
+          "title": "PILDID ⟩ Tartumaa noorte harijad, toidupäästja ja kogukondade ühendajad pälvisid tunnustuse",
+          "summary": "Tartumaa tunnustamiskonkursil Hea Tegu 2026 autasustati piirkonna silmapaistvamaid kogukonna hoidjaid.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595147",
+          "date": "04.12.2026 08:51",
+          "image": "https://f11.pmo.ee/MxZncXWi3InIqqdDiahzDWYk0MI=/480x270/smart/nginx/o/2026/12/04/18071435t1h3732.jpg"
         },
         {
           "title": "PILDID VISIIDILT ⟩ President Ülle Madise kiitis heaks nii kerkiva Siuru kui ka Tartu kriisivalmiduse",
@@ -270,6 +718,22 @@
           "link": "https://pmo.ee/8595536",
           "date": "04.12.2026 09:56",
           "image": "https://f12.pmo.ee/8Zp8lo-a_uG6zAgzbCpnRvI_rVs=/480x270/filters:focal(1682x905:3734x2436)/nginx/o/2026/12/04/18071769t1h170f.jpg"
+        },
+        {
+          "title": "Politsei otsib Tartus juhtunud liiklusõnnetuse põhjustanud autojuhti ning pealtnägijaid",
+          "summary": "Tartus Vapramäe tänaval sõitis seni tuvastamata auto otsa jalakäijale ja lahkus sündmuskohalt.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595409",
+          "date": "04.12.2026 07:53",
+          "image": "https://f11.pmo.ee/CdU3WamJ7fIUaPHEsho4g96xSTs=/480x270/smart/nginx/o/2026/12/04/18071375t1h747d.jpg"
+        },
+        {
+          "title": "Rongiga saab peagi sõita Daugavpilsi",
+          "summary": "Tallinnast ja Tartust saab varsti rongiga sõita otse Läti suuruselt teise linna Daugavpilsi.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8594976",
+          "date": "03.12.2026 13:25",
+          "image": "https://f7.pmo.ee/QHHGNYsjvCHmi9FjqWkMXNnxezM=/480x270/filters:focal(1297x1951:2209x2279)/nginx/o/2026/01/04/17371953t1hec23.jpg"
         }
       ]
     }
