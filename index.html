@@ -35,84 +35,189 @@
             background-color: var(--bg);
             color: var(--text);
             line-height: 1.5;
-            max-width: 820px;
+            max-width: 1180px;
             margin: 0 auto;
-            padding: 20px 16px;
+            padding: 18px 16px 32px;
         }
         header {
             border-bottom: 2px solid var(--border);
-            padding-bottom: 14px;
-            margin-bottom: 24px;
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        h1 { margin: 0; font-size: 1.6rem; }
-        .updated { color: var(--muted); font-size: 0.85rem; }
-        .region-section {
-            margin-bottom: 36px;
-        }
-        .region-title {
-            font-size: 1.35rem;
-            margin: 0 0 14px 0;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--border);
-            color: var(--accent);
-        }
-        .category-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 16px;
-        }
-        .category-card {
-            background-color: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 12px;
-            padding: 24px 20px;
-            cursor: pointer;
-            text-align: left;
-            transition: transform 0.15s, border-color 0.15s, filter 0.15s;
+            padding-bottom: 12px;
+            margin-bottom: 18px;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .header-left {
+            display: flex;
+            align-items: baseline;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        h1 { margin: 0; font-size: 1.55rem; }
+        .updated { color: var(--muted); font-size: 0.85rem; }
+
+        /* Otsinguriba päises */
+        .search-bar-wrap {
+            position: relative;
+            width: 340px;
+            max-width: 100%;
+        }
+        .search-input {
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 8px 34px 8px 12px;
             color: var(--text);
+            font-size: 0.9rem;
+            outline: none;
+            transition: border-color 0.15s;
         }
-        .category-card:hover {
-            transform: translateY(-2px);
+        .search-input::placeholder { color: var(--muted); }
+        .search-input:focus { border-color: var(--accent); }
+        .search-clear {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: transparent;
+            border: none;
+            color: var(--muted);
+            font-size: 1.1rem;
+            cursor: pointer;
+            padding: 2px 6px;
+        }
+        .search-clear:hover { color: var(--text); }
+
+        /* Kaheveeruline põhivaade: vasakul kleepuv menüü, paremal uudised */
+        .app-layout {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+        }
+        .sidebar {
+            width: 275px;
+            flex-shrink: 0;
+            position: sticky;
+            top: 16px;
+            max-height: calc(100vh - 32px);
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        /* Peenike kerimisriba külgmenüüle */
+        .sidebar::-webkit-scrollbar { width: 5px; }
+        .sidebar::-webkit-scrollbar-track { background: transparent; }
+        .sidebar::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 4px;
+        }
+
+        .sidebar-region {
+            margin-bottom: 18px;
+        }
+        .sidebar-region:last-child {
+            margin-bottom: 0;
+        }
+        .sidebar-region-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: var(--accent);
+            margin: 0 0 8px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--border);
+            font-weight: 700;
+        }
+        .sidebar-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .sidebar-btn {
+            width: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 8px 11px;
+            cursor: pointer;
+            text-align: left;
+            color: var(--text);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.12s, border-color 0.12s, filter 0.12s, box-shadow 0.12s;
+            opacity: 0.88;
+        }
+        .sidebar-btn:hover {
+            opacity: 1;
+            filter: brightness(1.1);
+            border-color: rgba(255, 255, 255, 0.35);
+        }
+        .sidebar-btn.active {
+            opacity: 1;
             border-color: var(--accent);
-            filter: brightness(1.08);
+            box-shadow: 0 0 0 1px var(--accent), 0 4px 12px rgba(0, 0, 0, 0.3);
+            filter: brightness(1.14);
         }
-        .category-title { font-size: 1.15rem; font-weight: 600; }
-        .category-count {
-            background: rgba(15, 23, 42, 0.45);
+        .sidebar-cat-name {
+            font-size: 0.93rem;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .sidebar-counts {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+        .sidebar-today {
+            background: rgba(56, 189, 248, 0.25);
+            color: #e0f2fe;
+            font-weight: 700;
+            font-size: 0.72rem;
+            padding: 1px 6px;
+            border-radius: 10px;
+            border: 1px solid rgba(56, 189, 248, 0.45);
+        }
+        .sidebar-total {
+            background: rgba(15, 23, 42, 0.5);
             color: var(--text);
             font-weight: 600;
-            font-size: 0.9rem;
-            padding: 4px 10px;
-            border-radius: 20px;
+            font-size: 0.78rem;
+            padding: 1px 7px;
+            border-radius: 10px;
             border: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        /* Parem uudiste ala */
+        .content-area {
+            flex: 1;
+            min-width: 0;
         }
         .view-header {
             display: flex;
             align-items: center;
-            gap: 14px;
-            margin-bottom: 20px;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
             flex-wrap: wrap;
         }
-        .back-btn {
-            background: var(--card-bg);
-            color: var(--text);
-            border: 1px solid var(--border);
-            padding: 8px 14px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 0.95rem;
-            font-weight: 500;
+        .view-title {
+            margin: 0;
+            font-size: 1.3rem;
+            color: var(--accent);
         }
-        .back-btn:hover { border-color: var(--accent); }
-        .view-title { margin: 0; font-size: 1.35rem; color: var(--accent); }
+        .view-subtitle {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
 
         /* Tänased uudised (põhivärvid) */
         .news-card {
@@ -120,12 +225,13 @@
             border: 1px solid var(--border);
             border-left: 4px solid var(--accent);
             border-radius: 10px;
-            padding: 18px;
+            padding: 16px 18px;
             margin-bottom: 14px;
             display: flex;
             justify-content: space-between;
             align-items: stretch;
             gap: 16px;
+            transition: opacity 0.2s;
         }
         .news-content {
             flex: 1;
@@ -160,20 +266,23 @@
             border-left: 4px solid #475569;
             color: var(--text-older);
         }
-        .news-card.older-news .news-number {
+        .news-card.older-news .news-number { color: var(--muted); }
+        .news-card.older-news .news-title a { color: var(--text-older); }
+        .news-card.older-news .news-title a:hover { color: var(--accent); }
+        .news-card.older-news .news-summary { opacity: 0.78; }
+        .news-card.older-news .news-thumb { opacity: 0.82; }
+
+        /* Juba loetud uudis */
+        .news-card.read-news { opacity: 0.66; }
+        .badge-read {
+            background: rgba(148, 163, 184, 0.15);
             color: var(--muted);
-        }
-        .news-card.older-news .news-title a {
-            color: var(--text-older);
-        }
-        .news-card.older-news .news-title a:hover {
-            color: var(--accent);
-        }
-        .news-card.older-news .news-summary {
-            opacity: 0.78;
-        }
-        .news-card.older-news .news-thumb {
-            opacity: 0.82;
+            border: 1px solid rgba(148, 163, 184, 0.3);
+            padding: 1px 6px;
+            border-radius: 6px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-left: 6px;
         }
 
         .badge-today {
@@ -185,6 +294,14 @@
             font-size: 0.72rem;
             font-weight: 700;
             margin-right: 6px;
+        }
+        .badge-cat {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-older);
+            padding: 1px 7px;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            margin-left: 6px;
         }
 
         .news-meta {
@@ -200,12 +317,32 @@
             gap: 6px;
         }
         .news-number { color: var(--accent); font-weight: 700; margin-right: 6px; }
-        .news-title { margin: 0 0 8px 0; font-size: 1.15rem; line-height: 1.35; }
+        .news-title { margin: 0 0 8px 0; font-size: 1.12rem; line-height: 1.35; }
         .news-title a { color: var(--text); text-decoration: none; }
         .news-title a:hover { color: var(--accent); text-decoration: underline; }
-        .news-summary { margin: 0; font-size: 0.95rem; opacity: 0.9; }
+        .news-summary { margin: 0; font-size: 0.94rem; opacity: 0.9; }
         .hidden { display: none; }
 
+        /* Mobiili- ja kitsama ekraani kohandus */
+        @media (max-width: 820px) {
+            .app-layout {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                position: static;
+                max-height: none;
+                overflow-y: visible;
+            }
+            .sidebar-list {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+                gap: 6px;
+            }
+            .search-bar-wrap {
+                width: 100%;
+            }
+        }
         @media (max-width: 560px) {
             .news-thumb-link {
                 width: 105px;
@@ -218,19 +355,33 @@
 <body>
 
 <header>
-    <h1>Päevauudised</h1>
-    <div class="updated" id="updated-time">Laadin andmeid...</div>
+    <div class="header-left">
+        <h1>Päevauudised</h1>
+        <div class="updated" id="updated-time">Laadin andmeid...</div>
+    </div>
+    <div class="search-bar-wrap">
+        <input
+            type="text"
+            id="search-input"
+            class="search-input"
+            placeholder="Otsi uudiseid või allikat..."
+            oninput="handleSearch(this.value)"
+        >
+        <button id="search-clear" class="search-clear hidden" onclick="clearSearch()" title="Tühjenda otsing">&times;</button>
+    </div>
 </header>
 
-<main id="home-view"></main>
+<div class="app-layout">
+    <aside class="sidebar" id="sidebar-nav"></aside>
 
-<section id="articles-view" class="hidden">
-    <div class="view-header">
-        <button class="back-btn" onclick="showHome()">&larr; Tagasi</button>
-        <h2 class="view-title" id="selected-category-title"></h2>
-    </div>
-    <div id="news-list"></div>
-</section>
+    <main class="content-area">
+        <div class="view-header">
+            <h2 class="view-title" id="active-view-title">Laadin uudiseid...</h2>
+            <span class="view-subtitle" id="active-view-subtitle"></span>
+        </div>
+        <div id="news-list"></div>
+    </main>
+</div>
 
 <script>
     const REGION_CATEGORIES = {
@@ -272,8 +423,33 @@
         "Liiklus": "var(--cat-liiklus)"
     };
 
+    const READ_STORAGE_KEY = "minu_uudised_read_links_v1";
     let regionsData = {};
     let todayDatePrefix = "";
+    let readLinks = new Set();
+    let activeRegion = "Eesti uudised";
+    let activeCategory = "Poliitika";
+
+    function loadReadLinks() {
+        try {
+            const saved = JSON.parse(localStorage.getItem(READ_STORAGE_KEY) || "[]");
+            readLinks = new Set(saved);
+        } catch (e) {
+            readLinks = new Set();
+        }
+    }
+
+    function markAsRead(link, cardEl) {
+        if (!link) return;
+        readLinks.add(link);
+        try {
+            const arr = Array.from(readLinks).slice(-400);
+            localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(arr));
+        } catch (e) {}
+        if (cardEl && !cardEl.classList.contains("read-news")) {
+            cardEl.classList.add("read-news");
+        }
+    }
 
     function getTodayPrefix() {
         const now = new Date();
@@ -285,97 +461,181 @@
 
     async function init() {
         todayDatePrefix = getTodayPrefix();
+        loadReadLinks();
         try {
             const response = await fetch('news.json?t=' + new Date().getTime());
             const data = await response.json();
             
             document.getElementById('updated-time').textContent = 'Viimase 3 päeva uudised · Uuendatud: ' + data.updated_at;
             regionsData = data.regions || {};
-            renderHome();
+            renderSidebar();
+            selectCategory(activeRegion, activeCategory, false);
         } catch (err) {
-            document.getElementById('home-view').innerHTML = 
+            document.getElementById('news-list').innerHTML = 
                 '<p>Uudiste laadimine ebaõnnestus. Kontrolli, et news.json fail on uuendatud.</p>';
         }
     }
 
-    function renderHome() {
-        const home = document.getElementById('home-view');
-        home.innerHTML = Object.keys(REGION_CATEGORIES).map(region => {
+    function renderSidebar(isSearching = false) {
+        const sidebar = document.getElementById('sidebar-nav');
+        sidebar.innerHTML = Object.keys(REGION_CATEGORIES).map(region => {
             const catMap = regionsData[region] || {};
             const categories = REGION_CATEGORIES[region];
-            const cardsHtml = categories.map(cat => {
-                const count = (catMap[cat] || []).length;
+            const buttonsHtml = categories.map(cat => {
+                const items = catMap[cat] || [];
+                const totalCount = items.length;
+                const todayCount = items.filter(it => !it.date || it.date.startsWith(todayDatePrefix)).length;
                 const bgColor = CATEGORY_COLORS[cat] || "var(--card-bg)";
+                const isActive = !isSearching && activeRegion === region && activeCategory === cat;
+                const todayBadge = todayCount > 0 ? `<span class="sidebar-today" title="Tänased uudised">+${todayCount}</span>` : '';
+
                 return `
-                    <button class="category-card" style="background-color: ${bgColor};" onclick="openCategory('${region}', '${cat}')">
-                        <span class="category-title">${cat}</span>
-                        <span class="category-count">${count}</span>
+                    <button
+                        class="sidebar-btn ${isActive ? 'active' : ''}"
+                        style="background-color: ${bgColor};"
+                        onclick="selectCategory('${region}', '${cat}', true)"
+                    >
+                        <span class="sidebar-cat-name">${cat}</span>
+                        <span class="sidebar-counts">
+                            ${todayBadge}
+                            <span class="sidebar-total" title="Kokku viimase 3 päeva jooksul">${totalCount}</span>
+                        </span>
                     </button>
                 `;
             }).join('');
 
             return `
-                <section class="region-section">
-                    <h2 class="region-title">${region}</h2>
-                    <div class="category-grid">
-                        ${cardsHtml}
+                <div class="sidebar-region">
+                    <h2 class="sidebar-region-title">${region}</h2>
+                    <div class="sidebar-list">
+                        ${buttonsHtml}
                     </div>
-                </section>
+                </div>
             `;
         }).join('');
     }
 
-    function openCategory(region, category) {
+    function renderArticleCard(item, idx, extraTag = "") {
+        const isToday = !item.date || item.date.startsWith(todayDatePrefix);
+        const isRead = readLinks.has(item.link);
+        const cardClass = [
+            'news-card',
+            isToday ? '' : 'older-news',
+            isRead ? 'read-news' : ''
+        ].filter(Boolean).join(' ');
+
+        const todayBadge = isToday ? '<span class="badge-today">Täna</span>' : '';
+        const readBadge = isRead ? '<span class="badge-read">Loetud</span>' : '';
+        const safeLink = item.link.replace(/'/g, "\\'");
+
+        const imageHtml = item.image ? `
+            <a class="news-thumb-link" href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="markAsRead('${safeLink}', this.closest('.news-card'))">
+                <img class="news-thumb" src="${item.image}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'">
+            </a>
+        ` : '';
+
+        return `
+            <article class="${cardClass}">
+                <div class="news-content">
+                    <div class="news-meta">
+                        <div>
+                            <span class="news-number">#${idx + 1}</span>
+                            <span>${item.source}</span>
+                            ${extraTag}
+                        </div>
+                        <div>
+                            ${todayBadge}
+                            ${item.date ? `<span>${item.date}</span>` : ''}
+                            ${readBadge}
+                        </div>
+                    </div>
+                    <h3 class="news-title">
+                        <a href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="markAsRead('${safeLink}', this.closest('.news-card'))">${item.title}</a>
+                    </h3>
+                    <p class="news-summary">${item.summary}</p>
+                </div>
+                ${imageHtml}
+            </article>
+        `;
+    }
+
+    function selectCategory(region, category, shouldScroll = true) {
+        activeRegion = region;
+        activeCategory = category;
+
+        const searchInput = document.getElementById('search-input');
+        if (searchInput.value) {
+            searchInput.value = '';
+            document.getElementById('search-clear').classList.add('hidden');
+        }
+
+        renderSidebar(false);
+
         const articles = ((regionsData[region] || {})[category] || []).slice(0, 25);
-        document.getElementById('selected-category-title').textContent = `${region} — ${category}`;
+        const todayCount = articles.filter(it => !it.date || it.date.startsWith(todayDatePrefix)).length;
+
+        document.getElementById('active-view-title').textContent = `${region} — ${category}`;
+        document.getElementById('active-view-subtitle').textContent =
+            articles.length > 0 ? `Kokku ${articles.length} uudist (neist ${todayCount} täna)` : '';
         
         const list = document.getElementById('news-list');
         if (articles.length === 0) {
             list.innerHTML = '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
         } else {
-            list.innerHTML = articles.map((item, idx) => {
-                const isToday = !item.date || item.date.startsWith(todayDatePrefix);
-                const cardClass = isToday ? 'news-card' : 'news-card older-news';
-                const todayBadge = isToday ? '<span class="badge-today">Täna</span>' : '';
-                const imageHtml = item.image ? `
-                    <a class="news-thumb-link" href="${item.link}" target="_blank" rel="noopener noreferrer">
-                        <img class="news-thumb" src="${item.image}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'">
-                    </a>
-                ` : '';
-
-                return `
-                    <article class="${cardClass}">
-                        <div class="news-content">
-                            <div class="news-meta">
-                                <div>
-                                    <span class="news-number">#${idx + 1}</span>
-                                    <span>${item.source}</span>
-                                </div>
-                                <div>
-                                    ${todayBadge}
-                                    ${item.date ? `<span>${item.date}</span>` : ''}
-                                </div>
-                            </div>
-                            <h3 class="news-title">
-                                <a href="${item.link}" target="_blank" rel="noopener noreferrer">${item.title}</a>
-                            </h3>
-                            <p class="news-summary">${item.summary}</p>
-                        </div>
-                        ${imageHtml}
-                    </article>
-                `;
-            }).join('');
+            list.innerHTML = articles.map((item, idx) => renderArticleCard(item, idx)).join('');
         }
 
-        document.getElementById('home-view').classList.add('hidden');
-        document.getElementById('articles-view').classList.remove('hidden');
-        window.scrollTo(0, 0);
+        if (shouldScroll) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
     }
 
-    function showHome() {
-        document.getElementById('articles-view').classList.add('hidden');
-        document.getElementById('home-view').classList.remove('hidden');
-        window.scrollTo(0, 0);
+    function handleSearch(rawQuery) {
+        const query = rawQuery.trim().toLowerCase();
+        const clearBtn = document.getElementById('search-clear');
+
+        if (!query) {
+            clearSearch();
+            return;
+        }
+        clearBtn.classList.remove('hidden');
+        renderSidebar(true);
+
+        const matches = [];
+        const seen = new Set();
+
+        Object.keys(REGION_CATEGORIES).forEach(region => {
+            const catMap = regionsData[region] || {};
+            REGION_CATEGORIES[region].forEach(cat => {
+                (catMap[cat] || []).forEach(item => {
+                    if (seen.has(item.link)) return;
+                    const haystack = `${item.title} ${item.summary} ${item.source} ${region} ${cat}`.toLowerCase();
+                    if (haystack.includes(query)) {
+                        seen.add(item.link);
+                        matches.push({ item, region, cat });
+                    }
+                });
+            });
+        });
+
+        document.getElementById('active-view-title').textContent = `Otsing: "${rawQuery.trim()}"`;
+        document.getElementById('active-view-subtitle').textContent = `Leitud ${matches.length} vastet`;
+
+        const list = document.getElementById('news-list');
+        if (matches.length === 0) {
+            list.innerHTML = '<p>Ühtegi sellele otsingule vastavat uudist ei leitud.</p>';
+        } else {
+            list.innerHTML = matches.map((m, idx) => {
+                const tag = `<span class="badge-cat">${m.region === 'Tartu uudised' ? 'Tartu' : 'Eesti'} · ${m.cat}</span>`;
+                return renderArticleCard(m.item, idx, tag);
+            }).join('');
+        }
+    }
+
+    function clearSearch() {
+        document.getElementById('search-input').value = '';
+        document.getElementById('search-clear').classList.add('hidden');
+        selectCategory(activeRegion, activeCategory, false);
     }
 
     init();
