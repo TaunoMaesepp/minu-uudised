@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 14:45",
+  "updated_at": "05.12.2026 15:17",
   "regions": {
     "Eesti uudised": {
       "Poliitika": [
@@ -61,6 +61,14 @@
         }
       ],
       "Majandus": [
+        {
+          "title": "VENEMAA MAJANDUS ⟩ Miljonid venelased on kiirlaenude küüsis, kuid nüüd sulgub ka seegi rahakraan",
+          "summary": "Venemaa keskpank kehtestas uusi piiranguid laenude väljastamisele, mis raskendab miljonite venelaste jaoks kiirlaenudega teiste laenude katmist. Samal ajal ületab riigi hinnatõus valitsuse aastaprognoosi.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596116",
+          "date": "05.12.2026 14:00",
+          "image": "https://f7.pmo.ee/nvRkGlPGfNn9mzo9jvjlVbPKPEU=/480x270/smart/nginx/o/2024/05/09/16057849t1h2d43.jpg"
+        },
         {
           "title": "Bensiiniautod jäid Euroopas elektriautodele alla. Kuidas on lood Eestis?",
           "summary": "Euroopas registreeriti esmakordselt uusi elektriautosid rohkem kui bensiiniautosid, mida on vedanud rangemad kliimanõuded.",
@@ -128,12 +136,28 @@
       ],
       "Teadus": [
         {
+          "title": "Kas 50 tuhat aastat tagasi elanud inimesi võis pidada toiduraiskajateks? Tänaste mõõdupuude järgi võis küll",
+          "summary": "Austraalia iidsete jahimeeste toidujääkide analüüs näitab, et nad olid toidu suhtes valivad, seades kahtluse alla seni kehtinud arusaamad eelajaloolistest toitumisharjumustest.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595718",
+          "date": "05.12.2026 14:01",
+          "image": "https://f12.pmo.ee/igPb3-YFAlrvCuLVuL-7Y-HRp9w=/480x270/smart/nginx/o/2026/12/04/18072045t1h7e4c.jpg"
+        },
+        {
           "title": "Kuidas teha kasutatud plastpudelist või kilepükstest uus materjal? Eesti teadlased vist leidsid lahenduse",
           "summary": "Eesti teadlased töötavad välja lahendust kulunud rõivaste ja sünteetiliste materjalide taaskasutamiseks.",
           "source": "Postimees",
           "link": "https://pmo.ee/8595619",
           "date": "05.12.2026 12:55",
           "image": "https://f8.pmo.ee/lY5OYbz3Hqb-thoHdwDc_g-vLnM=/480x270/filters:focal(747x440:1862x1387)/nginx/o/2011/03/14/536992t1h4258.jpg"
+        },
+        {
+          "title": "VAATA VIDEOT ⟩ Robotjalgratas kihutab mööda maastikku ja ei tee teist nägugi",
+          "summary": "RAI Institute töötas välja tehisarul põhineva navigatsioonisüsteemi, mis võimaldab kaherattalisel robotil keerulisel maastikul kiirusega üle 18 km/h liikuda.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8594992",
+          "date": "05.12.2026 12:12",
+          "image": "https://f10.pmo.ee/jiSLHcl0b-jBO2nxf2R5YXHcQM4=/480x270/filters:focal(35x45:1145x1062)/nginx/o/2026/12/03/18070301t1hae10.jpg"
         },
         {
           "title": "PPA loodab kvantarvutikindlad ID-kaardid kasutusele võtta 2030. aastaks",
@@ -202,6 +226,14 @@
       ],
       "Kaitsetööstus": [
         {
+          "title": "Üle saja Eestis sündinud mehe on langenud Ukrainas Venemaa eest sõdides",
+          "summary": "Delfi andmetel on üle saja Eestis sündinud mehe hukkunud Ukrainas Venemaa poolel sõdides, nende seas oli ka Eesti kodanikke.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216515/ule-saja-eestis-sundinud-mehe-on-langenud-ukrainas-venemaa-eest-sodides",
+          "date": "05.12.2026 13:13",
+          "image": "https://s.err.ee/photo/crop/2019/05/30/643252h1328t4.jpg"
+        },
+        {
           "title": "Eesti ja Prantsusmaa süvendavad koostööd Euroopa kaitsmiseks hübriidohtude eest",
           "summary": "Eesti ja Prantsusmaa leppisid kokku koostöö tugevdamises hübriidohtude ja vaenuliku tegevuse tõrjumisel.",
           "source": "uudised | ERR",
@@ -260,12 +292,36 @@
       ],
       "Välismaailm": [
         {
+          "title": "Prantsusmaa välisminister: laevade kinnipidamine aitab peatada tapatalgud",
+          "summary": "Prantsusmaa välisminister Jean-Noël Barrot teatas visiidil, et Venemaa varilaevastiku aluste kinnipidamine aitab peatada raha ja rakettide liikumist rindele.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216527/prantsusmaa-valisminister-laevade-kinnipidamine-aitab-peatada-tapatalgud",
+          "date": "05.12.2026 14:50",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908407h9e9dt4.jpg"
+        },
+        {
           "title": "Donald Trump andis Billie Holidayle postuumselt armu",
           "summary": "USA president Donald Trump andis postuumselt armu ligi 70 aastat tagasi surnud džässlauljale Billie Holidayle.",
           "source": "Postimees",
           "link": "https://pmo.ee/8596173",
           "date": "05.12.2026 14:32",
           "image": "https://f10.pmo.ee/owkZYXHUbdi67S95CwQJURHjcK8=/480x270/smart/nginx/o/2019/05/23/12192408t1he386.jpg"
+        },
+        {
+          "title": "MI6 juht: Venemaa otsib tehisaru abil uusi võimalusi lääne lõhestamiseks",
+          "summary": "Briti välisluureteenistuse MI6 juht hoiatas, et Venemaa suurendab desinformatsiooni mahtu ning plaanib tehisintellekti abil lääneriikide elanikke mõjutada.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596149",
+          "date": "05.12.2026 13:57",
+          "image": "https://f11.pmo.ee/WcWjxd-0Ppbi7Lm4vBfiUkCULZM=/480x270/filters:focal(1083x864:1902x1663)/nginx/o/2026/12/05/18073660t1hdccf.jpg"
+        },
+        {
+          "title": "ÜRO juht pakkus välja lahenduse Hormuzi väina taasavamiseks",
+          "summary": "ÜRO ametist lahkuv peasekretär António Guterres tegi ettepaneku lahendada Hormuzi väina kriis kokkuleppega, kus Iraan avab väina ja Washington tunnustab riigi õigusi.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596123",
+          "date": "05.12.2026 12:09",
+          "image": "https://f12.pmo.ee/FhKvtcqnZsJnMJ0P0PVKVXguXnE=/480x270/filters:focal(1407x544:2144x1497)/nginx/o/2026/12/05/18073347t1hcf42.jpg"
         },
         {
           "title": "MI6 juht: oodata on Vene surve suurenemist, aga sõda pole vältimatu",
@@ -454,6 +510,14 @@
           "image": "https://s.err.ee/photo/crop/2026/12/03/3907141h881ct4.jpg"
         },
         {
+          "title": "Belgias toimuv festival Ars Musica tutvustab tänavu Põhja- ja Baltimaade muusikat",
+          "summary": "Belgias toimuv festival Ars Musica keskendub tänavu Põhja- ja Baltimaade muusikale, esindades ka Eesti heliloojate loomingut.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214751/belgias-toimuv-festival-ars-musica-tutvustab-tanavu-pohja-ja-baltimaade-muusikat",
+          "date": "03.12.2026 16:31",
+          "image": "https://s.err.ee/photo/crop/2026/07/24/3717199h73c1t4.jpg"
+        },
+        {
           "title": "Arvo Pärt pälvis Leedu Teeneteordeni komandöri suurristi",
           "summary": "Leedu president andis helilooja Arvo Pärdile üle Teeneteordeni komandöri suurristi.",
           "source": "kultuur | ERR",
@@ -478,6 +542,14 @@
           "image": "https://s.err.ee/photo/crop/2026/12/03/3906133h4be0t4.jpg"
         },
         {
+          "title": "Galerii: Tallinnas esilinastus rahvusvaheline loodusfilm \"Polaarrebane – Njálla\"",
+          "summary": "Tallinnas esilinastus rahvusvaheline loodusfilm \"Polaarrebane – Njálla\", mis jälgib noore rebase rännakut Põhja-Skandinaaviast Barentsi mere rannikule.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214163/galerii-tallinnas-esilinastus-rahvusvaheline-loodusfilm-polaarrebane-nj-lla",
+          "date": "03.12.2026 09:29",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906214h98a3t4.jpg"
+        },
+        {
           "title": "Mardi- ja kadrisandiks käimine lisati UNESCO vaimse kultuuripärandi nimekirja",
           "summary": "UNESCO lisas Hiinas toimunud istungil Eesti mardi- ja kadrisandiks käimise traditsiooni vaimse kultuuripärandi nimekirja.",
           "source": "kultuur | ERR",
@@ -496,12 +568,28 @@
       ],
       "Sport": [
         {
+          "title": "BLOGI ⟩ Jefimova pääses finaali, Tribuntsov mitte, Salu püstitas päevaga kolm isiklikku rekordit",
+          "summary": "Pekingis toimuvatel lühiraja ujumise maailmameistrivõistlustel jõudis Eneli Jefimova naiste 50 m rinnuliujumises finaali.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595979",
+          "date": "05.12.2026 13:20",
+          "image": "https://f7.pmo.ee/rvJSC3db_4Gw3G03NgRcwYLNnPI=/480x270/filters:focal(645x18:2384x1351)/nginx/o/2026/12/05/18072886t1h5037.jpg"
+        },
+        {
           "title": "Jefimova ujus MM-il finaali, Salu jäi ümberujumisega välja",
           "summary": "Eneli Jefimova ujus Pekingis toimuvatel lühiraja maailmameistrivõistlustel 50 meetri rinnuliujumises finaali.",
           "source": "uudised | ERR",
           "link": "https://sport.err.ee/1610216500/jefimova-ujus-mm-il-finaali-salu-jai-umberujumisega-valja",
           "date": "05.12.2026 12:29",
           "image": "https://s.err.ee/photo/crop/2026/12/05/3908323h008at4.jpg"
+        },
+        {
+          "title": "Kristjan Ilves jõudis pika pausi järel MK-sarjas pjedestaalile",
+          "summary": "Kahevõistleja Kristjan Ilves saavutas Norras Trondheimis toimuval MK-etapil kolmanda koha.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216482/kristjan-ilves-joudis-pika-pausi-jarel-mk-sarjas-pjedestaalile",
+          "date": "05.12.2026 11:12",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908302hc912t4.jpg"
         },
         {
           "title": "Heas hoos Lehis pääses Taškendi MK-etapil veerandfinaali",
@@ -634,12 +722,28 @@
       ],
       "Meelelahutus": [
         {
+          "title": "GALERII ⟩ Koplis möllab jõuluturg: tuhanded inimesed, mürtsuv house ja kasukadiskoks valmistuv rahvas!",
+          "summary": "Tallinnas Põhjala tehases toimub meeleolukas jõuluturg, mis pakub külastajatele ostlemist, maitseelamusi ja tantsupõrandat.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596181",
+          "date": "05.12.2026 15:10",
+          "image": "https://f9.pmo.ee/A06ojHo9CkQyM1lWBbTvxLF8Wac=/480x270/filters:focal(912x111:3734x3274)/nginx/o/2026/12/05/18073842t1h9b13.jpg"
+        },
+        {
           "title": "SÕBRAD LEINAVAD ⟩ Suri tõsielusaates «Anna otsib meest» tuntust kogunud Sven Šikov",
           "summary": "Sõbrad ja tuttavad mälestavad traagiliselt lahkunud tõsielusaatest tuttavat Sven Šikovi.",
           "source": "Postimees",
           "link": "https://pmo.ee/8596165",
           "date": "05.12.2026 14:15",
           "image": "https://f7.pmo.ee/7536Hfi7m8eU82oD_9Mj4DJIcMY=/480x270/filters:focal(87x16:974x945)/nginx/o/2026/12/05/18073746t1h57eb.jpg"
+        },
+        {
+          "title": "Magustoit, mis valmib ahjuta! Kreemjad kõrvitsamaiused karamelli ja vahukoorega",
+          "summary": "Retseptisoovitus pakub valmistamiseks lihtsat ahjuta valmivat kõrvitsamagustoitu siidise toorjuustukreemi ja karamellkastmega.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595325",
+          "date": "05.12.2026 13:27",
+          "image": "https://f7.pmo.ee/Mf7svrsmhKy9Ngz3gEEMYPsapeI=/480x270/filters:focal(146x57:623x577)/nginx/o/2026/12/04/18071309t1h8cc7.jpg"
         },
         {
           "title": "85-aastane tantsulõvi: mul on neli pidu nädalas",
@@ -716,12 +820,28 @@
       ],
       "Varia": [
         {
+          "title": "FOTOD ⟩ Ehmatav vaatepilt: Kristiine keskuses kukkus osa laest alla",
+          "summary": "Tallinnas asuvas Kristiine keskuses kukkus hommikul osa laest koos metallkarkassiga alla.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596139",
+          "date": "05.12.2026 13:09",
+          "image": "https://f12.pmo.ee/eHjZEEpAnQVf6egQinmP_X5l7lA=/480x270/filters:focal(702x113:2549x1726)/nginx/o/2026/12/05/18073672t1hea07.jpg"
+        },
+        {
           "title": "GALERII ⟩ Päästepäeval sai ka ise päästjaks olemist proovida",
           "summary": "Eestis peeti esimest korda päästepäeva, kus külastajad said tutvuda päästetehnika ja päästjate tööga.",
           "source": "Postimees",
           "link": "https://pmo.ee/8596143",
           "date": "05.12.2026 12:57",
           "image": "https://f12.pmo.ee/o9h3J-fEPT1w9Jl_V2WBpPOenxs=/480x270/smart/nginx/o/2026/12/05/18073283t1h89a5.jpg"
+        },
+        {
+          "title": "FOTO ⟩ Advendikalendri sisu valmistas korraliku pettumuse, pood eemaldas probleemse toote poeriiulilt",
+          "summary": "Veebipood Ostupesa eemaldas müügilt probleemse advendikalendri, mille sisu erines lubatust ja osaliselt puudus.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596023",
+          "date": "05.12.2026 12:30",
+          "image": "https://f11.pmo.ee/4qiwwyJsjzjgSLCo8cQXwkaHd0c=/480x270/filters:focal(1648x1286:2818x2554)/nginx/o/2013/11/29/2654926t1h53fa.jpg"
         },
         {
           "title": "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus",
@@ -1022,6 +1142,14 @@
       ],
       "Varia": [
         {
+          "title": "Keskkonnaagentuur andis kogu Eestile uduhoiatuse",
+          "summary": "Keskkonnaagentuur andis laupäevaks kogu Eestile, sealhulgas Tartu piirkonnale, uduhoiatuse.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8596012",
+          "date": "05.12.2026 07:04",
+          "image": "https://f10.pmo.ee/vaOHUbwCNrxLkC-DOuMyXn6UBL0=/480x270/filters:focal(737x379:981x629)/nginx/o/2026/10/01/17948337t1h3a24.jpg"
+        },
+        {
           "title": "Sõltuvusravi vajavate tartlaste seas on järjest rohkem noori",
           "summary": "Tartu Ülikooli kliinikumis on opioidisõltuvuse asendusravi saajate arv aastaga kahekordistunud ja noori lisandub järjest juurde.",
           "source": "Tartu Postimees",
@@ -1119,7 +1247,116 @@
           "date": "03.12.2026 13:25",
           "image": "https://f7.pmo.ee/QHHGNYsjvCHmi9FjqWkMXNnxezM=/480x270/filters:focal(1297x1951:2209x2279)/nginx/o/2026/01/04/17371953t1hec23.jpg"
         }
-      ]
+      ],
+      "Üritused": []
+    }
+  },
+  "digests": {
+    "Eesti uudised": {
+      "overview": [
+        "Prokuratuur saadab Pruunsilla ja Isamaa rahastamisega seotud isikud kohtu ette.",
+        "Eneli Jefimova ja mitmed teised Eesti uujad jõudsid MM-il poolfinaalidesse ja finaali.",
+        "Kristiine keskusest kukkus osaliselt alla lae konstruktsioon.",
+        "Kristen Michali sõnul on Eesti majanduses näha kasvukevadet."
+      ],
+      "categories": {
+        "Poliitika": [
+          "Kristen Michal tõi esile Eesti majanduse kasvumärke.",
+          "Võrklaev tunnistas valeandmete avaldamist Teini kohta.",
+          "Prokuratuur saatis Isamaa rahastamise kriminaalasja kohtusse."
+        ],
+        "Majandus": [
+          "Tsitrusviljade hind on aastaga peaaegu kahekordistunud.",
+          "Õiguskantsler sekkus maksuameti uude keerulisse lahendusse ettevõtjate jaoks.",
+          "Töötleva tööstuse kasvu toetab peamiselt välisnõudluse suurenemine."
+        ],
+        "Teadus": [
+          "PPA plaanib kvantarvutikindlad ID-kaardid kasutusele võtta 2030. aastaks.",
+          "Jaan Tallinn kutsus üles kehtestama tehisarumudelite treenimisele moratooriumi.",
+          "Eesti teadlased leidsid võimaluse plastpudelitest ja kilepükstest uue materjali tegemiseks."
+        ],
+        "Kaitsetööstus": [
+          "Üle saja Eestis sündinud mehe on hukkunud Ukrainas Venemaa eest sõdides.",
+          "Eesti ja Prantsusmaa süvendavad koostööd hübriidohtude tõrjumiseks.",
+          "Baltic Workboats teatel on mereväe laev Raju remondis veel mitu kuud."
+        ],
+        "Välismaailm": [
+          "Donald Trump armuandis postuumselt Billie Holiday.",
+          "Putin andis käsu valmistuda sõjaks Arktikas.",
+          "Soome ettevõtted vahendasid sanktsioonidest hoolimata Nvidia tehnikat Venemaale."
+        ],
+        "Kultuur": [
+          "Suri graafik ja raamatuillustraator Iivi Raudsepp.",
+          "Hardi Volmeri käe andmetel valmis Georg Lurichist animafilm \"Lurichi sild\".",
+          "Eesti lugejateni jõudis kaks Arvo Pärdi elu ja loomingut avavat teost."
+        ],
+        "Sport": [
+          "Eneli Jefimova pääses ujumise MM-il finaali.",
+          "Kristjan Ilves jõudis pika pausi järel MK-sarjas pjedestaalile.",
+          "Heas hoos Irina Lehis pääses Taškendi MK-etapil veerandfinaali."
+        ],
+        "Meelelahutus": [
+          "Suri tõsielusaatest \"Anna otsib meest\" tuntud Sven Šikov.",
+          "Kopli jõuluturg tõi kokku tuhanded inimesed.",
+          "85-aastane tantsulõvi avaldas, et käib neli korda nädalas pidudel."
+        ],
+        "Varia": [
+          "Kristiine keskuses kukkus osa laest alla.",
+          "Keskkonnaagentuuri teatel püsib laupäeval sajuta, kuid udune ilm.",
+          "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus."
+        ]
+      }
+    },
+    "Tartu uudised": {
+      "overview": [
+        "Tartus tõusevad tulevikus lastetoetused.",
+        "Nick Cave esineb tuleval suvel Tartu lauluväljakul.",
+        "TÜ/Bigbank pääses üle viie aasta taas võrkpalli karikafinaali.",
+        "Raadil toimuvad miljonitehingud sunnivad ratsakooli tegevust koomale tõmbama."
+      ],
+      "categories": {
+        "Poliitika": [
+          "Tartus tõusevad lastetoetused.",
+          "Kaspar Kokk nimetas Isamaa keelatud rahastamise kohtuasja farsiks."
+        ],
+        "Majandus": [
+          "Miljonitehingud Raadil sunnivad ratsakooli koomale tõmbama.",
+          "Staažikas pitsakoht sulgeb oma viimase restorani uksed Tartus.",
+          "Jõululaat toob Tartu Näituste messikeskusse kokku 160 kauplejat."
+        ],
+        "Teadus": [
+          "Eesti hobuste kloonimise projekt võitis Brüsselis Euroopa põllumajanduskonkursi publikuauhinna."
+        ],
+        "Haridus": [
+          "Tartu teadlase 1423 vetsupaberiümbrist on esindatud erilisel näitusel.",
+          "Tartu Ülikooli muuseumis tähistatakse konverentsiga Nõukogude ülikoolielu tähtpäeva.",
+          "Tartu 2024 Extended noorteprogramm ootab uusi osalejaid."
+        ],
+        "Kultuur": [
+          "Nick Cave esineb tuleval suvel Tartu lauluväljakul koos Radioheadi bassistiga.",
+          "Tartus avati rongisõidunäitus.",
+          "Valter Soosalu jagas mõtteid pimeduse vajalikkusest olulise nägemiseks."
+        ],
+        "Sport": [
+          "TÜ/Bigbank pääses pärast pikka pausi taas karikafinaali.",
+          "FC Elvat hakkab Premium liiga poole vedama Roman Kožuhhovski."
+        ],
+        "Meelelahutus": [
+          "Eurovisiooni võitnud Kalush Orchestra astub veebruaris üles Tartus.",
+          "Tartu linn kutsub vähekindlustatud elanikke jõululõunale."
+        ],
+        "Varia": [
+          "Keskkonnaagentuur andis kogu Eestile, sealhulgas Tartule, uduhoiatuse.",
+          "Gripi leviku tõttu on osades koolides klassid pooltühjad ja vajatakse ka haiglaravi.",
+          "Pommigrupp kontrollis Tartus kesklinnas kahtlast kotti."
+        ],
+        "Liiklus": [
+          "Uus sõiduplaan muudab Lõuna-Eesti rongiühendusi Tallinnaga.",
+          "Kaarsilla juures paiskus auto katusele.",
+          "Politsei otsib Tartus toimunud õnnetuse põhjustanud autojuhti."
+        ],
+        "Üritused": []
+      }
     }
   }
 }
