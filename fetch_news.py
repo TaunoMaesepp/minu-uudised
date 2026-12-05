@@ -126,89 +126,54 @@ def fetch_og_image(url):
     return ""
 
 def fetch_tartu_events(now):
-    """Kogub Tartu Kultuuriakna (kultuuriaken.tartu.ee) sündmused."""
+    """Kogub Tartu Kultuuriakna sündmused Tartu linna avalehelt (tartu.ee)."""
     events = []
     seen_links = set()
     today_str = now.strftime("%d.%m.%Y %H:%M")
 
-    # Proovime esmalt Kultuuriakna RSS-vooge ja seejärel avalehe HTML-i
-    event_rss_urls = [
-        "https://kultuuriaken.tartu.ee/et/rss.xml",
-        "https://kultuuriaken.tartu.ee/rss.xml"
-    ]
-    for rss_url in event_rss_urls:
-        try:
-            feed = feedparser.parse(rss_url)
-            for entry in feed.entries[:25]:
-                link = entry.get("link", "").strip()
-                title = unescape(entry.get("title", "")).strip()
-                if not link or not title or link in seen_links:
-                    continue
-                seen_links.add(link)
-                clean_sum = re.sub(r'<[^>]+>', ' ', entry.get("summary", ""))
-                clean_sum = re.sub(r'\s+', ' ', unescape(clean_sum)).strip()[:220]
-                img = extract_image(entry) or fetch_og_image(link)
-                events.append({
-                    "title": title,
-                    "summary": clean_sum or "Tartu Kultuuriakna sündmus.",
-                    "source": "Tartu Kultuuriaken",
-                    "link": link,
-                    "date": today_str,
-                    "image": img
-                })
-        except Exception:
-            pass
+    try:
+        req = urllib.request.Request(
+            "https://tartu.ee/",
+            headers={"User-Agent": "Mozilla/5.0 (compatible; NewsAggregator/1.0)"}
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
 
-    if not events:
-        try:
-            req = urllib.request.Request(
-                "https://kultuuriaken.tartu.ee/et",
-                headers={"User-Agent": "Mozilla/5.0 (compatible; NewsAggregator/1.0)"}
-            )
-            with urllib.request.urlopen(req, timeout=8) as resp:
-                html = resp.read().decode("utf-8", errors="ignore")
+        # Leiame Kultuuriakna lingid (kultuuriaken.tartu.ee/et/syndmus/...) koos pealkirja ja ümbritseva infoga
+        pattern = re.compile(
+            r'<a[^>]+href=["\'](https?://kultuuriaken\.tartu\.ee/[^"\']+)["\'][^>]*>(.*?)</a>(.*?)(?=<a[^>]+href=["\']https?://kultuuriaken\.tartu\.ee/|</section>|</div>\s*</div>\s*</div>)',
+            re.IGNORECASE | re.DOTALL
+        )
 
-            # Otsime sündmuste linke (/et/syndmus/...)
-            links = re.findall(r'href=["\'](/et/syndmus/[^"\'#?]+)["\']', html)
-            unique_paths = []
-            for path in links:
-                full_url = "https://kultuuriaken.tartu.ee" + path
-                if full_url not in seen_links:
-                    seen_links.add(full_url)
-                    unique_paths.append(full_url)
+        for match in pattern.finditer(html):
+            link = unescape(match.group(1)).strip()
+            raw_title = re.sub(r'<[^>]+>', ' ', match.group(2))
+            title = re.sub(r'\s+', ' ', unescape(raw_title)).replace("Link avaneb uuel vahelehel", "").strip()
+            tail_html = match.group(3)
 
-            for event_url in unique_paths[:16]:
-                try:
-                    ereq = urllib.request.Request(
-                        event_url,
-                        headers={"User-Agent": "Mozilla/5.0 (compatible; NewsAggregator/1.0)"}
-                    )
-                    with urllib.request.urlopen(ereq, timeout=5) as eresp:
-                        ehtml = eresp.read(45000).decode("utf-8", errors="ignore")
+            if not title or len(title) < 3 or link in seen_links:
+                continue
+            seen_links.add(link)
 
-                    t_match = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']', ehtml, re.I)
-                    d_match = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)["\']', ehtml, re.I)
-                    i_match = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', ehtml, re.I)
+            # Puhastame ümbritsevast HTML-ist asukoha ja kuupäeva/kellaaja
+            tail_text = re.sub(r'<[^>]+>', ' ', tail_html)
+            tail_text = re.sub(r'\s+', ' ', unescape(tail_text)).strip()
+            tail_text = tail_text.replace("asukoht ", "Asukoht: ").replace("kuupäev ja kellaaeg ", " · Aeg: ")
+            summary = tail_text[:200].strip() if tail_text else "Tartu Kultuuriakna sündmus."
 
-                    title = unescape(t_match.group(1)).split("|")[0].strip() if t_match else ""
-                    desc = unescape(d_match.group(1)).strip()[:220] if d_match else "Tartu Kultuuriakna sündmus."
-                    img = i_match.group(1).strip() if i_match else ""
-                    if img.startswith("//"):
-                        img = "https:" + img
-
-                    if title:
-                        events.append({
-                            "title": title,
-                            "summary": desc,
-                            "source": "Tartu Kultuuriaken",
-                            "link": event_url,
-                            "date": today_str,
-                            "image": img
-                        })
-                except Exception:
-                    continue
-        except Exception as e:
-            print(f"Kultuuriakna lugemine ebaõnnestus: {e}")
+            img = fetch_og_image(link)
+            events.append({
+                "title": title,
+                "summary": summary,
+                "source": "Tartu Kultuuriaken",
+                "link": link,
+                "date": today_str,
+                "image": img
+            })
+            if len(events) >= 15:
+                break
+    except Exception as e:
+        print(f"Tartu.ee Kultuuriakna sündmuste lugemine ebaõnnestus: {e}")
 
     return events
 
