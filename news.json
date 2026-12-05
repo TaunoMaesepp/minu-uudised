@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 15:17",
+  "updated_at": "05.12.2026 15:21",
   "regions": {
     "Eesti uudised": {
       "Poliitika": [
@@ -10,6 +10,14 @@
           "link": "https://www.err.ee/1610215828/kristen-michal-eesti-majanduse-kasvukevad-keset-talve",
           "date": "05.12.2026 08:03",
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907726hb82ft4.jpg"
+        },
+        {
+          "title": "Trump nimetas Valge Maja pressisekretäriks Michael Waltzi",
+          "summary": "USA president Donald Trump teatas, et valis oma teise ametiaja kolmandaks Valge Maja pressisekretäriks USA suursaadiku ÜRO juures Michael Waltzi.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216413/trump-nimetas-valge-maja-pressisekretariks-michael-waltzi",
+          "date": "05.12.2026 07:37",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908245h0d4ct4.jpg"
         },
         {
           "title": "Villu Reiljan: rahva suhtes ei maksa ülbe olla",
@@ -136,6 +144,14 @@
       ],
       "Teadus": [
         {
+          "title": "Jaan Tallinn: tehisaru tuleb hoida inimese kontrolli all, muidu ähvardab väljasuremine",
+          "summary": "Skype'i kaasasutaja Jaan Tallinn hoiatas, et tehisaru tuleb hoida rangelt inimese kontrolli all, vastasel juhul ähvardab inimkonda väljasuremine.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216545/jaan-tallinn-tehisaru-tuleb-hoida-inimese-kontrolli-all-muidu-ahvardab-valjasuremine",
+          "date": "05.12.2026 15:19",
+          "image": "https://s.err.ee/photo/crop/2026/09/16/3807409hda23t4.jpg"
+        },
+        {
           "title": "Kas 50 tuhat aastat tagasi elanud inimesi võis pidada toiduraiskajateks? Tänaste mõõdupuude järgi võis küll",
           "summary": "Austraalia iidsete jahimeeste toidujääkide analüüs näitab, et nad olid toidu suhtes valivad, seades kahtluse alla seni kehtinud arusaamad eelajaloolistest toitumisharjumustest.",
           "source": "Postimees",
@@ -206,6 +222,14 @@
           "link": "https://novaator.err.ee/1610215555/noorma-usa-ja-hiina-on-joudnud-kosmoses-patiseisuni",
           "date": "03.12.2026 14:20",
           "image": "https://s.err.ee/photo/crop/2024/08/26/2524573hab5ft4.jpg"
+        },
+        {
+          "title": "Maali Tars: väikekeel sunnib tükkhaaval lugevat tehisaru rohkem pingutama",
+          "summary": "Eesti Keele Instituudi andmeteadlane Maali Tars selgitas, kuidas eesti keele eripärad koormavad tehisaru ja tõstavad teenuste energiakulu.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610214466/maali-tars-vaikekeel-sunnib-tukkhaaval-lugevat-tehisaru-rohkem-pingutama",
+          "date": "03.12.2026 13:51",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906988h9746t4.jpg"
         },
         {
           "title": "Siberi geenid kummutavad müüdi Lääne-Euroopa jääaegsest eraldatusest",
@@ -332,6 +356,14 @@
           "image": "https://s.err.ee/photo/crop/2026/12/05/3908308h209ct4.jpg"
         },
         {
+          "title": "Euroopa plaanib uusi piiranguid Vene varilaevastikule",
+          "summary": "Euroopa riikide välisministrid leppisid kokku rangemates meetmetes Venemaa varilaevastiku takistamiseks ja naftatulude piiramiseks.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216470/euroopa-plaanib-uusi-piiranguid-vene-varilaevastikule",
+          "date": "05.12.2026 11:08",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908305h4e42t4.jpg"
+        },
+        {
           "title": "Putin käskis valmistuda sõjaks Arktikas",
           "summary": "Vene režiimi juht Vladimir Putin kinnitas uue Arktika arengustrateegia, mis näeb ette relvajõudude ettevalmistamist sõjategevuseks selles piirkonnas.",
           "source": "uudised | ERR",
@@ -354,6 +386,14 @@
           "link": "https://pmo.ee/8596054",
           "date": "05.12.2026 08:53",
           "image": "https://f11.pmo.ee/LhTEpz-WNw98GzMAtfYwqQxnPWM=/480x270/smart/nginx/o/2026/12/05/18072963t1h8bc5.jpg"
+        },
+        {
+          "title": "USA päästis Iraani lähistel merre kukkunud F-16 piloodi meredrooni abil",
+          "summary": "USA sõjavägi päästis Hormuzi väina lähedal alla kukkunud F-16 hävitaja piloodi meredrooni abil.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216425/usa-paastis-iraani-lahistel-merre-kukkunud-f-16-piloodi-meredrooni-abil",
+          "date": "05.12.2026 08:07",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908254h8f86t4.jpg"
         },
         {
           "title": "Trump kaitses oma välispoliitikat",
@@ -494,6 +534,14 @@
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907585h60eat4.jpg"
         },
         {
+          "title": "Doris Tislar: ma ei oota hüppelauda Hollywoodi",
+          "summary": "Näitleja Doris Tislar tõdes intervjuus, et ei unista Hollywoodi jõudmisest, sest ka Eesti filmimaastik on suurepärane.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214460/doris-tislar-ma-ei-oota-huppelauda-hollywoodi",
+          "date": "03.12.2026 18:30",
+          "image": "https://s.err.ee/photo/crop/2026/12/02/3905830h0951t4.jpg"
+        },
+        {
           "title": "\"Presidendiröövi\" produtsent: eestlastel ja soomlastel on sarnane huumorimeel",
           "summary": "Kinodesse jõudnud film \"Presidendirööv\" toob vaatajateni musta huumoriga vürtsitatud ajaloolise sündmuse.",
           "source": "kultuur | ERR",
@@ -524,6 +572,14 @@
           "link": "https://kultuur.err.ee/1610214763/arvo-part-palvis-leedu-teeneteordeni-komandori-suurristi",
           "date": "03.12.2026 16:28",
           "image": "https://s.err.ee/photo/crop/2026/12/03/3907168hdf27t4.jpg"
+        },
+        {
+          "title": "Joosep Matjus: inimese ja metslooma filmimine polegi võib-olla nii erinev",
+          "summary": "Režissöör Joosep Matjus rääkis uuest loodusfilmist \"Polaarrebane – Njálla\" ja inimeste suhetest metsloomadega.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214493/joosep-matjus-inimese-ja-metslooma-filmimine-polegi-voib-olla-nii-erinev",
+          "date": "03.12.2026 14:13",
+          "image": "https://s.err.ee/photo/crop/2026/12/02/3905803h90b8t4.jpg"
         },
         {
           "title": "Publikurekordi purustanud PÖFF-i külastas üle 96 000 filmisõbra",
@@ -558,6 +614,14 @@
           "image": "https://s.err.ee/photo/crop/2019/11/25/713305h975et4.jpg"
         },
         {
+          "title": "Põhja- ja Baltimaade noore kunstniku auhinna võitis Kail Timusk",
+          "summary": "Põhja- ja Baltimaade noore kunstniku auhinna pälvis Kail Timusk oma installatsiooni eest.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610213875/pohja-ja-baltimaade-noore-kunstniku-auhinna-voitis-kail-timusk",
+          "date": "03.12.2026 07:29",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906103hdf85t4.jpg"
+        },
+        {
           "title": "Galerii: Adamson-Ericu muuseumis näeb Eesti kunstiloo ühe suurima müstiku loomingut",
           "summary": "Adamson-Ericu muuseumis avati Hermann Talviku loomingule pühendatud näitus \"Valguse teel\".",
           "source": "kultuur | ERR",
@@ -568,12 +632,36 @@
       ],
       "Sport": [
         {
+          "title": "OTSEBLOGI ⟩ Vägev! Kristjan Ilves avas hooaja poodiumiarve, kuid jäi väga napilt võiduta",
+          "summary": "Kristjan Ilves saavutas Trondheimis kahevõistluse ühisstardist võistlusel kolmanda koha, jäädes võidust vaid napilt ilma.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595397",
+          "date": "05.12.2026 15:10",
+          "image": "https://f12.pmo.ee/FZsCnlpDTi8TsW3qeGFx_K1INZQ=/480x270/filters:focal(3316x1379:4094x2269)/nginx/o/2026/12/05/18073873t1h1e2e.jpg"
+        },
+        {
+          "title": "Heggen alistas vabatehnikasprindis Kläbo 0,2 sekundiga",
+          "summary": "Norras Trondheimis toimunud murdmaasuusatamise MK-etapil võitis vabatehnikasprindi norralane Lars Heggen.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216530/heggen-alistas-vabatehnikasprindis-klabo-0-2-sekundiga",
+          "date": "05.12.2026 14:35",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908386heb11t4.jpg"
+        },
+        {
           "title": "BLOGI ⟩ Jefimova pääses finaali, Tribuntsov mitte, Salu püstitas päevaga kolm isiklikku rekordit",
           "summary": "Pekingis toimuvatel lühiraja ujumise maailmameistrivõistlustel jõudis Eneli Jefimova naiste 50 m rinnuliujumises finaali.",
           "source": "Postimees",
           "link": "https://pmo.ee/8595979",
           "date": "05.12.2026 13:20",
           "image": "https://f7.pmo.ee/rvJSC3db_4Gw3G03NgRcwYLNnPI=/480x270/filters:focal(645x18:2384x1351)/nginx/o/2026/12/05/18072886t1h5037.jpg"
+        },
+        {
+          "title": "Eesti saalihokikoondis alustas MM-finaalturniiri võidukalt",
+          "summary": "Eesti saalihokikoondis alustas Soomes Tamperes toimuvaid maailmameistrivõistlusi võidukalt, alistades Singapuri 9:6.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216509/eesti-saalihokikoondis-alustas-mm-finaalturniiri-voidukalt",
+          "date": "05.12.2026 13:07",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908356ha8c9t4.jpg"
         },
         {
           "title": "Jefimova ujus MM-il finaali, Salu jäi ümberujumisega välja",
@@ -844,6 +932,14 @@
           "image": "https://f11.pmo.ee/4qiwwyJsjzjgSLCo8cQXwkaHd0c=/480x270/filters:focal(1648x1286:2818x2554)/nginx/o/2013/11/29/2654926t1h53fa.jpg"
         },
         {
+          "title": "Zooloog: paanikasse aetud orav või rebane võib inimest valusalt hammustada",
+          "summary": "Zooloog Uudo Timm selgitas, et vabas looduses elavad loomad inimest niisama ei ründa, kuid paanikasse sattudes võivad nad hammustada.",
+          "source": "uudised | ERR",
+          "link": "https://eeter.err.ee/1610214385/zooloog-paanikasse-aetud-orav-voi-rebane-voib-inimest-valusalt-hammustada",
+          "date": "05.12.2026 12:05",
+          "image": "https://s.err.ee/photo/crop/2024/11/01/2602174h3e4bt4.jpg"
+        },
+        {
           "title": "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus",
           "summary": "Tartu Ülikooli raamatukogus avati omapärane näitus, mis esitleb filosoof Leo Luksi aastakümnete jooksul kogutud tualettpaberi ümbriseid.",
           "source": "uudised | ERR",
@@ -988,6 +1084,14 @@
           "link": "https://pmo.ee/8594833",
           "date": "04.12.2026 07:45",
           "image": "https://f12.pmo.ee/GqbhFYh-vYkvDd6jtEKlcMfd6iE=/480x270/filters:focal(2277x151:4025x2069)/nginx/o/2026/12/03/18069843t1h7aeb.jpg"
+        },
+        {
+          "title": "TARK TARTU ⟩ Miks teismelised ütlevad «jaa», aga mitte «jah» ning kust nad leidsid «davai»",
+          "summary": "Tartu Postimehe veergudel arutleti noorte keelekasutuse, slängi ja digikultuuri eripärade üle.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8594789",
+          "date": "04.12.2026 06:15",
+          "image": "https://f12.pmo.ee/yQYrjE00f3XcwqbbKhcUEc7g5iY=/480x270/smart/nginx/o/2026/12/03/18069801t1h3973.jpg"
         },
         {
           "title": "Spordivõistluste medalipaelad sobivad ka juustesse või õlale",
@@ -1198,6 +1302,14 @@
           "image": "https://f11.pmo.ee/MxZncXWi3InIqqdDiahzDWYk0MI=/480x270/smart/nginx/o/2026/12/04/18071435t1h3732.jpg"
         },
         {
+          "title": "Nelja lapse ema kogus vägivaldse abikaasa vastu 700 lehekülge tõendeid",
+          "summary": "Tartumaalt pärit nelja lapse ema jagas oma rasket lugu vägivaldse abikaasa vastu tõendite kogumisest ja uue elu alustamisest.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8589840",
+          "date": "04.12.2026 05:25",
+          "image": "https://f12.pmo.ee/pup-fy5GCdafKyanPMJxgKsriPA=/480x270/filters:focal(999x452:3144x2224)/nginx/o/2026/11/25/18054239t1h768e.jpg"
+        },
+        {
           "title": "PILDID VISIIDILT ⟩ President Ülle Madise kiitis heaks nii kerkiva Siuru kui ka Tartu kriisivalmiduse",
           "summary": "Riigipühade ajal Tartut külastanud president Ülle Madise ja tema nõunikud kiitsid linna kriisivalmidust ja arenguid.",
           "source": "Tartu Postimees",
@@ -1240,6 +1352,14 @@
           "image": "https://f11.pmo.ee/CdU3WamJ7fIUaPHEsho4g96xSTs=/480x270/smart/nginx/o/2026/12/04/18071375t1h747d.jpg"
         },
         {
+          "title": "JUHTKIRI ⟩ Noorus on hukas, jälle",
+          "summary": "Elva vallavõim seisab silmitsi noorte vandalismiga, mis on kahjustanud kohalikku elukeskkonda ja ajaloolist jaamahoonet.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595022",
+          "date": "04.12.2026 05:13",
+          "image": "https://f8.pmo.ee/ILR1zH-80jh-jMgaMn6FItEDOqs=/480x270/smart/nginx/o/2026/12/03/18070344t1heb80.jpg"
+        },
+        {
           "title": "Rongiga saab peagi sõita Daugavpilsi",
           "summary": "Tallinnast ja Tartust saab varsti rongiga sõita otse Läti suuruselt teise linna Daugavpilsi.",
           "source": "Tartu Postimees",
@@ -1248,114 +1368,168 @@
           "image": "https://f7.pmo.ee/QHHGNYsjvCHmi9FjqWkMXNnxezM=/480x270/filters:focal(1297x1951:2209x2279)/nginx/o/2026/01/04/17371953t1hec23.jpg"
         }
       ],
-      "Üritused": []
+      "Üritused": [
+        {
+          "title": "Alatskivi lossi jõuluturg",
+          "summary": "Asukoht: Peipsiääre vald  · Aeg: L 05. dets 2026 | 10:00 - 15:00",
+          "source": "Tartu Kultuuriaken",
+          "link": "https://kultuuriaken.tartu.ee/et/syndmus/alatskivi-lossi-jouluturg-2?event=219043",
+          "date": "05.12.2026 15:21",
+          "image": ""
+        },
+        {
+          "title": "Jõulupärja valmistamise töötuba",
+          "summary": "Asukoht:  · Aeg: L 05. dets 2026 | 10:30 - 12:00",
+          "source": "Tartu Kultuuriaken",
+          "link": "https://kultuuriaken.tartu.ee/et/syndmus/jouluparja-valmistamise-tootuba-1?event=218137",
+          "date": "05.12.2026 15:21",
+          "image": ""
+        },
+        {
+          "title": "Joogahommik Gardestis",
+          "summary": "Asukoht: Tartu linn  · Aeg: L 05. dets 2026 | 10:30 - 11:30",
+          "source": "Tartu Kultuuriaken",
+          "link": "https://kultuuriaken.tartu.ee/et/syndmus/joogahommik-gardestis?event=218438",
+          "date": "05.12.2026 15:21",
+          "image": ""
+        },
+        {
+          "title": "Karlova Jõululaat",
+          "summary": "Asukoht: Tartu linn  · Aeg: L 05. dets 2026 | 11:00 - 17:00",
+          "source": "Tartu Kultuuriaken",
+          "link": "https://kultuuriaken.tartu.ee/et/syndmus/karlova-joululaat-0?event=217655",
+          "date": "05.12.2026 15:21",
+          "image": ""
+        }
+      ]
     }
   },
   "digests": {
     "Eesti uudised": {
       "overview": [
-        "Prokuratuur saadab Pruunsilla ja Isamaa rahastamisega seotud isikud kohtu ette.",
-        "Eneli Jefimova ja mitmed teised Eesti uujad jõudsid MM-il poolfinaalidesse ja finaali.",
-        "Kristiine keskusest kukkus osaliselt alla lae konstruktsioon.",
-        "Kristen Michali sõnul on Eesti majanduses näha kasvukevadet."
+        "Prokuratuur saadab Isamaa rahastamise asjas kohtu ette mitu inimest, sealhulgas Parvel Pruunsilla.",
+        "Kristjan Ilves pälvis MK-etapil teise koha, ujuja Eneli Jefimova pääses MM-il finaali.",
+        "Kristiine keskuses kukkus alla osa laest, õnnetuses keegi vigastada ei saanud.",
+        "Peaminister Kristen Michal tõi esile Eesti majanduse kasvumärke keset talve."
       ],
       "categories": {
         "Poliitika": [
-          "Kristen Michal tõi esile Eesti majanduse kasvumärke.",
-          "Võrklaev tunnistas valeandmete avaldamist Teini kohta.",
-          "Prokuratuur saatis Isamaa rahastamise kriminaalasja kohtusse."
+          "Kristen Michal rääkis Eesti majanduse kasvukevadest keset talve.",
+          "Prokuratuur saadab Pruunsilla ja teised isikud Isamaa rahastamise asjas kohtu ette.",
+          "Võrklaev tunnistas, et avaldas Teini kohta valeväiteid.",
+          "Opositsioon kritiseerib valitsuse kolimistoetust läbimõtlematuks ja ohtlikuks."
         ],
         "Majandus": [
-          "Tsitrusviljade hind on aastaga peaaegu kahekordistunud.",
-          "Õiguskantsler sekkus maksuameti uude keerulisse lahendusse ettevõtjate jaoks.",
-          "Töötleva tööstuse kasvu toetab peamiselt välisnõudluse suurenemine."
+          "Miljonid venelased on kiirlaenude küüsis ja laenuturg sulgub.",
+          "Tsitrusvilja hind on aastaga peaaegu kahekordistunud.",
+          "Töötleva tööstuse kasvu toetab välisnõudluse suurenemine.",
+          "Maksuamet muutis oma lahenduse osadele ettevõtjatele keeruliseks."
         ],
         "Teadus": [
-          "PPA plaanib kvantarvutikindlad ID-kaardid kasutusele võtta 2030. aastaks.",
-          "Jaan Tallinn kutsus üles kehtestama tehisarumudelite treenimisele moratooriumi.",
-          "Eesti teadlased leidsid võimaluse plastpudelitest ja kilepükstest uue materjali tegemiseks."
+          "Jaan Tallinn hoiatab, et tehisaru tuleb hoida inimese kontrolli all.",
+          "Eesti teadlased leidsid lahenduse plastpudelite ja kilepükste taaskasutamiseks.",
+          "PPA loodab kvantarvutikindlad ID-kaardid kasutusele võtta 2030. aastaks.",
+          "Emakakaelavähki haigestumine väheneb, kuid teised HPV-ga seotud vähid sagenevad."
         ],
         "Kaitsetööstus": [
-          "Üle saja Eestis sündinud mehe on hukkunud Ukrainas Venemaa eest sõdides.",
+          "Üle saja Eestis sündinud mehe on langenud Ukrainas Venemaa eest sõdides.",
           "Eesti ja Prantsusmaa süvendavad koostööd hübriidohtude tõrjumiseks.",
-          "Baltic Workboats teatel on mereväe laev Raju remondis veel mitu kuud."
+          "Mereväe laev Raju on remondis veel kuid.",
+          "Sõjalise ohu tase Eesti piiri taga kasvanud ei ole."
         ],
         "Välismaailm": [
-          "Donald Trump armuandis postuumselt Billie Holiday.",
-          "Putin andis käsu valmistuda sõjaks Arktikas.",
-          "Soome ettevõtted vahendasid sanktsioonidest hoolimata Nvidia tehnikat Venemaale."
+          "Donald Trump andis Billie Holidayle postuumselt armu.",
+          "MI6 juht hoiatab, et Venemaa otsib tehisaru abil uusi võimalusi lääne lõhestamiseks.",
+          "Putin käskis sõjaväel valmistuda sõjaks Arktikas.",
+          "Euroopa plaanib uusi piiranguid Vene varilaevastikule."
         ],
         "Kultuur": [
           "Suri graafik ja raamatuillustraator Iivi Raudsepp.",
-          "Hardi Volmeri käe andmetel valmis Georg Lurichist animafilm \"Lurichi sild\".",
-          "Eesti lugejateni jõudis kaks Arvo Pärdi elu ja loomingut avavat teost."
+          "Hardi Volmeri käe all valmis Georg Lurichist animafilm \"Lurichi sild\".",
+          "Theatrumis jõuab lavale Jon Fosse eksistentsiaalne draama \"Kesk musta metsa\".",
+          "Teatri- ja muusikamuuseum pälvis Euroopa muuseumide aastaauhinna nominatsiooni."
         ],
         "Sport": [
-          "Eneli Jefimova pääses ujumise MM-il finaali.",
-          "Kristjan Ilves jõudis pika pausi järel MK-sarjas pjedestaalile.",
+          "Kristjan Ilves jõudis pika pausi järel MK-sarjas pjedestaalile ja sai teise koha.",
+          "Eneli Jefimova ujus MM-il finaali ja Mariangela Salu püstitas kolm isiklikku rekordit.",
+          "Eesti saalihokikoondis alustas MM-finaalturniiri võidukalt.",
           "Heas hoos Irina Lehis pääses Taškendi MK-etapil veerandfinaali."
         ],
         "Meelelahutus": [
-          "Suri tõsielusaatest \"Anna otsib meest\" tuntud Sven Šikov.",
-          "Kopli jõuluturg tõi kokku tuhanded inimesed.",
-          "85-aastane tantsulõvi avaldas, et käib neli korda nädalas pidudel."
+          "Suri tõsielusaates \"Anna otsib meest\" tuntust kogunud Sven Šikov.",
+          "Koplis toimub suurejooneline jõuluturg tuhandete külastajatega.",
+          "Kikumu festivalil esinevad tuleval aastal Princess Nokia, Paris Jackson ja Mahavok.",
+          "85-aastane tantsulõvi avaldas, et käib nädalas neljal peol."
         ],
         "Varia": [
           "Kristiine keskuses kukkus osa laest alla.",
-          "Keskkonnaagentuuri teatel püsib laupäeval sajuta, kuid udune ilm.",
-          "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus."
+          "Advendikalendri sisu valmistas pettumuse ja pood eemaldas toote müügilt.",
+          "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus.",
+          "Raadio Elmar selgitas välja eestlaste lemmiktoidu."
         ]
       }
     },
     "Tartu uudised": {
       "overview": [
-        "Tartus tõusevad tulevikus lastetoetused.",
-        "Nick Cave esineb tuleval suvel Tartu lauluväljakul.",
+        "Tartus tõusevad uuest aastast lastetoetused.",
+        "Nick Cave esineb tuleval suvel Tartu lauluväljakul koos Radioheadi bassistiga.",
         "TÜ/Bigbank pääses üle viie aasta taas võrkpalli karikafinaali.",
-        "Raadil toimuvad miljonitehingud sunnivad ratsakooli tegevust koomale tõmbama."
+        "Kaarsilla juures paiskus liiklusõnnetuse käigus auto katusele."
       ],
       "categories": {
         "Poliitika": [
-          "Tartus tõusevad lastetoetused.",
+          "Tartus tõusevad tulevikus lastetoetused.",
           "Kaspar Kokk nimetas Isamaa keelatud rahastamise kohtuasja farsiks."
         ],
         "Majandus": [
-          "Miljonitehingud Raadil sunnivad ratsakooli koomale tõmbama.",
+          "Miljonitehingud Raadil sunnivad ratsakooli tegevust koomale tõmbama.",
           "Staažikas pitsakoht sulgeb oma viimase restorani uksed Tartus.",
-          "Jõululaat toob Tartu Näituste messikeskusse kokku 160 kauplejat."
+          "Jõululaat toob Tartu Näituste messikeskusse kokku 160 kauplejat.",
+          "Aasta tööstur Jüri Külvik leiab, et raha liigub sinna, kus ettevõtjat oodatakse."
         ],
         "Teadus": [
           "Eesti hobuste kloonimise projekt võitis Brüsselis Euroopa põllumajanduskonkursi publikuauhinna."
         ],
         "Haridus": [
-          "Tartu teadlase 1423 vetsupaberiümbrist on esindatud erilisel näitusel.",
-          "Tartu Ülikooli muuseumis tähistatakse konverentsiga Nõukogude ülikoolielu tähtpäeva.",
+          "Raamatukogutöötajad jagavad tähelepanekuid raamatute vahele unustatud esemetest.",
+          "Tartu teadlase tuhatkond vetsupaberiümbrist andsid tõuke omapäraseks näituseks.",
+          "Tartu Ülikooli muuseumis tähistatakse ajalookonverentsiga Nõukogude ülikoolielu.",
           "Tartu 2024 Extended noorteprogramm ootab uusi osalejaid."
         ],
         "Kultuur": [
-          "Nick Cave esineb tuleval suvel Tartu lauluväljakul koos Radioheadi bassistiga.",
-          "Tartus avati rongisõidunäitus.",
-          "Valter Soosalu jagas mõtteid pimeduse vajalikkusest olulise nägemiseks."
+          "Nick Cave esineb tuleval suvel Tartu lauluväljakul.",
+          "Tartus avati rongisõidunäitus vanas vaksalis.",
+          "Eesti Filharmoonia Kammerkoor esitleb Erkki-Sven Tüüri uut teost.",
+          "Valter Soosalu räägib vajadusest näha pimedust."
         ],
         "Sport": [
-          "TÜ/Bigbank pääses pärast pikka pausi taas karikafinaali.",
-          "FC Elvat hakkab Premium liiga poole vedama Roman Kožuhhovski."
+          "TÜ/Bigbank pääses pärast kuuegeimilist lahingut üle viie aasta taas karikafinaali.",
+          "FC Elvat hakkab Premium liiga poole viima Roman Kožuhhovski.",
+          "Lõuna-Eesti rahvaliiga korraldab laupäevaseid mänge."
         ],
         "Meelelahutus": [
           "Eurovisiooni võitnud Kalush Orchestra astub veebruaris üles Tartus.",
+          "Tartu jõululinnas toimub meeleolukas nädalalõpp armastatud muusikutega.",
           "Tartu linn kutsub vähekindlustatud elanikke jõululõunale."
         ],
         "Varia": [
-          "Keskkonnaagentuur andis kogu Eestile, sealhulgas Tartule, uduhoiatuse.",
-          "Gripi leviku tõttu on osades koolides klassid pooltühjad ja vajatakse ka haiglaravi.",
-          "Pommigrupp kontrollis Tartus kesklinnas kahtlast kotti."
+          "Keskkonnaagentuur andis Tartule ja kogu Eestile uduhoiatuse.",
+          "Sõltuvusravi vajavate tartlaste seas on järjest rohkem noori.",
+          "Gripi leviku tõttu on mõnes koolis klassid pooltühjad.",
+          "Tartumaal tunnustati parimaid noorte harijaid ja toidupäästjaid."
         ],
         "Liiklus": [
           "Uus sõiduplaan muudab Lõuna-Eesti rongiühendusi Tallinnaga.",
-          "Kaarsilla juures paiskus auto katusele.",
-          "Politsei otsib Tartus toimunud õnnetuse põhjustanud autojuhti."
+          "Kaarsilla juures paiskus auto liiklusõnnetuses katusele.",
+          "Politsei otsib Tartus toimunud õnnetuse põhjustanud autojuhti.",
+          "Rongiga saab peagi otse sõita Daugavpilsi."
         ],
-        "Üritused": []
+        "Üritused": [
+          "Alatskivi lossis toimub meeleolukas jõuluturg.",
+          "Huvilised saavad osaleda jõulupärja valmistamise töötoas.",
+          "Gardestis toimub hommikune joogatreening.",
+          "Karlovas on tulemas kogukondlik jõululaat."
+        ]
       }
     }
   }
