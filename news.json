@@ -1,8 +1,16 @@
 {
-  "updated_at": "04.12.2026 19:46",
+  "updated_at": "05.12.2026 07:00",
   "regions": {
     "Eesti uudised": {
       "Poliitika": [
+        {
+          "title": "Villu Reiljan: rahva suhtes ei maksa ülbe olla",
+          "summary": "Endine minister Villu Reiljan tõdeb, et poliitikaelu on jäänud seljataha ning praegu naudib ta rahulikku elu ja hagiaardeid.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610214382/villu-reiljan-rahva-suhtes-ei-maksa-ulbe-olla",
+          "date": "05.12.2026 05:25",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3907036h2e6ct4.webp"
+        },
         {
           "title": "Võrklaev tunnistas, et avaldas Teini kohta valeväiteid",
           "summary": "Reformierakonna saadik Mart Võrklaev tunnistas nõudekirja tõttu, et avaldas Tanel Teini kohta valeväiteid.",
@@ -37,6 +45,22 @@
         }
       ],
       "Majandus": [
+        {
+          "title": "Välisministeerium kinnitas humanitaarabi strateegilised partnerid",
+          "summary": "Välisministeerium kinnitas järgmiseks kolmeks aastaks riigi strateegilised humanitaarabi partnerid.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216383/valisministeerium-kinnitas-humanitaarabi-strateegilised-partnerid",
+          "date": "05.12.2026 05:42",
+          "image": "https://s.err.ee/photo/crop/2022/12/12/1710730h6cact4.jpg"
+        },
+        {
+          "title": "Maailma Majandusfoorum nimetas uueks juhiks Christine Lagarde'i",
+          "summary": "Maailma Majandusfoorumi uueks juhiks valiti Christine Lagarde.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216188/maailma-majandusfoorum-nimetas-uueks-juhiks-christine-lagarde-i",
+          "date": "04.12.2026 20:16",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908125h7caet4.jpg"
+        },
         {
           "title": "Sel aastal võib idapiiri sulgemise toetuse saada kuni 15 perekonda",
           "summary": "Idapiiri sulgemise tõttu Venemaale lõksu jäänud eestlastele pakutakse kodumaale naasmiseks kuni 10 000 eurot toetust.",
@@ -88,12 +112,28 @@
           "image": "https://s.err.ee/photo/crop/2025/07/07/2929338h2b2at4.jpg"
         },
         {
+          "title": "Äärmuslik kuumus kahandab mageveevarusid järsult ka niisketes piirkondades",
+          "summary": "Värskest uuringust selgub, et äärmuslik kuumus kuivatab mageveevarusid kiiresti ka niiskemates piirkondades.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610212426/aarmuslik-kuumus-kahandab-mageveevarusid-jarsult-ka-niisketes-piirkondades",
+          "date": "04.12.2026 07:15",
+          "image": "https://s.err.ee/photo/crop/2026/10/20/3851096h36act4.jpg"
+        },
+        {
           "title": "Noorma: USA ja Hiina on jõudnud kosmoses patiseisuni",
           "summary": "Professor Mart Noorma hinnangul on USA ja Hiina kosmoses patiseisuni jõudnud ja kumbki ei soovi teist rünnata.",
           "source": "novaator | ERR",
           "link": "https://novaator.err.ee/1610215555/noorma-usa-ja-hiina-on-joudnud-kosmoses-patiseisuni",
           "date": "03.12.2026 14:20",
           "image": "https://s.err.ee/photo/crop/2024/08/26/2524573hab5ft4.jpg"
+        },
+        {
+          "title": "Siberi geenid kummutavad müüdi Lääne-Euroopa jääaegsest eraldatusest",
+          "summary": "Prantsusmaalt leitud iidse naise genoom paljastas ootamatu Siberi päritoluga geneetilise jälje.",
+          "source": "novaator | ERR",
+          "link": "https://novaator.err.ee/1610214223/siberi-geenid-kummutavad-muudi-laane-euroopa-jaaaegsest-eraldatusest",
+          "date": "03.12.2026 10:19",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3906391hb677t4.jpg"
         },
         {
           "title": "Gaia teleskoop tõi avalikkuse ette ajaloo täpseima Linnutee 3D-kaardi",
@@ -122,6 +162,14 @@
       ],
       "Kaitsetööstus": [
         {
+          "title": "Saksa armeejuht: Vene rakettide sissetung Poola oli selge signaal läänele",
+          "summary": "Saksamaa armeejuht nimetas Vene rakettide sissetungi Poolasse selgeks ja ohtlikuks signaaliks läänele.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216386/saksa-armeejuht-vene-rakettide-sissetung-poola-oli-selge-signaal-laanele",
+          "date": "05.12.2026 06:09",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908221hf6a6t4.jpg"
+        },
+        {
           "title": "Baltic Workboats: mereväe laev Raju on remondis veel kuid",
           "summary": "Jääkahjustusi saanud ja dokist kukkunud mereväe patrull-laev Raju toimetati Saaremaale remonti, mis kestab veel mitu kuud.",
           "source": "uudised | ERR",
@@ -144,9 +192,33 @@
           "link": "https://www.err.ee/1610215384/ukraina-relvajoud-teatasid-37-asula-vabastamisest",
           "date": "04.12.2026 04:08",
           "image": "https://s.err.ee/photo/crop/2026/12/04/3908011h9718t4.jpg"
+        },
+        {
+          "title": "Sõja 1745. päev: Ukraina relvajõud teatasid 37 asula vabastamisest",
+          "summary": "Ukraina teatas järjekordsetest edukatest rünnakutest Venemaa sõjaliste objektide vastu.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610215384/soja-1745-paev-ukraina-relvajoud-teatasid-37-asula-vabastamisest",
+          "date": "04.12.2026 04:08",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908011h9718t4.jpg"
         }
       ],
       "Välismaailm": [
+        {
+          "title": "Trump kaitses oma välispoliitikat",
+          "summary": "USA president Donald Trump kaitses avalikult oma teise ametiaja välispoliitilisi otsuseid.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216404/trump-kaitses-oma-valispoliitikat",
+          "date": "05.12.2026 06:41",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908233h5060t4.jpg"
+        },
+        {
+          "title": "Ukraina, USA, EL ja NATO teatasid valmisolekust alustada Venemaaga rahuläbirääkimisi",
+          "summary": "Rahvusvahelised osapooled teatasid valmisolekust alustada Venemaaga rahuläbirääkimisi.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216377/ukraina-usa-el-ja-nato-teatasid-valmisolekust-alustada-venemaaga-rahulabiraakimisi",
+          "date": "05.12.2026 04:56",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908146h8d26t4.jpg"
+        },
         {
           "title": "OSCE on kriisis – puudub selgus, kuidas edasi",
           "summary": "OSCE lõpetas oma aastakohtumise sügavas kriisis ja Ukraina sõja tõttu lõhestatuna.",
@@ -246,6 +318,22 @@
           "image": "https://s.err.ee/photo/crop/2026/03/26/3278184hf0f3t4.jpg"
         },
         {
+          "title": "\"Presidendiröövi\" produtsent: eestlastel ja soomlastel on sarnane huumorimeel",
+          "summary": "Kinodesse jõudnud film \"Presidendirööv\" toob vaatajateni musta huumoriga vürtsitatud ajaloolise sündmuse.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214736/presidendiroovi-produtsent-eestlastel-ja-soomlastel-on-sarnane-huumorimeel",
+          "date": "03.12.2026 16:51",
+          "image": "https://s.err.ee/photo/crop/2026/02/03/3177980h98b6t4.jpg"
+        },
+        {
+          "title": "Arvo Pärt pälvis Leedu Teeneteordeni komandöri suurristi",
+          "summary": "Leedu president andis helilooja Arvo Pärdile üle Teeneteordeni komandöri suurristi.",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214763/arvo-part-palvis-leedu-teeneteordeni-komandori-suurristi",
+          "date": "03.12.2026 16:28",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3907168hdf27t4.jpg"
+        },
+        {
           "title": "Publikurekordi purustanud PÖFF-i külastas üle 96 000 filmisõbra",
           "summary": "PÖFF püstitas tänavu uue publikurekordi, festivali külastas üle 96 000 filmisõbra.",
           "source": "kultuur | ERR",
@@ -287,6 +375,22 @@
         }
       ],
       "Sport": [
+        {
+          "title": "Jefimova, Tribuntsov ja Salu pääsesid MM-il poolfinaali",
+          "summary": "Eesti ujujad Eneli Jefimova, Ralf Tribuntsov ja Egle Salu pääsesid lühiraja MM-il poolfinaali.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216398/jefimova-tribuntsov-ja-salu-paasesid-mm-il-poolfinaali",
+          "date": "05.12.2026 06:28",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908182hc75et4.jpg"
+        },
+        {
+          "title": "TÄNA OTSE | Kuidas läheb eestlannadel hooaja esimeses jälitussõidus?",
+          "summary": "Hochfilzenis toimuvalla laskesuusatamise MK-etapil on laupäeval kavas naiste jälitussõit.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216185/tana-otse-kuidas-laheb-eestlannadel-hooaja-esimeses-jalitussoidus",
+          "date": "05.12.2026 06:05",
+          "image": "https://s.err.ee/photo/crop/2026/11/27/3899692hb4e7t4.jpg"
+        },
         {
           "title": "Aigro oli Poolas kvalifikatsioonis 17., rootslanna tegi ajalugu",
           "summary": "Artti Aigro ja Kaimar Vagul tagasid Poolas Wislas suusahüpete MK-etapil koha põhivõistlusele.",
@@ -394,12 +498,28 @@
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907693h4ec2t4.png"
         },
         {
+          "title": "Indrek Ojari: avastasin väga halbade haifilmide võlu tänu pojale",
+          "summary": "Näitleja Indrek Ojari jagas muljeid sellest, kuidas ta avastas poja kaudu halbade haifilmide võlu.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610215639/indrek-ojari-avastasin-vaga-halbade-haifilmide-volu-tanu-pojale",
+          "date": "04.12.2026 10:10",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3907627hfa35t4.png"
+        },
+        {
           "title": "Martin Villig: püüan annetada poole oma aastasest sissetulekust heategevuseks",
           "summary": "Ettevõtja Martin Villig rääkis heategevuseks annetamisest ja läbipaistvate organisatsioonide usaldamisest.",
           "source": "eeter | ERR",
           "link": "https://eeter.err.ee/1610213932/martin-villig-puuan-annetada-poole-oma-aastasest-sissetulekust-heategevuseks",
           "date": "03.12.2026 09:08",
           "image": "https://s.err.ee/photo/crop/2026/12/03/3906193hc986t4.png"
+        },
+        {
+          "title": "Video: Pärnumaal avati jõuluvana Eedu postkastid",
+          "summary": "Pärnumaal avati traditsioonilised jõuluvana Eedu postkastid, kuhu lapsed said oma soovid postitada.",
+          "source": "eeter | ERR",
+          "link": "https://eeter.err.ee/1610213884/video-parnumaal-avati-jouluvana-eedu-postkastid",
+          "date": "03.12.2026 07:44",
+          "image": "https://s.err.ee/photo/crop/2020/12/01/851701hf1eet4.jpg"
         },
         {
           "title": "85-aastane Tiina Park: huvi maailma vastu ei kao mul kunagi",
@@ -450,6 +570,14 @@
           "link": "https://pmo.ee/8594389",
           "date": "04.12.2026 17:35",
           "image": "https://f8.pmo.ee/LTocAl6dT35v94qMR57RSjs9kSw=/480x270/filters:focal(281x194:1046x460)/nginx/o/2026/12/03/18069741t1hdb5c.jpg"
+        },
+        {
+          "title": "Kunstiteadlased uurivad inimeste kodudes olevate reprode abil eestlaste kombeid",
+          "summary": "Kunstiteadlased uurivad kodudes leiduvate reprode abil eestlaste vanu kombeid ja tavasid.",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610215981/kunstiteadlased-uurivad-inimeste-kodudes-olevate-reprode-abil-eestlaste-kombeid",
+          "date": "04.12.2026 16:54",
+          "image": "https://s.err.ee/photo/crop/2026/06/04/3606112hb4cft4.jpg"
         },
         {
           "title": "NÄDALA REIS ⟩ Maailma suurimas «stanis»",
@@ -610,6 +738,14 @@
       ],
       "Sport": [
         {
+          "title": "TÜ/Bigbank pääses üle viie aasta taas karikafinaali",
+          "summary": "Tartu Ülikool/Bigbank kindlustas koha Eesti võrkpalli naiste karikavõistluste finaalis.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216191/tu-bigbank-paases-ule-viie-aasta-taas-karikafinaali",
+          "date": "04.12.2026 20:19",
+          "image": "https://s.err.ee/photo/crop/2026/12/04/3908128hda8et4.jpg"
+        },
+        {
           "title": "FC Elvat hakkab Premium liiga poole vedama Roman Kožuhhovski",
           "summary": "FC Elva uueks peatreeneriks saab kogenud Roman Kožuhhovski.",
           "source": "uudised | ERR",
@@ -670,12 +806,28 @@
       ],
       "Varia": [
         {
+          "title": "Sõltuvusravi vajavate tartlaste seas on järjest rohkem noori",
+          "summary": "Tartu Ülikooli kliinikumis on opioidisõltuvuse asendusravi saajate arv aastaga kahekordistunud ja noori lisandub järjest juurde.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595743",
+          "date": "04.12.2026 22:42",
+          "image": "https://f8.pmo.ee/a2F9C5Ulwi8AH9PqWxNdqr5iYps=/480x270/filters:focal(1610x2338:3898x3261)/nginx/o/2026/12/04/18072285t1h8b62.jpg"
+        },
+        {
           "title": "PILDID ⟩ Pommigrupp kontrollis kesklinnas kahtlast kotti",
           "summary": "Politsei ja pommigrupp reageerisid reede õhtul Tartu südalinnas Barclay de Tolly pargist leitud kahtlasele kilekotile.",
           "source": "Postimees",
           "link": "https://pmo.ee/8595868",
           "date": "04.12.2026 16:23",
           "image": "https://f10.pmo.ee/AKDoOP-lrIpdm1Vki6v08Nwee_g=/480x270/filters:focal(154x259:1151x943)/nginx/o/2026/12/04/18072457t1h34d0.jpg"
+        },
+        {
+          "title": "Gripp kogub tuure: mõnes koolis on klassid pooltühjad, osa haigeid vajab ka haiglaravi",
+          "summary": "Gripp kogub Tartus tuure ning koolidest ja lasteaedadest laekub teateid pooltühjadest klassidest.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595119",
+          "date": "04.12.2026 14:46",
+          "image": "https://f11.pmo.ee/6kB8r2X0akI_641TEWkxK60Ezz0=/480x270/filters:focal(1535x537:3022x1952)/nginx/o/2026/12/04/18072213t1hf2d1.jpg"
         },
         {
           "title": "Selgusid konkursi HEA TEGU 2026 laureaadid ja Aasta küla 2026",
@@ -700,6 +852,14 @@
           "link": "https://pmo.ee/8594990",
           "date": "03.12.2026 14:40",
           "image": "https://f7.pmo.ee/xoVqf_5mZy0l_QlER8yEGfePrfI=/480x270/filters:focal(839x759:888x768)/nginx/o/2026/12/03/18070221t1hf484.jpg"
+        },
+        {
+          "title": "Spordimuuseumi Noortehäkatoni võitis medalipaeltele uue elu andev idee",
+          "summary": "Spordimuuseumi noortehäkatoni võitis Tartu Mart Reiniku kooli õpilaste idee medalipaelte taaskasutuseks.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/spordimuuseumi-noortehakatoni-voitis-medalipaeltele-uue-elu-andev-idee",
+          "date": "03.12.2026 14:05",
+          "image": "https://tartu.ee/sites/default/files/2026-12/ESM_6962.JPG"
         }
       ],
       "Liiklus": [
@@ -734,6 +894,14 @@
           "link": "https://pmo.ee/8594976",
           "date": "03.12.2026 13:25",
           "image": "https://f7.pmo.ee/QHHGNYsjvCHmi9FjqWkMXNnxezM=/480x270/filters:focal(1297x1951:2209x2279)/nginx/o/2026/01/04/17371953t1hec23.jpg"
+        },
+        {
+          "title": "Kalda tee 5 ja Kalda tee 11 kruntide ning lähiala detailplaneeringu kehtestamine.",
+          "summary": "Tartu Linnavalitsus kehtestas Kalda tee 5 ja 11 kruntide ning nende lähiala detailplaneeringu.",
+          "source": "Tartu Linnavalitsus",
+          "link": "https://tartu.ee/uudised/kalda-tee-5-ja-kalda-tee-11-kruntide-ning-lahiala-detailplaneeringu-kehtestamine",
+          "date": "02.12.2026 12:30",
+          "image": "https://tartu.ee/sites/default/files/2026-12/KaupoKytt_KreutzwaldiTuglase%20%2815%29.jpg"
         }
       ]
     }
