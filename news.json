@@ -1,5 +1,5 @@
 {
-  "updated_at": "05.12.2026 10:50",
+  "updated_at": "05.12.2026 14:45",
   "regions": {
     "Eesti uudised": {
       "Poliitika": [
@@ -50,9 +50,25 @@
           "link": "https://www.err.ee/1610215627/prokuratuur-saadab-pruunsilla-ja-veel-hulga-isikuid-isamaa-rahastamise-asjas-kohtu-ette",
           "date": "04.12.2026 09:30",
           "image": "https://s.err.ee/photo/crop/2026/04/24/3394078h87bdt4.jpg"
+        },
+        {
+          "title": "Prokuratuur saatis Isamaa kriminaalasja kohtusse, erakond süüdistust ei saanud",
+          "summary": "Prokuratuur saatis Isamaa rahastamisega seotud kriminaalasja kohtusse, esitades süüdistuse viiele inimesele ja kahele juriidilisele isikule.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595503",
+          "date": "04.12.2026 09:26",
+          "image": "https://f12.pmo.ee/3-sA2ULCtpFG3-rpj52xAFY3c44=/480x270/filters:focal(921x256:936x271)/nginx/o/2024/10/09/16407760t1h06ff.jpg"
         }
       ],
       "Majandus": [
+        {
+          "title": "Bensiiniautod jäid Euroopas elektriautodele alla. Kuidas on lood Eestis?",
+          "summary": "Euroopas registreeriti esmakordselt uusi elektriautosid rohkem kui bensiiniautosid, mida on vedanud rangemad kliimanõuded.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8594182",
+          "date": "05.12.2026 12:00",
+          "image": "https://f10.pmo.ee/iO5ScQh5Q-IW1O8FcnKGwE7aV2o=/480x270/filters:focal(878x535:8905x4347)/nginx/o/2026/12/02/18068300t1hdc8a.jpg"
+        },
         {
           "title": "Ühe tsitrusvilja hind kerkis aastaga peaaegu kaks korda",
           "summary": "Toidukaupade keskmine hinnatõus on kiirenenud, kuid eri toodete lõikes on hinnamuutused väga erinevad, ulatudes paigast paika.",
@@ -111,6 +127,14 @@
         }
       ],
       "Teadus": [
+        {
+          "title": "Kuidas teha kasutatud plastpudelist või kilepükstest uus materjal? Eesti teadlased vist leidsid lahenduse",
+          "summary": "Eesti teadlased töötavad välja lahendust kulunud rõivaste ja sünteetiliste materjalide taaskasutamiseks.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595619",
+          "date": "05.12.2026 12:55",
+          "image": "https://f8.pmo.ee/lY5OYbz3Hqb-thoHdwDc_g-vLnM=/480x270/filters:focal(747x440:1862x1387)/nginx/o/2011/03/14/536992t1h4258.jpg"
+        },
         {
           "title": "PPA loodab kvantarvutikindlad ID-kaardid kasutusele võtta 2030. aastaks",
           "summary": "Politsei- ja piirivalveamet plaanib ID-kaardid viia kvantarvutikindlale krüptograafiale üle aastaks 2030.",
@@ -174,17 +198,17 @@
           "link": "https://novaator.err.ee/1610212438/linnatuled-muudavad-nahkhiirte-geenide-tood-ja-jatavad-jalje-genoomi",
           "date": "03.12.2026 07:08",
           "image": "https://s.err.ee/photo/crop/2026/12/01/3904261h69cdt4.png"
-        },
-        {
-          "title": "Gaia teleskoop tõi avalikkuse ette ajaloo täpseima Linnutee 3D-kaardi",
-          "summary": "Euroopa Kosmoseagentuur avaldas Gaia kosmoseteleskoobi andmekogu neljad versiooni, mis pakub ajaloo täpseimat 3D-kaarti miljarditest taevakehadest.",
-          "source": "novaator | ERR",
-          "link": "https://novaator.err.ee/1610213095/gaia-teleskoop-toi-avalikkuse-ette-ajaloo-tapseima-linnutee-3d-kaardi",
-          "date": "02.12.2026 11:58",
-          "image": "https://s.err.ee/photo/crop/2026/12/02/3905128hfcf0t4.jpg"
         }
       ],
       "Kaitsetööstus": [
+        {
+          "title": "Eesti ja Prantsusmaa süvendavad koostööd Euroopa kaitsmiseks hübriidohtude eest",
+          "summary": "Eesti ja Prantsusmaa leppisid kokku koostöö tugevdamises hübriidohtude ja vaenuliku tegevuse tõrjumisel.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216488/eesti-ja-prantsusmaa-suvendavad-koostood-euroopa-kaitsmiseks-hubriidohtude-eest",
+          "date": "05.12.2026 12:16",
+          "image": "https://s.err.ee/photo/crop/2026/11/20/3890578h9582t4.jpg"
+        },
         {
           "title": "Iisraeli uus relvasüsteem Arrow 4 suudab vaenlase rakette püüda nii atmosfääris kui ka kosmoses",
           "summary": "Iisrael katsetas edukalt uut püüdurraketti Arrow 4, mis suudab sihtmärke hävitada nii atmosfääris kui ka kosmoses.",
@@ -235,6 +259,22 @@
         }
       ],
       "Välismaailm": [
+        {
+          "title": "Donald Trump andis Billie Holidayle postuumselt armu",
+          "summary": "USA president Donald Trump andis postuumselt armu ligi 70 aastat tagasi surnud džässlauljale Billie Holidayle.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596173",
+          "date": "05.12.2026 14:32",
+          "image": "https://f10.pmo.ee/owkZYXHUbdi67S95CwQJURHjcK8=/480x270/smart/nginx/o/2019/05/23/12192408t1he386.jpg"
+        },
+        {
+          "title": "MI6 juht: oodata on Vene surve suurenemist, aga sõda pole vältimatu",
+          "summary": "Briti luurejuht hoiatas Venemaa suureneva surve ja hübriidohtude eest, kuid rõhutas, et otsene sõda pole vältimatu.",
+          "source": "uudised | ERR",
+          "link": "https://www.err.ee/1610216485/mi6-juht-oodata-on-vene-surve-suurenemist-aga-soda-pole-valtimatu",
+          "date": "05.12.2026 11:40",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908308h209ct4.jpg"
+        },
         {
           "title": "Putin käskis valmistuda sõjaks Arktikas",
           "summary": "Vene režiimi juht Vladimir Putin kinnitas uue Arktika arengustrateegia, mis näeb ette relvajõudude ettevalmistamist sõjategevuseks selles piirkonnas.",
@@ -334,6 +374,14 @@
       ],
       "Kultuur": [
         {
+          "title": "Arvustus. Soe ja liigutav sisu külmade talveplaanide vahele",
+          "summary": "Arvustusele on jõudnud režissöör Ove Mustingu soe ja liigutav film \"Seatapp\".",
+          "source": "uudised | ERR",
+          "link": "https://kultuur.err.ee/1610216506/arvustus-soe-ja-liigutav-sisu-kulmade-talveplaanide-vahele",
+          "date": "05.12.2026 13:27",
+          "image": "https://s.err.ee/photo/crop/2025/03/18/2785703h2a4at4.jpg"
+        },
+        {
           "title": "Eesti Filharmoonia Kammerkoor esitleb Erkki-Sven Tüüri uut kooriteost",
           "summary": "Eesti Filharmoonia Kammerkoor toob Valter Soosalu juhatusel esiettekandele Erkki-Sven Tüüri uue teose.",
           "source": "uudised | ERR",
@@ -398,6 +446,14 @@
           "image": "https://s.err.ee/photo/crop/2026/02/03/3177980h98b6t4.jpg"
         },
         {
+          "title": "Omanikku vahetanud Viljandi nukuteatris esietendus mängimisest rääkiv nukulugu",
+          "summary": "Omanikku vahetanud Viljandi nukuteatris esietendus fantaasiarikas nukulavastus \"Mäng on väikese inimese töö\".",
+          "source": "kultuur | ERR",
+          "link": "https://kultuur.err.ee/1610214730/omanikku-vahetanud-viljandi-nukuteatris-esietendus-mangimisest-raakiv-nukulugu",
+          "date": "03.12.2026 16:40",
+          "image": "https://s.err.ee/photo/crop/2026/12/03/3907141h881ct4.jpg"
+        },
+        {
           "title": "Arvo Pärt pälvis Leedu Teeneteordeni komandöri suurristi",
           "summary": "Leedu president andis helilooja Arvo Pärdile üle Teeneteordeni komandöri suurristi.",
           "source": "kultuur | ERR",
@@ -436,17 +492,17 @@
           "link": "https://kultuur.err.ee/1610213416/galerii-adamson-ericu-muuseumis-naeb-eesti-kunstiloo-uhe-suurima-mustiku-loomingut",
           "date": "02.12.2026 16:34",
           "image": "https://s.err.ee/photo/crop/2026/12/01/3904147h6317t4.jpg"
-        },
-        {
-          "title": "Pildid: Tallinnas esilinastus Eesti kaastootmisel valminud ajalooline komöödia \"Presidendirööv\"",
-          "summary": "Tallinnas toimus Eesti kaastootmisel valminud Soome ajaloolise komöödia \"Presidendirööv\" esilinastus.",
-          "source": "kultuur | ERR",
-          "link": "https://kultuur.err.ee/1610213173/pildid-tallinnas-esilinastus-eesti-kaastootmisel-valminud-ajalooline-komoodia-presidendiroov",
-          "date": "02.12.2026 11:33",
-          "image": "https://s.err.ee/photo/crop/2026/12/02/3905110h4566t4.jpg"
         }
       ],
       "Sport": [
+        {
+          "title": "Jefimova ujus MM-il finaali, Salu jäi ümberujumisega välja",
+          "summary": "Eneli Jefimova ujus Pekingis toimuvatel lühiraja maailmameistrivõistlustel 50 meetri rinnuliujumises finaali.",
+          "source": "uudised | ERR",
+          "link": "https://sport.err.ee/1610216500/jefimova-ujus-mm-il-finaali-salu-jai-umberujumisega-valja",
+          "date": "05.12.2026 12:29",
+          "image": "https://s.err.ee/photo/crop/2026/12/05/3908323h008at4.jpg"
+        },
         {
           "title": "Heas hoos Lehis pääses Taškendi MK-etapil veerandfinaali",
           "summary": "Epeevehkleja Katrina Lehis pääses Taškendi MK-etapil pingeliste matšide järel veerandfinaali.",
@@ -544,6 +600,14 @@
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907330h8365t4.jpg"
         },
         {
+          "title": "Eesti saab oma suure slämmi turniirisarja",
+          "summary": "Eesti Tennise Liidu toel käivitatakse järgmisel aastal uus üleriigiline tenniseturniiride sari Grand Slam Estonia.",
+          "source": "sport | ERR",
+          "link": "https://sport.err.ee/1610214868/eesti-saab-oma-suure-slammi-turniirisarja",
+          "date": "03.12.2026 21:17",
+          "image": "https://s.err.ee/photo/crop/2021/04/07/976060h546ct4.jpg"
+        },
+        {
           "title": "Tribuntsov: vahel oled Euroopa meister, vahel ei saa poolfinaalist edasi",
           "summary": "Eneli Jefimova saavutas lühiraja MM-il 100 meetri rinnuliujumises neljanda koha.",
           "source": "sport | ERR",
@@ -569,6 +633,14 @@
         }
       ],
       "Meelelahutus": [
+        {
+          "title": "SÕBRAD LEINAVAD ⟩ Suri tõsielusaates «Anna otsib meest» tuntust kogunud Sven Šikov",
+          "summary": "Sõbrad ja tuttavad mälestavad traagiliselt lahkunud tõsielusaatest tuttavat Sven Šikovi.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596165",
+          "date": "05.12.2026 14:15",
+          "image": "https://f7.pmo.ee/7536Hfi7m8eU82oD_9Mj4DJIcMY=/480x270/filters:focal(87x16:974x945)/nginx/o/2026/12/05/18073746t1h57eb.jpg"
+        },
         {
           "title": "85-aastane tantsulõvi: mul on neli pidu nädalas",
           "summary": "85-aastane Ain Muhk rääkis \"Ringvaates\", kuidas tantsuharrastus on hoidnud teda elujõulise ja aktiivsena.",
@@ -644,6 +716,14 @@
       ],
       "Varia": [
         {
+          "title": "GALERII ⟩ Päästepäeval sai ka ise päästjaks olemist proovida",
+          "summary": "Eestis peeti esimest korda päästepäeva, kus külastajad said tutvuda päästetehnika ja päästjate tööga.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8596143",
+          "date": "05.12.2026 12:57",
+          "image": "https://f12.pmo.ee/o9h3J-fEPT1w9Jl_V2WBpPOenxs=/480x270/smart/nginx/o/2026/12/05/18073283t1h89a5.jpg"
+        },
+        {
           "title": "Tartu Ülikooli raamatukogus avati tualettpaberi ümbriste näitus",
           "summary": "Tartu Ülikooli raamatukogus avati omapärane näitus, mis esitleb filosoof Leo Luksi aastakümnete jooksul kogutud tualettpaberi ümbriseid.",
           "source": "uudised | ERR",
@@ -698,14 +778,6 @@
           "link": "https://kultuur.err.ee/1610215675/keelesauts-oinarumal-ohlokraat-laks-oopiumikortsi",
           "date": "04.12.2026 10:04",
           "image": "https://s.err.ee/photo/crop/2026/12/04/3907624h456bt4.jpg"
-        },
-        {
-          "title": "Seakasvataja: kõige mahlasem ahjupraad tuleb abalihast",
-          "summary": "Eksperdid jagasid soovitusi, milliseid sealihatükke tasub eelistada eelseisvate pühade ajal mahlaka ahjuprae valmistamiseks.",
-          "source": "eeter | ERR",
-          "link": "https://eeter.err.ee/1610213110/seakasvataja-koige-mahlasem-ahjupraad-tuleb-abalihast",
-          "date": "02.12.2026 11:52",
-          "image": "https://s.err.ee/photo/crop/2015/12/25/200129h441et4.jpg"
         }
       ]
     },
@@ -729,6 +801,22 @@
         }
       ],
       "Majandus": [
+        {
+          "title": "Miljonitehingud Raadil sunnivad ratsakooli koomale tõmbama",
+          "summary": "Raadi piirkonna kinnistute müügi tõttu peab Tartu ratsakool oma tegevust ümber korraldama ja kaotab suure osa maast.",
+          "source": "Postimees",
+          "link": "https://pmo.ee/8595696",
+          "date": "05.12.2026 14:23",
+          "image": "https://f11.pmo.ee/k-phjrk04XTMP_NZFFAvcaOedmY=/480x270/filters:focal(1565x733:4628x2359)/nginx/o/2026/12/04/18072008t1hfbcd.jpg"
+        },
+        {
+          "title": "Staažikas pitsakoht sulgeb oma viimase restorani uksed",
+          "summary": "Tartus Vanemuise tänaval 1996. aastal tegevust alustanud staažikas Opera Pizza sulgeb isiklikel põhjustel oma uksed.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8596093",
+          "date": "05.12.2026 10:55",
+          "image": "https://f10.pmo.ee/0byuobjU1oYrOgyPru8wY2bFbUQ=/480x270/smart/nginx/o/2026/12/05/18073035t1hac88.jpg"
+        },
         {
           "title": "Jõululaat toob Tartu Näituste messikeskusse kokku 160 kauplejat",
           "summary": "Tartu Näituste messikeskuses algas 30. korda toimuv traditsiooniline jõululaat, mis toob kokku rekordarvu kauplejaid.",
@@ -757,6 +845,14 @@
         }
       ],
       "Haridus": [
+        {
+          "title": "Anu Kaur maalib lähedaste portreesid, jutustades lugu hoolivusest ja armastusest",
+          "summary": "Tartu Ülikooli molekulaar- ja rakubioloogia instituudi trepigaleriis avati Anu Kauri isikupärane õlimaalide portreede näitus.",
+          "source": "Tartu Postimees",
+          "link": "https://pmo.ee/8595664",
+          "date": "05.12.2026 12:22",
+          "image": "https://f12.pmo.ee/T58_H3U3mERhp5Bg0LRhGKyv1RE=/480x270/smart/nginx/o/2026/12/04/18072005t1h98e6.jpg"
+        },
         {
           "title": "Raamatukogutöötaja: raamatute vahele unustatakse raha, toitu ja kondoome",
           "summary": "Tartu Ülikooli raamatukogu säilitusspetsialist jagas meelelahutuslikke lugusid esemetest ja rahast, mida lugejad on raamatute vahele unustanud.",
@@ -846,14 +942,6 @@
           "link": "https://kultuur.err.ee/1610214319/valter-soosalu-vahel-on-olulise-nagemiseks-vaja-pimedust",
           "date": "03.12.2026 13:30",
           "image": "https://s.err.ee/photo/crop/2026/12/02/3904906h7356t4.jpg"
-        },
-        {
-          "title": "Tartu Uues Teatris jõuab publiku ette noortele vaatajatele mõeldud lavastus \"Niinagu\"",
-          "summary": "Tartu Uues Teatris esietendus lastele mõeldud lavastus \"Niinagu\".",
-          "source": "kultuur | ERR",
-          "link": "https://kultuur.err.ee/1610212840/tartu-uues-teatris-jouab-publiku-ette-noortele-vaatajatele-moeldud-lavastus-niinagu",
-          "date": "02.12.2026 12:49",
-          "image": "https://s.err.ee/photo/crop/2026/12/02/3904660he231t4.jpg"
         }
       ],
       "Sport": [
@@ -1030,14 +1118,6 @@
           "link": "https://pmo.ee/8594976",
           "date": "03.12.2026 13:25",
           "image": "https://f7.pmo.ee/QHHGNYsjvCHmi9FjqWkMXNnxezM=/480x270/filters:focal(1297x1951:2209x2279)/nginx/o/2026/01/04/17371953t1hec23.jpg"
-        },
-        {
-          "title": "Kalda tee 5 ja Kalda tee 11 kruntide ning lähiala detailplaneeringu kehtestamine.",
-          "summary": "Tartu Linnavalitsus kehtestas Kalda tee 5 ja 11 kruntide ning nende lähiala detailplaneeringu.",
-          "source": "Tartu Linnavalitsus",
-          "link": "https://tartu.ee/uudised/kalda-tee-5-ja-kalda-tee-11-kruntide-ning-lahiala-detailplaneeringu-kehtestamine",
-          "date": "02.12.2026 12:30",
-          "image": "https://tartu.ee/sites/default/files/2026-12/KaupoKytt_KreutzwaldiTuglase%20%2815%29.jpg"
         }
       ]
     }
