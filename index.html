@@ -251,47 +251,49 @@
             color: var(--muted);
         }
 
-        /* AI päeva lühikokkuvõtte kast */
+        /* AI päeva lühikokkuvõtte kast (heledam taust, et eristuks uudistest) */
         .digest-box {
-            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(23, 37, 64, 0.95));
-            border: 1px solid rgba(56, 189, 248, 0.35);
+            background: linear-gradient(135deg, #2b3f5e 0%, #344d70 100%);
+            border: 1px solid rgba(125, 211, 252, 0.5);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
             border-radius: 10px;
-            padding: 14px 18px;
-            margin-bottom: 18px;
+            padding: 15px 18px;
+            margin-bottom: 20px;
         }
         .digest-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
             gap: 8px;
-            margin-bottom: 8px;
+            margin-bottom: 9px;
             flex-wrap: wrap;
         }
         .digest-title {
-            font-size: 0.85rem;
+            font-size: 0.86rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.6px;
-            color: var(--accent);
+            color: #7dd3fc;
         }
         .digest-toggle {
-            background: rgba(56, 189, 248, 0.12);
-            color: var(--text-older);
-            border: 1px solid rgba(56, 189, 248, 0.3);
+            background: rgba(15, 23, 42, 0.35);
+            color: #f8fafc;
+            border: 1px solid rgba(125, 211, 252, 0.45);
             border-radius: 6px;
-            padding: 3px 9px;
-            font-size: 0.76rem;
+            padding: 4px 10px;
+            font-size: 0.77rem;
             cursor: pointer;
+            transition: background 0.15s, border-color 0.15s;
         }
         .digest-toggle:hover {
-            border-color: var(--accent);
-            color: var(--text);
+            background: rgba(15, 23, 42, 0.55);
+            border-color: #bae6fd;
         }
         .digest-list {
             margin: 0;
             padding-left: 18px;
-            font-size: 0.92rem;
-            color: var(--text);
+            font-size: 0.94rem;
+            color: #f8fafc;
         }
         .digest-list li {
             margin-bottom: 5px;
