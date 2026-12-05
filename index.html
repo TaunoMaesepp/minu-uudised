@@ -28,6 +28,7 @@
             --cat-varia: #3f543a;
             --cat-haridus: #3b4675;
             --cat-liiklus: #754036;
+            --cat-uritused: #594173;
         }
         * { box-sizing: border-box; }
         body {
@@ -58,10 +59,42 @@
         h1 { margin: 0; font-size: 1.55rem; }
         .updated { color: var(--muted); font-size: 0.85rem; }
 
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        /* Tartu ilmaplokk päises */
+        .weather-pill {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 6px 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.85rem;
+        }
+        .weather-temp {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--accent);
+        }
+        .weather-details {
+            color: var(--text-older);
+            line-height: 1.25;
+        }
+        .weather-sub {
+            color: var(--muted);
+            font-size: 0.76rem;
+        }
+
         /* Otsinguriba päises */
         .search-bar-wrap {
             position: relative;
-            width: 340px;
+            width: 280px;
             max-width: 100%;
         }
         .search-input {
@@ -106,7 +139,6 @@
             overflow-y: auto;
             padding-right: 4px;
         }
-        /* Peenike kerimisriba külgmenüüle */
         .sidebar::-webkit-scrollbar { width: 5px; }
         .sidebar::-webkit-scrollbar-track { background: transparent; }
         .sidebar::-webkit-scrollbar-thumb {
@@ -219,6 +251,55 @@
             color: var(--muted);
         }
 
+        /* AI päeva lühikokkuvõtte kast */
+        .digest-box {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(23, 37, 64, 0.95));
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-bottom: 18px;
+        }
+        .digest-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .digest-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--accent);
+        }
+        .digest-toggle {
+            background: rgba(56, 189, 248, 0.12);
+            color: var(--text-older);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 6px;
+            padding: 3px 9px;
+            font-size: 0.76rem;
+            cursor: pointer;
+        }
+        .digest-toggle:hover {
+            border-color: var(--accent);
+            color: var(--text);
+        }
+        .digest-list {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 0.92rem;
+            color: var(--text);
+        }
+        .digest-list li {
+            margin-bottom: 5px;
+        }
+        .digest-list li:last-child {
+            margin-bottom: 0;
+        }
+
         /* Tänased uudised (põhivärvid) */
         .news-card {
             background: var(--card-bg);
@@ -259,7 +340,7 @@
             transform: scale(1.04);
         }
 
-        /* Varasemate päevade uudised (eristuv tumedam/summutatud stiil) */
+        /* Varasemate päevade uudised */
         .news-card.older-news {
             background: var(--card-older-bg);
             border: 1px solid var(--border-older);
@@ -323,7 +404,6 @@
         .news-summary { margin: 0; font-size: 0.94rem; opacity: 0.9; }
         .hidden { display: none; }
 
-        /* Mobiili- ja kitsama ekraani kohandus */
         @media (max-width: 820px) {
             .app-layout {
                 flex-direction: column;
@@ -339,7 +419,7 @@
                 grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
                 gap: 6px;
             }
-            .search-bar-wrap {
+            .header-right, .search-bar-wrap {
                 width: 100%;
             }
         }
@@ -359,15 +439,24 @@
         <h1>Päevauudised</h1>
         <div class="updated" id="updated-time">Laadin andmeid...</div>
     </div>
-    <div class="search-bar-wrap">
-        <input
-            type="text"
-            id="search-input"
-            class="search-input"
-            placeholder="Otsi uudiseid või allikat..."
-            oninput="handleSearch(this.value)"
-        >
-        <button id="search-clear" class="search-clear hidden" onclick="clearSearch()" title="Tühjenda otsing">&times;</button>
+    <div class="header-right">
+        <div class="weather-pill" id="tartu-weather" title="Tartu hetkeilm (Open-Meteo)">
+            <span class="weather-temp" id="weather-temp">--°</span>
+            <div class="weather-details">
+                <div id="weather-desc">Tartu ilm...</div>
+                <div class="weather-sub" id="weather-sub">Laadin prognoosi</div>
+            </div>
+        </div>
+        <div class="search-bar-wrap">
+            <input
+                type="text"
+                id="search-input"
+                class="search-input"
+                placeholder="Otsi uudiseid, üritusi või allikat..."
+                oninput="handleSearch(this.value)"
+            >
+            <button id="search-clear" class="search-clear hidden" onclick="clearSearch()" title="Tühjenda otsing">&times;</button>
+        </div>
     </div>
 </header>
 
@@ -379,6 +468,15 @@
             <h2 class="view-title" id="active-view-title">Laadin uudiseid...</h2>
             <span class="view-subtitle" id="active-view-subtitle"></span>
         </div>
+
+        <section class="digest-box hidden" id="digest-box">
+            <div class="digest-header">
+                <span class="digest-title" id="digest-title">Päeva lühikokkuvõte</span>
+                <button class="digest-toggle" id="digest-toggle-btn" onclick="toggleDigestMode()">Näita kogu piirkonna ülevaadet</button>
+            </div>
+            <ul class="digest-list" id="digest-list"></ul>
+        </section>
+
         <div id="news-list"></div>
     </main>
 </div>
@@ -405,7 +503,8 @@
             "Sport",
             "Meelelahutus",
             "Varia",
-            "Liiklus"
+            "Liiklus",
+            "Üritused"
         ]
     };
 
@@ -420,15 +519,55 @@
         "Meelelahutus": "var(--cat-meelelahutus)",
         "Varia": "var(--cat-varia)",
         "Haridus": "var(--cat-haridus)",
-        "Liiklus": "var(--cat-liiklus)"
+        "Liiklus": "var(--cat-liiklus)",
+        "Üritused": "var(--cat-uritused)"
     };
 
     const READ_STORAGE_KEY = "minu_uudised_read_links_v1";
     let regionsData = {};
+    let digestsData = {};
     let todayDatePrefix = "";
     let readLinks = new Set();
     let activeRegion = "Eesti uudised";
     let activeCategory = "Poliitika";
+    let digestShowRegionOverview = false;
+
+    function weatherCodeToEstonian(code) {
+        if (code === 0) return "Selge";
+        if (code <= 3) return "Vahelduv pilvisus";
+        if (code === 45 || code === 48) return "Udu";
+        if (code >= 51 && code <= 57) return "Uduvihm";
+        if (code >= 61 && code <= 67) return "Vihm";
+        if (code >= 71 && code <= 77) return "Lumesadu";
+        if (code >= 80 && code <= 82) return "Hoovihm";
+        if (code >= 85 && code <= 86) return "Hooglumi";
+        if (code >= 95) return "Äike";
+        return "Pilvine";
+    }
+
+    async function loadTartuWeather() {
+        try {
+            const url = "https://api.open-meteo.com/v1/forecast?latitude=58.3776&longitude=26.7290&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FTallinn&forecast_days=2";
+            const res = await fetch(url);
+            const w = await res.json();
+            const cur = w.current;
+            const daily = w.daily;
+
+            const temp = Math.round(cur.temperature_2m);
+            const feels = Math.round(cur.apparent_temperature);
+            const windMs = (cur.wind_speed_10m / 3.6).toFixed(1);
+            const desc = weatherCodeToEstonian(cur.weather_code);
+            const tMin = Math.round(daily.temperature_2m_min[0]);
+            const tMax = Math.round(daily.temperature_2m_max[0]);
+
+            document.getElementById("weather-temp").textContent = `${temp > 0 ? '+' : ''}${temp}°C`;
+            document.getElementById("weather-desc").textContent = `Tartu · ${desc} (tajutav ${feels}°)`;
+            document.getElementById("weather-sub").textContent = `Täna ${tMin}°..${tMax}° · Tuul ${windMs} m/s`;
+        } catch (e) {
+            document.getElementById("weather-desc").textContent = "Tartu ilm";
+            document.getElementById("weather-sub").textContent = "Andmed ajutiselt kättesaamatud";
+        }
+    }
 
     function loadReadLinks() {
         try {
@@ -462,18 +601,58 @@
     async function init() {
         todayDatePrefix = getTodayPrefix();
         loadReadLinks();
+        loadTartuWeather();
         try {
             const response = await fetch('news.json?t=' + new Date().getTime());
             const data = await response.json();
             
             document.getElementById('updated-time').textContent = 'Viimase 3 päeva uudised · Uuendatud: ' + data.updated_at;
             regionsData = data.regions || {};
+            digestsData = data.digests || {};
             renderSidebar();
             selectCategory(activeRegion, activeCategory, false);
         } catch (err) {
             document.getElementById('news-list').innerHTML = 
                 '<p>Uudiste laadimine ebaõnnestus. Kontrolli, et news.json fail on uuendatud.</p>';
         }
+    }
+
+    function renderDigestBox() {
+        const box = document.getElementById('digest-box');
+        const titleEl = document.getElementById('digest-title');
+        const listEl = document.getElementById('digest-list');
+        const btnEl = document.getElementById('digest-toggle-btn');
+
+        const regionDigest = digestsData[activeRegion];
+        if (!regionDigest) {
+            box.classList.add('hidden');
+            return;
+        }
+
+        const catPoints = (regionDigest.categories || {})[activeCategory] || [];
+        const overviewPoints = regionDigest.overview || [];
+
+        const points = digestShowRegionOverview ? overviewPoints : (catPoints.length ? catPoints : overviewPoints);
+        if (!points || points.length === 0) {
+            box.classList.add('hidden');
+            return;
+        }
+
+        titleEl.textContent = digestShowRegionOverview
+            ? `Päeva lühikokkuvõte · ${activeRegion}`
+            : `Päeva lühikokkuvõte · ${activeCategory}`;
+
+        btnEl.textContent = digestShowRegionOverview
+            ? `Näita teema "${activeCategory}" ülevaadet`
+            : `Näita kogu ${activeRegion.toLowerCase()} ülevaadet`;
+
+        listEl.innerHTML = points.map(p => `<li>${p}</li>`).join('');
+        box.classList.remove('hidden');
+    }
+
+    function toggleDigestMode() {
+        digestShowRegionOverview = !digestShowRegionOverview;
+        renderDigestBox();
     }
 
     function renderSidebar(isSearching = false) {
@@ -487,7 +666,9 @@
                 const todayCount = items.filter(it => !it.date || it.date.startsWith(todayDatePrefix)).length;
                 const bgColor = CATEGORY_COLORS[cat] || "var(--card-bg)";
                 const isActive = !isSearching && activeRegion === region && activeCategory === cat;
-                const todayBadge = todayCount > 0 ? `<span class="sidebar-today" title="Tänased uudised">+${todayCount}</span>` : '';
+                const todayBadge = (todayCount > 0 && cat !== "Üritused")
+                    ? `<span class="sidebar-today" title="Tänased uudised">+${todayCount}</span>`
+                    : '';
 
                 return `
                     <button
@@ -498,7 +679,7 @@
                         <span class="sidebar-cat-name">${cat}</span>
                         <span class="sidebar-counts">
                             ${todayBadge}
-                            <span class="sidebar-total" title="Kokku viimase 3 päeva jooksul">${totalCount}</span>
+                            <span class="sidebar-total" title="Kirjeid kokku">${totalCount}</span>
                         </span>
                     </button>
                 `;
@@ -515,16 +696,16 @@
         }).join('');
     }
 
-    function renderArticleCard(item, idx, extraTag = "") {
+    function renderArticleCard(item, idx, extraTag = "", isEvent = false) {
         const isToday = !item.date || item.date.startsWith(todayDatePrefix);
         const isRead = readLinks.has(item.link);
         const cardClass = [
             'news-card',
-            isToday ? '' : 'older-news',
+            (isToday || isEvent) ? '' : 'older-news',
             isRead ? 'read-news' : ''
         ].filter(Boolean).join(' ');
 
-        const todayBadge = isToday ? '<span class="badge-today">Täna</span>' : '';
+        const todayBadge = (isToday && !isEvent) ? '<span class="badge-today">Täna</span>' : '';
         const readBadge = isRead ? '<span class="badge-read">Loetud</span>' : '';
         const safeLink = item.link.replace(/'/g, "\\'");
 
@@ -545,7 +726,7 @@
                         </div>
                         <div>
                             ${todayBadge}
-                            ${item.date ? `<span>${item.date}</span>` : ''}
+                            ${(!isEvent && item.date) ? `<span>${item.date}</span>` : ''}
                             ${readBadge}
                         </div>
                     </div>
@@ -570,19 +751,24 @@
         }
 
         renderSidebar(false);
+        renderDigestBox();
 
+        const isEvent = category === "Üritused";
         const articles = ((regionsData[region] || {})[category] || []).slice(0, 25);
         const todayCount = articles.filter(it => !it.date || it.date.startsWith(todayDatePrefix)).length;
 
         document.getElementById('active-view-title').textContent = `${region} — ${category}`;
-        document.getElementById('active-view-subtitle').textContent =
-            articles.length > 0 ? `Kokku ${articles.length} uudist (neist ${todayCount} täna)` : '';
+        document.getElementById('active-view-subtitle').textContent = isEvent
+            ? `Tartu Kultuuriakna sündmused (${articles.length})`
+            : (articles.length > 0 ? `Kokku ${articles.length} uudist (neist ${todayCount} täna)` : '');
         
         const list = document.getElementById('news-list');
         if (articles.length === 0) {
-            list.innerHTML = '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
+            list.innerHTML = isEvent
+                ? '<p>Hetkel ei õnnestunud Tartu Kultuuriaknast sündmusi laadida.</p>'
+                : '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
         } else {
-            list.innerHTML = articles.map((item, idx) => renderArticleCard(item, idx)).join('');
+            list.innerHTML = articles.map((item, idx) => renderArticleCard(item, idx, "", isEvent)).join('');
         }
 
         if (shouldScroll) {
@@ -599,6 +785,7 @@
             return;
         }
         clearBtn.classList.remove('hidden');
+        document.getElementById('digest-box').classList.add('hidden');
         renderSidebar(true);
 
         const matches = [];
@@ -627,7 +814,7 @@
         } else {
             list.innerHTML = matches.map((m, idx) => {
                 const tag = `<span class="badge-cat">${m.region === 'Tartu uudised' ? 'Tartu' : 'Eesti'} · ${m.cat}</span>`;
-                return renderArticleCard(m.item, idx, tag);
+                return renderArticleCard(m.item, idx, tag, m.cat === "Üritused");
             }).join('');
         }
     }
