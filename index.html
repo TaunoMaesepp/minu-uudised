@@ -241,6 +241,12 @@
             border-bottom: 1px solid var(--border);
             flex-wrap: wrap;
         }
+        .view-header-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
         .view-title {
             margin: 0;
             font-size: 1.3rem;
@@ -250,8 +256,28 @@
             font-size: 0.85rem;
             color: var(--muted);
         }
+        .today-filter-btn {
+            background: var(--card-bg);
+            color: var(--text-older);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 5px 10px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: border-color 0.15s, background 0.15s, color 0.15s;
+        }
+        .today-filter-btn:hover {
+            border-color: var(--accent);
+            color: var(--text);
+        }
+        .today-filter-btn.active {
+            background: rgba(56, 189, 248, 0.2);
+            border-color: var(--accent);
+            color: #e0f2fe;
+            font-weight: 600;
+        }
 
-        /* AI päeva lühikokkuvõtte kast (heledam taust, et eristuks uudistest) */
+        /* AI päeva lühikokkuvõtte kast */
         .digest-box {
             background: linear-gradient(135deg, #2b3f5e 0%, #344d70 100%);
             border: 1px solid rgba(125, 211, 252, 0.5);
@@ -454,10 +480,10 @@
                 type="text"
                 id="search-input"
                 class="search-input"
-                placeholder="Otsi uudiseid, üritusi või allikat..."
+                placeholder="Otsi uudiseid, üritusi või allikat... (/)"
                 oninput="handleSearch(this.value)"
             >
-            <button id="search-clear" class="search-clear hidden" onclick="clearSearch()" title="Tühjenda otsing">&times;</button>
+            <button id="search-clear" class="search-clear hidden" onclick="clearSearch()" title="Tühjenda otsing (Esc)">&times;</button>
         </div>
     </div>
 </header>
@@ -468,7 +494,10 @@
     <main class="content-area">
         <div class="view-header">
             <h2 class="view-title" id="active-view-title">Laadin uudiseid...</h2>
-            <span class="view-subtitle" id="active-view-subtitle"></span>
+            <div class="view-header-meta">
+                <span class="view-subtitle" id="active-view-subtitle"></span>
+                <button id="today-filter-btn" class="today-filter-btn" onclick="toggleTodayOnly()">Ainult tänased</button>
+            </div>
         </div>
 
         <section class="digest-box hidden" id="digest-box">
@@ -533,6 +562,37 @@
     let activeRegion = "Eesti uudised";
     let activeCategory = "Poliitika";
     let digestShowRegionOverview = false;
+    let onlyTodayFilter = false;
+
+    function escapeHtml(str) {
+        return String(str ?? "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+    }
+
+    function isSafeUrl(url) {
+        try {
+            const parsed = new URL(url, window.location.href);
+            return parsed.protocol === "https:" || parsed.protocol === "http:";
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function parseDateToTimestamp(dateStr) {
+        if (!dateStr) return 0;
+        const m = String(dateStr).trim().match(/^(\d{2})\.(\d{2})\.(\d{4})(?:\s+(\d{2}):(\d{2}))?$/);
+        if (!m) return 0;
+        const day = Number(m[1]);
+        const month = Number(m[2]) - 1;
+        const year = Number(m[3]);
+        const hour = Number(m[4] || 0);
+        const minute = Number(m[5] || 0);
+        return new Date(year, month, day, hour, minute).getTime();
+    }
 
     function weatherCodeToEstonian(code) {
         if (code === 0) return "Selge";
@@ -587,8 +647,15 @@
             const arr = Array.from(readLinks).slice(-400);
             localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(arr));
         } catch (e) {}
-        if (cardEl && !cardEl.classList.contains("read-news")) {
+        if (cardEl) {
             cardEl.classList.add("read-news");
+            const metaRight = cardEl.querySelector(".news-meta-right");
+            if (metaRight && !metaRight.querySelector(".badge-read")) {
+                const badge = document.createElement("span");
+                badge.className = "badge-read";
+                badge.textContent = "Loetud";
+                metaRight.appendChild(badge);
+            }
         }
     }
 
@@ -600,21 +667,58 @@
         return `${dd}.${mm}.${yyyy}`;
     }
 
+    function applyInitialHashView() {
+        const rawHash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+        if (!rawHash) return;
+        const [regionPart, categoryPart] = rawHash.split("/");
+        const normalizedRegion = regionPart ? regionPart.replace(/-/g, " ") : "";
+        if (REGION_CATEGORIES[normalizedRegion]) {
+            activeRegion = normalizedRegion;
+            if (categoryPart && REGION_CATEGORIES[normalizedRegion].includes(categoryPart)) {
+                activeCategory = categoryPart;
+            } else {
+                activeCategory = REGION_CATEGORIES[normalizedRegion][0];
+            }
+        }
+    }
+
+    function updateUrlHash(region, category) {
+        const slug = `${encodeURIComponent(region.replace(/\s+/g, "-"))}/${encodeURIComponent(category)}`;
+        if (window.location.hash !== `#${slug}`) {
+            history.replaceState(null, "", `#${slug}`);
+        }
+    }
+
+    function toggleTodayOnly() {
+        onlyTodayFilter = !onlyTodayFilter;
+        const btn = document.getElementById("today-filter-btn");
+        btn.classList.toggle("active", onlyTodayFilter);
+
+        const q = document.getElementById("search-input").value;
+        if (q.trim()) {
+            handleSearch(q);
+        } else {
+            selectCategory(activeRegion, activeCategory, false);
+        }
+    }
+
     async function init() {
         todayDatePrefix = getTodayPrefix();
+        applyInitialHashView();
         loadReadLinks();
         loadTartuWeather();
         try {
             const response = await fetch('news.json?t=' + new Date().getTime());
             const data = await response.json();
-            
-            document.getElementById('updated-time').textContent = 'Viimase 3 päeva uudised · Uuendatud: ' + data.updated_at;
+
+            document.getElementById('updated-time').textContent =
+                'Viimase 3 päeva uudised · Uuendatud: ' + escapeHtml(data.updated_at || '');
             regionsData = data.regions || {};
             digestsData = data.digests || {};
             renderSidebar();
             selectCategory(activeRegion, activeCategory, false);
         } catch (err) {
-            document.getElementById('news-list').innerHTML = 
+            document.getElementById('news-list').innerHTML =
                 '<p>Uudiste laadimine ebaõnnestus. Kontrolli, et news.json fail on uuendatud.</p>';
         }
     }
@@ -648,7 +752,7 @@
             ? `Näita teema "${activeCategory}" ülevaadet`
             : `Näita kogu ${activeRegion.toLowerCase()} ülevaadet`;
 
-        listEl.innerHTML = points.map(p => `<li>${p}</li>`).join('');
+        listEl.innerHTML = points.map(p => `<li>${escapeHtml(p)}</li>`).join('');
         box.classList.remove('hidden');
     }
 
@@ -674,11 +778,14 @@
 
                 return `
                     <button
+                        type="button"
                         class="sidebar-btn ${isActive ? 'active' : ''}"
                         style="background-color: ${bgColor};"
-                        onclick="selectCategory('${region}', '${cat}', true)"
+                        data-region="${escapeHtml(region)}"
+                        data-category="${escapeHtml(cat)}"
+                        onclick="onSidebarClick(this)"
                     >
-                        <span class="sidebar-cat-name">${cat}</span>
+                        <span class="sidebar-cat-name">${escapeHtml(cat)}</span>
                         <span class="sidebar-counts">
                             ${todayBadge}
                             <span class="sidebar-total" title="Kirjeid kokku">${totalCount}</span>
@@ -689,13 +796,21 @@
 
             return `
                 <div class="sidebar-region">
-                    <h2 class="sidebar-region-title">${region}</h2>
+                    <h2 class="sidebar-region-title">${escapeHtml(region)}</h2>
                     <div class="sidebar-list">
                         ${buttonsHtml}
                     </div>
                 </div>
             `;
         }).join('');
+    }
+
+    function onSidebarClick(btnEl) {
+        const region = btnEl.getAttribute("data-region");
+        const category = btnEl.getAttribute("data-category");
+        if (region && category) {
+            selectCategory(region, category, true);
+        }
     }
 
     function renderArticleCard(item, idx, extraTag = "", isEvent = false) {
@@ -709,11 +824,12 @@
 
         const todayBadge = (isToday && !isEvent) ? '<span class="badge-today">Täna</span>' : '';
         const readBadge = isRead ? '<span class="badge-read">Loetud</span>' : '';
-        const safeLink = item.link.replace(/'/g, "\\'");
+        const safeHref = isSafeUrl(item.link) ? escapeHtml(item.link) : "#";
+        const safeImg = isSafeUrl(item.image) ? escapeHtml(item.image) : "";
 
-        const imageHtml = item.image ? `
-            <a class="news-thumb-link" href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="markAsRead('${safeLink}', this.closest('.news-card'))">
-                <img class="news-thumb" src="${item.image}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'">
+        const imageHtml = safeImg ? `
+            <a class="news-thumb-link" href="${safeHref}" target="_blank" rel="noopener noreferrer" onclick="markAsRead(this.href, this.closest('.news-card'))">
+                <img class="news-thumb" src="${safeImg}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'">
             </a>
         ` : '';
 
@@ -723,19 +839,19 @@
                     <div class="news-meta">
                         <div>
                             <span class="news-number">#${idx + 1}</span>
-                            <span>${item.source}</span>
+                            <span>${escapeHtml(item.source || '')}</span>
                             ${extraTag}
                         </div>
-                        <div>
+                        <div class="news-meta-right">
                             ${todayBadge}
-                            ${(!isEvent && item.date) ? `<span>${item.date}</span>` : ''}
+                            ${(!isEvent && item.date) ? `<span>${escapeHtml(item.date)}</span>` : ''}
                             ${readBadge}
                         </div>
                     </div>
                     <h3 class="news-title">
-                        <a href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="markAsRead('${safeLink}', this.closest('.news-card'))">${item.title}</a>
+                        <a href="${safeHref}" target="_blank" rel="noopener noreferrer" onclick="markAsRead(this.href, this.closest('.news-card'))">${escapeHtml(item.title || '')}</a>
                     </h3>
-                    <p class="news-summary">${item.summary}</p>
+                    <p class="news-summary">${escapeHtml(item.summary || '')}</p>
                 </div>
                 ${imageHtml}
             </article>
@@ -745,6 +861,7 @@
     function selectCategory(region, category, shouldScroll = true) {
         activeRegion = region;
         activeCategory = category;
+        updateUrlHash(region, category);
 
         const searchInput = document.getElementById('search-input');
         if (searchInput.value) {
@@ -756,19 +873,28 @@
         renderDigestBox();
 
         const isEvent = category === "Üritused";
-        const articles = ((regionsData[region] || {})[category] || []).slice(0, 25);
+        let articles = ((regionsData[region] || {})[category] || []).slice(0, 25);
+        const totalInCat = articles.length;
         const todayCount = articles.filter(it => !it.date || it.date.startsWith(todayDatePrefix)).length;
+
+        if (onlyTodayFilter && !isEvent) {
+            articles = articles.filter(it => !it.date || it.date.startsWith(todayDatePrefix));
+        }
 
         document.getElementById('active-view-title').textContent = `${region} — ${category}`;
         document.getElementById('active-view-subtitle').textContent = isEvent
             ? `Tartu Kultuuriakna sündmused (${articles.length})`
-            : (articles.length > 0 ? `Kokku ${articles.length} uudist (neist ${todayCount} täna)` : '');
-        
+            : (onlyTodayFilter
+                ? `Tänaseid uudiseid: ${articles.length} (kokku ${totalInCat})`
+                : (totalInCat > 0 ? `Kokku ${totalInCat} uudist (neist ${todayCount} täna)` : ''));
+
         const list = document.getElementById('news-list');
         if (articles.length === 0) {
             list.innerHTML = isEvent
                 ? '<p>Hetkel ei õnnestunud Tartu Kultuuriaknast sündmusi laadida.</p>'
-                : '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>';
+                : (onlyTodayFilter
+                    ? '<p>Tänase kuupäevaga uudiseid selles valdkonnas veel pole. Lülita "Ainult tänased" välja, et näha viimase 3 päeva uudiseid.</p>'
+                    : '<p>Selles valdkonnas viimase 3 päeva jooksul olulisi uudiseid ei leitud.</p>');
         } else {
             list.innerHTML = articles.map((item, idx) => renderArticleCard(item, idx, "", isEvent)).join('');
         }
@@ -797,8 +923,11 @@
             const catMap = regionsData[region] || {};
             REGION_CATEGORIES[region].forEach(cat => {
                 (catMap[cat] || []).forEach(item => {
-                    if (seen.has(item.link)) return;
-                    const haystack = `${item.title} ${item.summary} ${item.source} ${region} ${cat}`.toLowerCase();
+                    if (!item.link || seen.has(item.link)) return;
+                    if (onlyTodayFilter && cat !== "Üritused" && item.date && !item.date.startsWith(todayDatePrefix)) {
+                        return;
+                    }
+                    const haystack = `${item.title || ''} ${item.summary || ''} ${item.source || ''} ${region} ${cat}`.toLowerCase();
                     if (haystack.includes(query)) {
                         seen.add(item.link);
                         matches.push({ item, region, cat });
@@ -806,6 +935,8 @@
                 });
             });
         });
+
+        matches.sort((a, b) => parseDateToTimestamp(b.item.date) - parseDateToTimestamp(a.item.date));
 
         document.getElementById('active-view-title').textContent = `Otsing: "${rawQuery.trim()}"`;
         document.getElementById('active-view-subtitle').textContent = `Leitud ${matches.length} vastet`;
@@ -815,7 +946,8 @@
             list.innerHTML = '<p>Ühtegi sellele otsingule vastavat uudist ei leitud.</p>';
         } else {
             list.innerHTML = matches.map((m, idx) => {
-                const tag = `<span class="badge-cat">${m.region === 'Tartu uudised' ? 'Tartu' : 'Eesti'} · ${m.cat}</span>`;
+                const regionShort = m.region === 'Tartu uudised' ? 'Tartu' : 'Eesti';
+                const tag = `<span class="badge-cat">${escapeHtml(regionShort)} · ${escapeHtml(m.cat)}</span>`;
                 return renderArticleCard(m.item, idx, tag, m.cat === "Üritused");
             }).join('');
         }
@@ -826,6 +958,17 @@
         document.getElementById('search-clear').classList.add('hidden');
         selectCategory(activeRegion, activeCategory, false);
     }
+
+    document.addEventListener('keydown', (e) => {
+        const searchInput = document.getElementById('search-input');
+        if (e.key === '/' && document.activeElement !== searchInput && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
+            e.preventDefault();
+            searchInput.focus();
+        } else if (e.key === 'Escape' && (document.activeElement === searchInput || searchInput.value)) {
+            clearSearch();
+            searchInput.blur();
+        }
+    });
 
     init();
 </script>
