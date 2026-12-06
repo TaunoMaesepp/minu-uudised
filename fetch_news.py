@@ -1,266 +1,397 @@
-import datetime
-import json
-import os
-import re
-import html as html_lib
-from zoneinfo import ZoneInfo
-import urllib.request
-import urllib.error
-import xml.etree.ElementTree as ET
-
-ESTONIA_TZ = ZoneInfo("Europe/Tallinn")
-OUTPUT_FILE = "news.json"
-
-RSS_FEEDS = [
-    # Eesti uudised
-    {"category": "Poliitika", "scope": "eesti", "source": "ERR", "url": "https://www.err.ee/rss"},
-    {"category": "Majandus", "scope": "eesti", "source": "ERR Majandus", "url": "https://www.err.ee/rss"},
-    {"category": "Teadus", "scope": "eesti", "source": "ERR Novaator", "url": "https://novaator.err.ee/rss"},
-    {"category": "Kultuur", "scope": "eesti", "source": "ERR Kultuur", "url": "https://kultuur.err.ee/rss"},
-    {"category": "Sport", "scope": "eesti", "source": "ERR Sport", "url": "https://sport.err.ee/rss"},
-    {"category": "Välismaailm", "scope": "eesti", "source": "ERR Välismaa", "url": "https://www.err.ee/rss"},
-
-    # Tartu uudised
-    {"category": "Poliitika", "scope": "tartu", "source": "Tartu Linnavalitsus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Kultuur", "scope": "tartu", "source": "Tartu Kultuur", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Haridus", "scope": "tartu", "source": "Tartu Haridus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Liiklus", "scope": "tartu", "source": "Tartu Liiklus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-]
-
-
-def clean_text(raw: str) -> str:
-    if not raw:
-        return ""
-    no_tags = re.sub(r"<[^>]+>", " ", raw)
-    unescaped = html_lib.unescape(no_tags)
-    return re.sub(r"\s+", " ", unescaped).strip()
-
-
-def fetch_url_text(url: str, timeout: int = 12) -> str:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (compatible; TartuNewsAggregator/1.0; +https://github.com)",
-            "Accept": "application/rss+xml, application/xml, text/xml, text/html, */*",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw_bytes = resp.read()
-        encoding = resp.headers.get_content_charset() or "utf-8"
-        return raw_bytes.decode(encoding, errors="replace")
-
-
-def parse_rss_items(xml_text: str, feed_cfg: dict) -> list[dict]:
-    items = []
-    try:
-        root = ET.fromstring(xml_text)
-    except ET.ParseError:
-        return items
-
-    now_et = datetime.datetime.now(ESTONIA_TZ)
-    iso_now = now_et.isoformat()
-
-    for elem in root.findall(".//item"):
-        title = clean_text(elem.findtext("title") or "")
-        link = (elem.findtext("link") or "").strip()
-        desc = clean_text(elem.findtext("description") or "")
-        pub_date = clean_text(elem.findtext("pubDate") or "")
-
-        if not title or not link:
-            continue
-
-        items.append({
-            "title": title,
-            "link": link,
-            "summary": desc[:260],
-            "category": feed_cfg["category"],
-            "scope": feed_cfg["scope"],
-            "source": feed_cfg["source"],
-            "published_raw": pub_date,
-            "published_at": iso_now,
-            "image": "",
-        })
-
-    return items
-
-
-def fetch_tartu_events() -> list[dict]:
-    """Kohandatud Tartu sündmuste kogumine (turvalise varuga)."""
-    events = []
-    now_et = datetime.datetime.now(ESTONIA_TZ).isoformat()
-    try:
-        html_text = fetch_url_text("https://kultuuriaken.tartu.ee/et", timeout=10)
-        matches = re.findall(r'<a[^>]+href="([^"]+/syndmus/[^"]+)"[^>]*>(.*?)</a>', html_text, flags=re.I | re.S)
-        seen_urls = set()
-        for href, raw_title in matches:
-            full_url = href if href.startswith("http") else f"https://kultuuriaken.tartu.ee{href}"
-            clean_title = clean_text(raw_title)
-            if len(clean_title) < 4 or full_url in seen_urls:
-                continue
-            seen_urls.add(full_url)
-            events.append({
-                "title": clean_title,
-                "link": full_url,
-                "summary": "Sündmus Tartus — Kultuuriaken",
-                "category": "Üritused",
-                "scope": "tartu",
-                "source": "Kultuuriaken",
-                "published_raw": "",
-                "published_at": now_et,
-                "image": "",
-            })
-            if len(events) >= 12:
-                break
-    except Exception as exc:
-        print(f"[warn] Tartu ürituste lugemine ebaõnnestus: {exc}")
-    return events
-
-
-def get_tartu_fuel_prices(existing_data: dict) -> dict:
-    """Tagastab Tartu kütusehindade ploki (95 ja diisel) veakindlalt."""
-    now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
-    previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
-
-    try:
-        # Katseta avaliku kütusehindade lehe sirvimist (nt kutusehinnad.ee / sarnane ülevaade)
-        page_html = fetch_url_text("https://www.kutusehinnad.ee/", timeout=10)
-        tartu_match = re.search(r"Tartu[\s\S]{0,800}", page_html, flags=re.I)
-        if tartu_match:
-            block = clean_text(tartu_match.group(0))
-            prices = re.findall(r"\b1\.\d{3}\b", block)
-            if len(prices) >= 2:
-                return {
-                    "region": "Tartu",
-                    "bensiin_95": prices[0],
-                    "diisel": prices[1],
-                    "unit": "€/l",
-                    "source": "Kütusehinnad.ee",
-                    "updated_at": now_str,
-                }
-    except Exception as exc:
-        print(f"[warn] Tartu kütusehindade automaatne lugemine ebaõnnestus: {exc}")
-
-    # Kui varasem kehtiv kütuseplokk on olemas, hoia see alles
-    if isinstance(previous_fuel, dict) and (previous_fuel.get("bensiin_95") or previous_fuel.get("diisel")):
-        return {
-            "region": "Tartu",
-            "bensiin_95": previous_fuel.get("bensiin_95", "--"),
-            "diisel": previous_fuel.get("diisel", "--"),
-            "unit": previous_fuel.get("unit", "€/l"),
-            "source": previous_fuel.get("source", "Ülevaade"),
-            "updated_at": previous_fuel.get("updated_at", now_str),
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Päevauudised — Eesti ja Tartu</title>
+    <style>
+        :root {
+            --bg: #0b1120;
+            --card-bg: #111827;
+            --card-hover: #172033;
+            --border: rgba(148, 163, 184, 0.16);
+            --text: #e2e8f0;
+            --text-older: #cbd5e1;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-soft: rgba(56, 189, 248, 0.14);
         }
 
-    # Vaikimisi varuplokk, et kaardil oleks struktureeritud info
-    return {
-        "region": "Tartu",
-        "bensiin_95": "--",
-        "diisel": "--",
-        "unit": "€/l",
-        "source": "Tartu ülevaade",
-        "updated_at": now_str,
-    }
-
-
-def enrich_with_gemini(articles: list[dict]) -> dict:
-    """Valikuline Gemini kokkuvõte, kui GEMINI_API_KEY on määratud."""
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    fallback_highlights = [item["title"] for item in articles[:5]]
-
-    if not api_key or not articles:
-        return {
-            "highlights": fallback_highlights,
-            "regional_overview": "Viimaste päevade olulisemad Eesti ja Tartu teemad ühes vaates.",
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
         }
 
-    try:
-        sample_titles = "\n".join(f"- [{a['scope'].upper()} / {a['category']}] {a['title']}" for a in articles[:25])
-        prompt = (
-            "Koosta eesti keeles lühike päeva lühikokkuvõte (kuni 5 punkti) ja üks lühike piirkonna ülevaade "
-            "järgmiste uudispealkirjade põhjal. Vasta ainult JSON-objektina võtmetega "
-            "\"highlights\" (massiiv stringidest) ja \"regional_overview\" (string).\n\n"
-            f"{sample_titles}"
-        )
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
-        payload = json.dumps({
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseMimeType": "application/json"},
-        }).encode("utf-8")
-
-        req = urllib.request.Request(
-            url,
-            data=payload,
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-            text = body["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(text)
-            highlights = [str(x).strip() for x in parsed.get("highlights", []) if str(x).strip()][:5]
-            overview = str(parsed.get("regional_overview", "")).strip()
-            return {
-                "highlights": highlights or fallback_highlights,
-                "regional_overview": overview or "Viimaste päevade olulisemad Eesti ja Tartu teemad ühes vaates.",
-            }
-    except Exception as exc:
-        print(f"[warn] Gemini kokkuvõtte loomine ebaõnnestus: {exc}")
-        return {
-            "highlights": fallback_highlights,
-            "regional_overview": "Viimaste päevade olulisemad Eesti ja Tartu teemad ühes vaates.",
+        body {
+            margin: 0 auto;
+            padding: 16px;
+            max-width: 1460px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.45;
         }
 
+        .site-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 18px;
+        }
 
-def load_existing_json(path: str) -> dict:
-    if not os.path.exists(path):
-        return {}
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, dict) else {}
-    except Exception:
-        return {}
+        .site-title {
+            margin: 0;
+            font-size: 1.3rem;
+        }
 
+        .site-meta {
+            font-size: 0.82rem;
+            color: var(--muted);
+            margin-top: 2px;
+        }
 
-def main() -> None:
-    existing = load_existing_json(OUTPUT_FILE)
-    now_et = datetime.datetime.now(ESTONIA_TZ)
+        .search-box {
+            min-width: 240px;
+            flex: 0 1 320px;
+        }
 
-    all_items: list[dict] = []
-    seen_links: set[str] = set()
+        .search-input {
+            width: 100%;
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.75);
+            color: var(--text);
+            font-size: 0.9rem;
+        }
 
-    for feed in RSS_FEEDS:
-        try:
-            xml_text = fetch_url_text(feed["url"])
-            parsed_items = parse_rss_items(xml_text, feed)
-            for item in parsed_items:
-                if item["link"] not in seen_links:
-                    seen_links.add(item["link"])
-                    all_items.append(item)
-        except Exception as exc:
-            print(f"[warn] Voog ebaõnnestus ({feed['source']}): {exc}")
+        .search-input:focus {
+            outline: 2px solid var(--accent);
+            outline-offset: 1px;
+        }
 
-    for ev in fetch_tartu_events():
-        if ev["link"] not in seen_links:
-            seen_links.add(ev["link"])
-            all_items.append(ev)
+        /* Kolmeveeruline paigutus: vasak 235px | keskmine kõige laiem | parem 235px */
+        .app-layout {
+            display: grid;
+            grid-template-columns: 235px minmax(0, 1fr) 235px;
+            align-items: start;
+            gap: 18px;
+        }
 
-    digest = enrich_with_gemini(all_items)
-    fuel_prices = get_tartu_fuel_prices(existing)
+        .sidebar {
+            position: sticky;
+            top: 16px;
+            max-height: calc(100vh - 32px);
+            overflow-y: auto;
+            padding-right: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
 
-    output_payload = {
-        "updated_at": now_et.strftime("%d.%m.%Y %H:%M"),
-        "updated_iso": now_et.isoformat(),
-        "articles": all_items,
-        "digest": digest,
-        "fuel_prices": fuel_prices,
-    }
+        /* Vasaku veeru kategooriaplokid */
+        .sidebar-group {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 10px;
+        }
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(output_payload, f, ensure_ascii=False, indent=2)
+        .sidebar-heading {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--muted);
+            margin: 0 0 8px 4px;
+        }
 
-    print(f"Salvestatud {len(all_items)} kirjet faili {OUTPUT_FILE} ({output_payload['updated_at']}).")
+        .nav-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
 
+        .nav-btn {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid var(--border);
+            border-left-width: 3px;
+            border-radius: 8px;
+            background: rgba(15, 23, 42, 0.55);
+            color: var(--text-older);
+            font-size: 0.85rem;
+            text-align: left;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
 
-if __name__ == "__main__":
-    main()
+        .nav-btn:hover {
+            background: var(--card-hover);
+            color: #fff;
+        }
+
+        .nav-btn.active {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+            color: #fff;
+            font-weight: 600;
+        }
+
+        /* Teemaplokkide värvid */
+        .nav-btn[data-cat="Poliitika"]    { --cat-color: #60a5fa; }
+        .nav-btn[data-cat="Majandus"]     { --cat-color: #34d399; }
+        .nav-btn[data-cat="Teadus"]       { --cat-color: #a78bfa; }
+        .nav-btn[data-cat="Kultuur"]      { --cat-color: #f472b6; }
+        .nav-btn[data-cat="Sport"]        { --cat-color: #fb923c; }
+        .nav-btn[data-cat="Välismaailm"]  { --cat-color: #38bdf8; }
+        .nav-btn[data-cat="Meelelahutus"] { --cat-color: #e879f9; }
+        .nav-btn[data-cat="Varia"]        { --cat-color: #94a3b8; }
+        .nav-btn[data-cat="Haridus"]      { --cat-color: #facc15; }
+        .nav-btn[data-cat="Liiklus"]      { --cat-color: #f87171; }
+        .nav-btn[data-cat="Üritused"]     { --cat-color: #2dd4bf; }
+
+        .nav-btn[data-cat] {
+            background: color-mix(in srgb, var(--cat-color) 11%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 28%, transparent);
+            border-left-color: var(--cat-color);
+        }
+
+        .nav-btn[data-cat]:hover {
+            background: color-mix(in srgb, var(--cat-color) 18%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 50%, transparent);
+            border-left-color: var(--cat-color);
+            color: #fff;
+        }
+
+        .nav-btn[data-cat].active {
+            background: color-mix(in srgb, var(--cat-color) 25%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 75%, transparent);
+            border-left-color: var(--cat-color);
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .nav-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .nav-btn[data-cat] .nav-label::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            background: var(--cat-color);
+            box-shadow: 0 0 0 3px color-mix(in srgb, var(--cat-color) 22%, transparent);
+        }
+
+        .nav-count {
+            font-size: 0.72rem;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .nav-btn[data-cat] .nav-count {
+            color: color-mix(in srgb, var(--cat-color) 78%, #e2e8f0);
+        }
+
+        .content-area {
+            min-width: 0;
+        }
+
+        .view-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+        }
+
+        .view-title {
+            margin: 0;
+            font-size: 1.15rem;
+        }
+
+        .view-header-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .view-subtitle {
+            font-size: 0.84rem;
+            color: var(--muted);
+        }
+
+        .btn-pill {
+            padding: 6px 11px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.65);
+            color: var(--text);
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+
+        .btn-pill.active {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+            color: #fff;
+        }
+
+        .digest-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 10px;
+            padding: 13px 16px;
+            margin-bottom: 16px;
+        }
+
+        .digest-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .digest-title {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+        }
+
+        .digest-list {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 0.9rem;
+            color: var(--text-older);
+        }
+
+        .digest-list li {
+            margin-bottom: 4px;
+        }
+
+        .news-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 14px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-bottom: 10px;
+        }
+
+        .news-card:hover {
+            background: var(--card-hover);
+        }
+
+        .news-card-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .news-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.78rem;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .news-title {
+            margin: 0 0 6px;
+            font-size: 1rem;
+        }
+
+        .news-title a {
+            color: var(--text);
+            text-decoration: none;
+        }
+
+        .news-title a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .news-summary {
+            margin: 0;
+            font-size: 0.88rem;
+            color: var(--text-older);
+        }
+
+        .news-thumb {
+            width: 124px;
+            height: 84px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+            background: rgba(15, 23, 42, 0.6);
+        }
+
+        /* Parem infotulp (235px) */
+        .right-rail {
+            position: sticky;
+            top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .info-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 14px;
+        }
+
+        .info-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 7px;
+        }
+
+        .info-card-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--muted);
+        }
+
+        .info-card-tag {
+            font-size: 0.7rem;
+            color: var(--muted);
+            background: rgba(15, 23, 42, 0.45);
+            border: 1px solid rgba(255, 255,
