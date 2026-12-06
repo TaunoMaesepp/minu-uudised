@@ -5,9 +5,13 @@ import re
 import time
 import calendar
 import urllib.request
+from difflib import SequenceMatcher
 from html import unescape
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from google import genai
+
+TALLINN_TZ = ZoneInfo("Europe/Tallinn")
 
 RSS_URLS = [
     "https://www.err.ee/rss",
@@ -59,22 +63,52 @@ MODELS_TO_TRY = [
 
 DAYS_LIMIT = 3
 MAX_PER_CATEGORY = 25
+MAX_OG_FETCHES = 25
+og_fetch_count = 0
+
 
 def is_within_days(dt, now, days=DAYS_LIMIT):
     return (now - dt) <= timedelta(days=days)
 
+
 def parse_date_str(date_str):
     try:
-        return datetime.strptime(date_str, "%d.%m.%Y %H:%M").replace(tzinfo=timezone.utc)
+        return datetime.strptime(date_str, "%d.%m.%Y %H:%M").replace(tzinfo=TALLINN_TZ)
     except Exception:
-        return datetime.min.replace(tzinfo=timezone.utc)
+        return datetime.min.replace(tzinfo=TALLINN_TZ)
+
 
 def parse_entry_date(entry, now):
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if parsed:
         ts = calendar.timegm(parsed)
-        return datetime.fromtimestamp(ts, tz=timezone.utc)
+        return datetime.fromtimestamp(ts, tz=timezone.utc).astimezone(TALLINN_TZ)
     return now
+
+
+def normalize_title(title):
+    t = unescape(title or "").lower()
+    t = re.sub(r'^[^⟩]+⟩\s*', '', t)
+    t = re.sub(r'^sõja\s+\d+\.\s+päev:\s*', '', t)
+    t = re.sub(r'[^\w\sõäöüšž]', ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def is_similar_title(title_a, title_b, threshold=0.78):
+    na = normalize_title(title_a)
+    nb = normalize_title(title_b)
+    if not na or not nb:
+        return False
+    if na == nb or na in nb or nb in na:
+        return True
+    return SequenceMatcher(None, na, nb).ratio() >= threshold
+
+
+def clean_html_text(raw_text, max_len=240):
+    text = re.sub(r'<[^>]+>', ' ', raw_text or "")
+    text = re.sub(r'\s+', ' ', unescape(text)).strip()
+    return text[:max_len].strip()
+
 
 def extract_image(entry):
     if entry.get("media_content"):
@@ -97,7 +131,13 @@ def extract_image(entry):
             return match.group(1)
     return ""
 
+
 def fetch_og_image(url):
+    global og_fetch_count
+    if og_fetch_count >= MAX_OG_FETCHES or not url:
+        return ""
+    og_fetch_count += 1
+
     try:
         req = urllib.request.Request(
             url,
@@ -125,6 +165,7 @@ def fetch_og_image(url):
         pass
     return ""
 
+
 def fetch_tartu_events(now):
     """Kogub Tartu Kultuuriakna sündmused Tartu linna avalehelt (tartu.ee)."""
     events = []
@@ -139,7 +180,6 @@ def fetch_tartu_events(now):
         with urllib.request.urlopen(req, timeout=10) as resp:
             html = resp.read().decode("utf-8", errors="ignore")
 
-        # Leiame Kultuuriakna lingid (kultuuriaken.tartu.ee/et/syndmus/...) koos pealkirja ja ümbritseva infoga
         pattern = re.compile(
             r'<a[^>]+href=["\'](https?://kultuuriaken\.tartu\.ee/[^"\']+)["\'][^>]*>(.*?)</a>(.*?)(?=<a[^>]+href=["\']https?://kultuuriaken\.tartu\.ee/|</section>|</div>\s*</div>\s*</div>)',
             re.IGNORECASE | re.DOTALL
@@ -155,9 +195,7 @@ def fetch_tartu_events(now):
                 continue
             seen_links.add(link)
 
-            # Puhastame ümbritsevast HTML-ist asukoha ja kuupäeva/kellaaja
-            tail_text = re.sub(r'<[^>]+>', ' ', tail_html)
-            tail_text = re.sub(r'\s+', ' ', unescape(tail_text)).strip()
+            tail_text = clean_html_text(tail_html, max_len=220)
             tail_text = tail_text.replace("asukoht ", "Asukoht: ").replace("kuupäev ja kellaaeg ", " · Aeg: ")
             summary = tail_text[:200].strip() if tail_text else "Tartu Kultuuriakna sündmus."
 
@@ -176,6 +214,7 @@ def fetch_tartu_events(now):
         print(f"Tartu.ee Kultuuriakna sündmuste lugemine ebaõnnestus: {e}")
 
     return events
+
 
 def load_existing_structure(now):
     regions = {
@@ -199,12 +238,14 @@ def load_existing_structure(now):
                 for item in src_region.get(cat_name, []):
                     link = item.get("link", "").strip()
                     date_str = item.get("date", "")
-                    if not link:
+                    if not link or link in seen_links:
                         continue
                     if date_str:
                         dt = parse_date_str(date_str)
                         if not is_within_days(dt, now):
                             continue
+                    if any(is_similar_title(item.get("title", ""), x.get("title", "")) for x in regions[region_name][cat_name]):
+                        continue
                     if not item.get("image"):
                         item["image"] = fetch_og_image(link)
                     regions[region_name][cat_name].append(item)
@@ -214,6 +255,7 @@ def load_existing_structure(now):
 
     return regions, seen_links
 
+
 def get_new_raw_news(now, existing_links):
     articles = []
     seen_links = set(existing_links)
@@ -221,7 +263,7 @@ def get_new_raw_news(now, existing_links):
     for url in RSS_URLS:
         try:
             feed = feedparser.parse(url)
-            source = feed.feed.get("title", url)
+            source = unescape(feed.feed.get("title", url))
             if "tartu.ee" in url:
                 source = "Tartu Linnavalitsus"
             for entry in feed.entries[:60]:
@@ -231,12 +273,19 @@ def get_new_raw_news(now, existing_links):
                 pub_dt = parse_entry_date(entry, now)
                 if not is_within_days(pub_dt, now):
                     continue
+                title = clean_html_text(entry.get("title", ""), max_len=260)
+                if not title:
+                    continue
+                if any(is_similar_title(title, a["title"]) for a in articles):
+                    seen_links.add(link)
+                    continue
+
                 seen_links.add(link)
-                clean_summary = re.sub(r'<[^>]+>', '', entry.get("summary", ""))[:220].strip()
+                clean_summary = clean_html_text(entry.get("summary", ""), max_len=240)
                 articles.append({
                     "id": len(articles),
                     "source": source,
-                    "title": entry.get("title", ""),
+                    "title": title,
                     "summary": clean_summary,
                     "link": link,
                     "date": pub_dt.strftime("%d.%m.%Y %H:%M"),
@@ -246,6 +295,7 @@ def get_new_raw_news(now, existing_links):
             print(f"Viga voo lugemisel {url}: {e}")
 
     return articles
+
 
 def categorize_and_merge(new_articles, existing_regions):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -274,10 +324,16 @@ def categorize_and_merge(new_articles, existing_regions):
         f"Sorteeri allolevad uued viimase {DAYS_LIMIT} päeva uudised kahte rühma: 'Eesti uudised' ja 'Tartu uudised'.",
         f"Eesti uudised valdkonnad: {', '.join(est_cats_no_events)}.",
         f"Tartu uudised valdkonnad: {', '.join(tartu_cats_no_events)}.",
-        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 20 uudist igasse valdkonda). 'Teadus' alla pane teadusuuringud, kosmos, tehnoloogia ja innovatsioon. 'Välismaailm' alla rahvusvahelised sündmused ja välispoliitika. 'Kultuur' alla teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised. 'Meelelahutus' alla seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
+        "1. 'Eesti uudised' alla vali üleriigilised ja olulisemad päevauudised (kuni 20 uudist igasse valdkonda):",
+        "   - 'Poliitika': EESTI sisepoliitika, Riigikogu, valitsus, erakonnad ja Eesti õigusloome (välisriikide sisepoliitika pane 'Välismaailm' alla).",
+        "   - 'Kaitsetööstus': kaitsetööstus, relvahanked, kaitse-eelarve, Eesti kaitsevõime ja sõjatehnoloogia (üldised rindeteated ja välisriikide uudised pane 'Välismaailm' alla).",
+        "   - 'Teadus': teadusuuringud, kosmos, tehnoloogia ja innovatsioon.",
+        "   - 'Välismaailm': rahvusvahelised sündmused, välispoliitika ja teiste riikide uudised.",
+        "   - 'Kultuur': teatri-, kirjandus-, kunsti-, muusika- ja filmivaldkonna sisulised uudised.",
+        "   - 'Meelelahutus': seltskonna-, tele- ja elustiiliuudised (väldi labast klikimeediat).",
         "2. 'Tartu uudised' alla vali AINULT Tartu linna, Tartu maakonna (Elva, Kambja, Luunja, Nõo, Peipsiääre, Kastre vald) ja Tartuga otseselt seotud uudised, sh kõik olulised Tartu Linnavalitsuse teated (kuni 20 igasse valdkonda). 'Haridus' alla Tartu Ülikooli, Maaülikooli, koolide ja lasteaedade uudised. 'Liiklus' alla teetööd, ühistransport, liikluskorraldus ja liiklusõnnetused.",
         "3. Kui mõnes valdkonnas on vähem asjakohaseid uudiseid, pane ainult olemasolevad – ära lisa täitematerjali.",
-        "4. Eemalda duplikaadid mõlema rühma sees ja kirjuta igale valitud uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
+        "4. Eemalda sisulised duplikaadid mõlema rühma sees (kui mitu allikat kirjutavad samast sündmusest, vali üks parim) ja kirjuta igale valitud uudisele 1-2 lauseline selge kokkuvõte eesti keeles.",
         "5. Tagasta ainult puhas JSON-objekt (ilma markdowni märgenditeta) täpselt sellisel kujul: " + json.dumps(schema, ensure_ascii=False),
         "Uudised: " + json.dumps(compact_articles, ensure_ascii=False)
     ]
@@ -302,28 +358,33 @@ def categorize_and_merge(new_articles, existing_regions):
                         for cat_name in cats:
                             if cat_name == "Üritused":
                                 continue
-                            existing_links_in_cat = {x["link"] for x in existing_regions[region_name][cat_name]}
+                            existing_items = existing_regions[region_name][cat_name]
+                            existing_links_in_cat = {x["link"] for x in existing_items}
                             for entry in src_region.get(cat_name, []):
                                 orig = lookup.get(entry.get("id"))
-                                if orig and orig["link"] not in existing_links_in_cat:
-                                    img = orig.get("image", "")
-                                    if not img:
-                                        img = fetch_og_image(orig["link"])
-                                    existing_regions[region_name][cat_name].append({
-                                        "title": orig["title"],
-                                        "summary": entry.get("summary") or orig["summary"],
-                                        "source": orig["source"],
-                                        "link": orig["link"],
-                                        "date": orig["date"],
-                                        "image": img
-                                    })
-                                    existing_links_in_cat.add(orig["link"])
+                                if not orig or orig["link"] in existing_links_in_cat:
+                                    continue
+                                if any(is_similar_title(orig["title"], x["title"]) for x in existing_items):
+                                    continue
 
-                            existing_regions[region_name][cat_name].sort(
+                                img = orig.get("image", "")
+                                if not img:
+                                    img = fetch_og_image(orig["link"])
+                                existing_items.append({
+                                    "title": orig["title"],
+                                    "summary": clean_html_text(entry.get("summary") or orig["summary"], max_len=350),
+                                    "source": orig["source"],
+                                    "link": orig["link"],
+                                    "date": orig["date"],
+                                    "image": img
+                                })
+                                existing_links_in_cat.add(orig["link"])
+
+                            existing_items.sort(
                                 key=lambda x: parse_date_str(x.get("date", "")),
                                 reverse=True
                             )
-                            existing_regions[region_name][cat_name] = existing_regions[region_name][cat_name][:MAX_PER_CATEGORY]
+                            existing_regions[region_name][cat_name] = existing_items[:MAX_PER_CATEGORY]
                     success = True
                     break
                 except Exception as e:
@@ -336,6 +397,7 @@ def categorize_and_merge(new_articles, existing_regions):
             raise last_error
 
     return existing_regions
+
 
 def generate_ai_digests(regions):
     """Koostab 3-4 punktilise päeva lühikokkuvõtte Eesti, Tartu ja iga teemaploki kohta."""
@@ -385,19 +447,20 @@ def generate_ai_digests(regions):
 
     return {}
 
+
 if __name__ == "__main__":
-    now_utc = datetime.now(timezone.utc)
-    existing_regions, existing_links = load_existing_structure(now_utc)
-    new_raw = get_new_raw_news(now_utc, existing_links)
+    now_tallinn = datetime.now(TALLINN_TZ)
+    existing_regions, existing_links = load_existing_structure(now_tallinn)
+    new_raw = get_new_raw_news(now_tallinn, existing_links)
     merged = categorize_and_merge(new_raw, existing_regions)
-    merged["Tartu uudised"]["Üritused"] = fetch_tartu_events(now_utc)
+    merged["Tartu uudised"]["Üritused"] = fetch_tartu_events(now_tallinn)
     digests = generate_ai_digests(merged)
-    
+
     output = {
-        "updated_at": datetime.now().strftime("%d.%m.%Y %H:%M"),
+        "updated_at": datetime.now(TALLINN_TZ).strftime("%d.%m.%Y %H:%M"),
         "regions": merged,
         "digests": digests
     }
-    
+
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
