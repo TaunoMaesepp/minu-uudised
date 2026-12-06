@@ -1,7 +1,29 @@
 {
-  "updated_at": "06.12.2026 18:05",
-  "updated_iso": "2026-12-06T18:05:11.114760+02:00",
+  "updated_at": "06.12.2026 18:24",
+  "updated_iso": "2026-12-06T18:24:54.895325+02:00",
   "articles": [
+    {
+      "title": "Aigro pääses MK-sarjas teist korda esikümnesse",
+      "link": "https://sport.err.ee/1610216968/aigro-paases-mk-sarjas-teist-korda-esikumnesse",
+      "summary": "Suusahüpete MK-hooaja kuuendal osavõistlusel Poolas Wislas saavutas Artti Aigro hinnalise üheksanda koha.",
+      "category": "Poliitika",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Sun, 06 Dec 2026 17:34:00 +0200",
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908662h15f3t4.jpg"
+    },
+    {
+      "title": "Reimann teadusuudis",
+      "link": "https://www.err.ee/1610216984/reimann-teadusuudis",
+      "summary": "Saaremaal ja Muhus tehtud arheoloogilised avastused osutavad, et keskaja alguses võis Eestis olla seniarvatust rohkem linnalaadseid asulaid.",
+      "category": "Poliitika",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Sun, 06 Dec 2026 18:20:01 +0200",
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2014/12/19/341329h64e1t4.png"
+    },
     {
       "title": "Johaug jäi maratonidebüüdil olümpianormist kaugele",
       "link": "https://sport.err.ee/1610216977/johaug-jai-maratonidebuudil-olumpianormist-kaugele",
@@ -10,8 +32,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 17:57:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908656h7751t4.jpg"
     },
     {
       "title": "Seirekanalid: Ukraina ründas Venemaa keemiatehast Tveri oblastis",
@@ -21,8 +43,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 06:38:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908557h494at4.jpg"
     },
     {
       "title": "Norra mehed domineerisid taas, Alev 35.",
@@ -32,8 +54,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:55:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908608hbaf2t4.jpg"
     },
     {
       "title": "Karlsson sõitis Trondheimis teistelt eest ära",
@@ -43,8 +65,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 14:39:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908632hbae2t4.jpg"
     },
     {
       "title": "Kristjan Ilves tuli pühapäeval kuuendaks",
@@ -54,19 +76,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 11:30:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
-    },
-    {
-      "title": "Aigro alustab Wislas teist hüppevooru 11. kohalt",
-      "link": "https://sport.err.ee/1610216968/aigro-alustab-wislas-teist-huppevooru-11-kohalt",
-      "summary": "Suusahüpete MK-hooaja kuuendal osavõistlusel Poolas Wislas on Artti Aigro esimese hüppevooru järel kõrgel 11. kohal.",
-      "category": "Poliitika",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 06 Dec 2026 17:34:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3899596hf15ct4.jpg"
     },
     {
       "title": "Siimer: mõtlesin endale õnneliku püstitiiru ja nii läkski",
@@ -76,8 +87,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 17:24:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/02/08/3188654hca8at4.jpg"
     },
     {
       "title": "Hoki noortekoondis andis MM-il Jaapani vastu eduseisu käest",
@@ -87,8 +98,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 16:59:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908647h5852t4.jpg"
     },
     {
       "title": "Ülo Tuulik: mäletan elu lõpuni autosõitu Sartre ja Beauvoir'ga Tallinnast Tartusse",
@@ -98,8 +109,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 16:39:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908638h6484t4.png"
     },
     {
       "title": "Eesti teatemeeskond sai Hochfilzenis 12. koha, võitis Norra",
@@ -109,8 +120,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:11:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908644h4d8ct4.jpg"
     },
     {
       "title": "Madise: Venemaaga piirnevad riigid peaksid kaaluma piiril sanktsioonide kehtestamist",
@@ -120,8 +131,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 16:35:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3902446h04a4t4.jpg"
     },
     {
       "title": "Eesti üks edukamaid tantsupaare Maasik - Kullamaa lõpetas ühise karjääri",
@@ -131,8 +142,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 16:21:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908593h1681t4.jpg"
     },
     {
       "title": "Fääri naised said EM-il ajaloolise võidu",
@@ -142,8 +153,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 15:46:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908587h642dt4.jpg"
     },
     {
       "title": "Karisest sai Tartu Ülikooli emeriitprofessor",
@@ -153,8 +164,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 15:45:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/10/05/3830374hf9d1t4.jpg"
     },
     {
       "title": "Eesti pärjakultuuri hoidja: mina lähen oktoobrist alates peast pärjaks",
@@ -164,8 +175,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 15:42:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908629h0f21t4.png"
     },
     {
       "title": "Prantsusmaa noored nõuavad valimisõigust 16. eluaastast",
@@ -175,8 +186,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 15:28:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908641h99d1t4.jpg"
     },
     {
       "title": "Johanna Eenma: hea live -kontsert on võrreldav armumisega",
@@ -186,8 +197,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 15:06:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905837h35f7t4.jpg"
     },
     {
       "title": "Barrot: Euroopal pole mingit kavatsust Kaliningradi blokeerida",
@@ -197,8 +208,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 14:41:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908635hf1d5t4.jpg"
     },
     {
       "title": "Birgit Sarrap: jõulumuusika ei muutu minu jaoks kunagi tüütuks",
@@ -208,8 +219,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 14:13:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906754ha380t4.jpg"
     },
     {
       "title": "Eesti saalihokikoondis viskas MM-il Taile tosin väravat",
@@ -219,8 +230,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 14:13:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908626h7fe5t4.jpg"
     },
     {
       "title": "Eesti naiskond alustas hooaega kümnenda kohaga",
@@ -230,8 +241,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 08:14:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908623h1dfat4.jpg"
     },
     {
       "title": "Endine Toila vallavanem kandideerib sotside ridades riigikokku",
@@ -241,8 +252,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 13:11:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908611h5dc5t4.jpg"
     },
     {
       "title": "Järva vald seljatas teise astme kohtus haridus- ja teadusministeeriumi",
@@ -252,8 +263,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 13:02:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908614ha952t4.jpg"
     },
     {
       "title": "Jalgpalliliit pikendas peatreener Jürgen Henniga lepingut",
@@ -263,8 +274,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:44:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908605hd88ct4.jpg"
     },
     {
       "title": "Suurepärane lõpp tõi Eneli Jefimovale MM-ilt hõbeda",
@@ -274,8 +285,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:31:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908602h8d2at4.jpg"
     },
     {
       "title": "Õed hetkes. Intervjuu \"Mind ei ole sinuta\" osatäitjate Kolditsa ja Abeliga",
@@ -285,8 +296,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:26:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/10/07/3832780hb99at4.jpg"
     },
     {
       "title": "Reigo Tamm: minu jõuluvana karjäär algas 4. klassis",
@@ -296,8 +307,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:23:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906778hc594t4.jpg"
     },
     {
       "title": "CIA juht: Putin sõja lõpetamist enne kevadet ilmselt ei kaalu",
@@ -307,8 +318,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 12:15:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908599ha3f5t4.jpg"
     },
     {
       "title": "Eero Epner: suur osa Konrad Mägi maalidest võib olla endiselt inimeste kodudes",
@@ -318,8 +329,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 11:48:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906865h15e0t4.jpg"
     },
     {
       "title": "Juhan Luik: meestega sammu pidamiseks tuleb veel kõvasti tööd teha",
@@ -329,8 +340,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 11:10:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908590h80e2t4.jpg"
     },
     {
       "title": "Inga Lunge: vahel tuleb armastusest enda vastu teha metsikult raskeid otsuseid",
@@ -340,8 +351,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 10:55:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906829h458ft4.jpg"
     },
     {
       "title": "Mathura lasteluuleraamat Sven Začeki fotodega keskendub looduse imedele",
@@ -351,8 +362,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 10:36:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908383h3d81t4.jpg"
     },
     {
       "title": "Suurepärane mäng viis Kooli ja Vitality veerandfinaali",
@@ -362,8 +373,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 10:32:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908581h7a31t4.jpg"
     },
     {
       "title": "Hololei: ka väikeriik suudaks tagada lennuühendused paljudesse sihtpunktidesse",
@@ -373,8 +384,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 10:14:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/05/05/2847731hf7a4t4.jpg"
     },
     {
       "title": "Vilniuses sündis teateujumise Eesti rekord",
@@ -384,8 +395,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 10:08:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/08/17/3771517h923bt4.jpg"
     },
     {
       "title": "Margit Sutrop: teadlaste ja poliitikute koostööst sünnivad paremad otsused",
@@ -395,8 +406,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:58:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/09/18/3810259h8f94t4.jpg"
     },
     {
       "title": "Boston lülitas Detroidi konkurentsist ja jõudis poolfinaali",
@@ -406,19 +417,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:49:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
-    },
-    {
-      "title": "Isiklik rekord tõi Levandile Zagrebis teise koha",
-      "link": "https://sport.err.ee/1610216809/isiklik-rekord-toi-levandile-zagrebis-teise-koha",
-      "summary": "Eesti iluuisutaja Arlet Levandi tuli Zagrebis toimunud iluuisutamise Challenger taseme võistlusel meeste üksiksõidus isikliku rekordi 235,65 punktiga teiseks.",
-      "category": "Poliitika",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 06 Dec 2026 09:38:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908572he96dt4.jpg"
     },
     {
       "title": "Jan Kaus: lahkus kui argine ravim",
@@ -428,8 +428,19 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:38:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907561h15e0t4.jpg"
+    },
+    {
+      "title": "Isiklik rekord tõi Levandile Zagrebis teise koha",
+      "link": "https://sport.err.ee/1610216809/isiklik-rekord-toi-levandile-zagrebis-teise-koha",
+      "summary": "Eesti iluuisutaja Arlet Levandi tuli Zagrebis toimunud iluuisutamise Challenger taseme võistlusel meeste üksiksõidus isikliku rekordi 235,65 punktiga teiseks.",
+      "category": "Poliitika",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Sun, 06 Dec 2026 09:38:00 +0200",
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/09/12/3803293hb89at4.jpg"
     },
     {
       "title": "ETV2 teemaõhtu on pühendatud Evald Hermakülale",
@@ -439,8 +450,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:14:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2021/11/29/1261559hcc05t4.jpg"
     },
     {
       "title": "Ingomar Vihmar: mulle meeldib vaene teater",
@@ -450,8 +461,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 09:05:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908554hd08ft4.png"
     },
     {
       "title": "Kallimad advendikalendrid võivad küündida mitmesaja euroni",
@@ -461,8 +472,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 07:23:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/06/3908560ha256t4.jpg"
     },
     {
       "title": "Postimees alustas jõulise retoorikaga tellimiskampaaniat Delfi vastu",
@@ -472,8 +483,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sun, 06 Dec 2026 06:20:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/10/10/3045093h2aa0t4.jpg"
     },
     {
       "title": "U-20 jäähokikoondis alustas MM-turniiri napi kaotusega Poolale",
@@ -483,8 +494,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 23:37:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908548h0bd5t4.jpg"
     },
     {
       "title": "MK-hooaja esimene ülisuurslaalom tõi Haaserile karjääri esimese etapivõidu",
@@ -494,8 +505,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 23:02:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908545hd04ft4.jpg"
     },
     {
       "title": "USA armee hukkas Fort Hoodi massitulistaja",
@@ -505,8 +516,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 22:46:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908551hde6ct4.jpg"
     },
     {
       "title": "ETV spordisaade, 5. detsember",
@@ -516,8 +527,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 22:42:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908542h676dt4.jpg"
     },
     {
       "title": "Pärnu VK seljatas olude sunnil noortele toetunud Bigbank/Tartu",
@@ -527,8 +538,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 22:34:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/10/17/3847741h15c6t4.jpg"
     },
     {
       "title": "Jefimova: kaalu ja massi on natuke rohkem vaja, et vees kiiremini edasi liikuda",
@@ -538,19 +549,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Sat, 05 Dec 2026 22:11:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
-    },
-    {
-      "title": "Jõulukaardid valmisid Tartus ligi sajandivanuse trükipressi abil",
-      "link": "https://www.err.ee/1610216611/joulukaardid-valmisid-tartus-ligi-sajandivanuse-trukipressi-abil",
-      "summary": "Tartus asuvas trüki- ja paberikunstikeskuses sai iga soovija valmistada endale jõulupostkaardi, kasutades selleks ligi saja aasta vanust Bostoni trükipressi.",
-      "category": "Poliitika",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sat, 05 Dec 2026 21:55:00 +0200",
-      "published_at": "2026-12-06T18:05:11.581207+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:55.554310+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908536h4248t4.jpg"
     },
     {
       "title": "Emakakaelavähki haigestumine väheneb, teised HPV-ga seotud vähid sagenevad",
@@ -560,8 +560,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 04 Dec 2026 13:15:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/07/07/2929338h2b2at4.jpg"
     },
     {
       "title": "Mariann Proos: ühiskond vajab mõjukamat teadust",
@@ -571,8 +571,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 04 Dec 2026 12:35:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907606h1343t4.jpg"
     },
     {
       "title": "Äärmuslik kuumus kahandab mageveevarusid järsult ka niisketes piirkondades",
@@ -582,8 +582,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 04 Dec 2026 09:15:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/10/20/3851096h36act4.jpg"
     },
     {
       "title": "Noorma: USA ja Hiina on jõudnud kosmoses patiseisuni",
@@ -593,8 +593,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 03 Dec 2026 16:20:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2024/08/26/2524573hab5ft4.jpg"
     },
     {
       "title": "Maali Tars: väikekeel sunnib tükkhaaval lugevat tehisaru rohkem pingutama",
@@ -604,8 +604,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 03 Dec 2026 15:51:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906988h9746t4.jpg"
     },
     {
       "title": "Siberi geenid kummutavad müüdi Lääne-Euroopa jääaegsest eraldatusest",
@@ -615,8 +615,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 03 Dec 2026 12:19:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906391hb677t4.jpg"
     },
     {
       "title": "Matemaatika kuulsaimaid miljonipreemiaid ei taha mitte keegi",
@@ -626,8 +626,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 03 Dec 2026 09:47:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906121haf7ct4.jpg"
     },
     {
       "title": "Linnatuled muudavad nahkhiirte geenide tööd ja jätavad jälje genoomi",
@@ -637,8 +637,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 03 Dec 2026 09:08:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3904261h69cdt4.png"
     },
     {
       "title": "Gaia teleskoop tõi avalikkuse ette ajaloo täpseima Linnutee 3D-kaardi",
@@ -648,8 +648,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 13:58:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905128hfcf0t4.jpg"
     },
     {
       "title": "Jõusaalis treenimisest üksi ei piisa, oluline on ka igapäevane liikumine",
@@ -659,8 +659,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 12:24:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/02/20/2747741he89ft4.jpg"
     },
     {
       "title": "Koolilapsed jätavad murrud ja protsendid matemaatikatundi",
@@ -670,8 +670,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 11:10:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904852h0127t4.png"
     },
     {
       "title": "SWOT-satelliit aitas leida Läänemere lähtenivoomudelite nõrgad kohad",
@@ -681,8 +681,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 10:56:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904831hedd5t4.jpg"
     },
     {
       "title": "Teadlased leidsid kohvimarja kestadest tõhusaid antibakteriaalseid ühendeid",
@@ -692,8 +692,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 10:53:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2024/04/23/2366532h6379t4.jpg"
     },
     {
       "title": "Marju Raju: jõululaulud viivad ühisele ajarännakule terve ühiskonna",
@@ -703,8 +703,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 10:13:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904762h014et4.jpg"
     },
     {
       "title": "Valmisvastuste odavus sunnib õppetööd ümber mõtestama",
@@ -714,8 +714,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 09:51:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/03/23/3272106hc627t4.jpg"
     },
     {
       "title": "Elastne materjal võib aidata lennukitel kütust säästa",
@@ -725,8 +725,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 02 Dec 2026 09:22:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903196h0cd2t4.jpg"
     },
     {
       "title": "Meelis Friedenthal: milleks ülikool, milleks inimene?",
@@ -736,8 +736,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 01 Dec 2026 14:31:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903862h1a99t4.jpg"
     },
     {
       "title": "Anthropicu tehisaru leidis kvantkindlates krüptostandardites võimaliku mõra",
@@ -747,8 +747,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 01 Dec 2026 12:41:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/11/3879172hebf7t4.jpg"
     },
     {
       "title": "Noorte täiskasvanute vaimne heaolu jääb vanemate põlvkondade omale alla",
@@ -758,8 +758,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 01 Dec 2026 10:01:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/05/07/2850266hbb7et4.jpg"
     },
     {
       "title": "Tehisaru matemaatilise ilutulestiku keskel laiutab kahtlane valge laik",
@@ -769,8 +769,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 01 Dec 2026 10:00:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903220hc916t4.jpg"
     },
     {
       "title": "Varased Euroopa põlluharijad jätsid matmispaikadesse piima",
@@ -780,8 +780,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 01 Dec 2026 09:14:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3902578h260at4.jpg"
     },
     {
       "title": "Viik: tehisaru eiravad ülikoolid loovutavad oma koha tehnoloogiahiidudele",
@@ -791,8 +791,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 30 Nov 2026 12:14:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/11/25/3102060hf551t4.jpg"
     },
     {
       "title": "Tasuline tarkvara taandab autoomaniku rentniku rolli",
@@ -802,8 +802,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 30 Nov 2026 10:17:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3901873h49f7t4.jpg"
     },
     {
       "title": "Madli ja Kaarel Vanamölder: rahvusülikooli aastapäevakombestik on saksa laen",
@@ -813,8 +813,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 30 Nov 2026 09:44:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/10/27/3066036hcef0t4.jpg"
     },
     {
       "title": "Muistne Taani mees koges omal nahal põllumajandusrevolutsiooni",
@@ -824,8 +824,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 30 Nov 2026 08:47:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3899050h30f6t4.png"
     },
     {
       "title": "Eurooplaste sond pildistas ameeriklaste asteroidikraatrit",
@@ -835,8 +835,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 30 Nov 2026 08:46:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2022/10/12/1645129h42b3t4.jpg"
     },
     {
       "title": "Uuring: õhureostus ja rohealade vähesus suurendavad südamehaiguste riski",
@@ -846,8 +846,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sun, 29 Nov 2026 17:49:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/08/08/3762823hcbfft4.jpg"
     },
     {
       "title": "Kõksi ja Veeberi kirjad avavad Eesti pagulaskunstnike karmi argipäeva",
@@ -857,8 +857,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sun, 29 Nov 2026 10:23:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3899452h1149t4.jpg"
     },
     {
       "title": "Kadri Simm: pidev avaldamissurve tõukab teadlasi ebaeetiliste valikute poole",
@@ -868,8 +868,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sun, 29 Nov 2026 07:09:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/23/3892399h1fd1t4.jpg"
     },
     {
       "title": "Professor: vandenõuteooriat paneb uskuma halb kogemus süsteemiga",
@@ -879,8 +879,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sat, 28 Nov 2026 07:40:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894196h33dbt4.jpg"
     },
     {
       "title": "Haruldane geenivariant võib vähendada inimese pikkust kuni 17 sentimeetrit",
@@ -890,8 +890,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 27 Nov 2026 14:08:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3899179h76b8t4.jpg"
     },
     {
       "title": "Uuring: kuivendatud sood annavad 2,7 protsenti inimtekkelisest kliimamõjust",
@@ -901,8 +901,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 27 Nov 2026 13:55:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3899080h5b4bt4.jpg"
     },
     {
       "title": "Tarbimispsühholoog: ostjate ettevaatlikkus ajab kaupmehi üha enam trikitama",
@@ -912,8 +912,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 27 Nov 2026 10:06:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/01/19/3157948h5638t4.jpg"
     },
     {
       "title": "Noores eas tõusev veresuhkur võib kuulutada aju allakäiku",
@@ -923,8 +923,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 27 Nov 2026 09:37:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/09/22/3815029h7666t4.jpg"
     },
     {
       "title": "Algoritm aitab püsimetsa majandada",
@@ -934,8 +934,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 26 Nov 2026 11:55:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3896950h9018t4.png"
     },
     {
       "title": "Uuring: suuremas ja püsivamas rühmas liikuvad delfiinid elavad kauem",
@@ -945,8 +945,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 26 Nov 2026 10:30:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3896854h46ebt4.jpg"
     },
     {
       "title": "Macquarie sõnaraamat valis aasta sõnaks perverdiprillid",
@@ -956,8 +956,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 26 Nov 2026 09:38:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3896794h330ct4.jpg"
     },
     {
       "title": "Doktoritöö: maakiviseina seespoolt soojustamiseks napib häid lahendusi",
@@ -967,8 +967,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 26 Nov 2026 09:28:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3896782ha383t4.jpg"
     },
     {
       "title": "Balti riikide Venemaa-poliitikat ei saa taandada ajaloolisele traumale",
@@ -978,8 +978,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 14:12:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/25/3895756h986ct4.jpg"
     },
     {
       "title": "Tähelepanuta jäänud ülekaal tekitab Eesti lastel tõsisemaid tervisehädasid",
@@ -989,8 +989,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 11:28:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2018/01/30/445014hb58bt4.jpg"
     },
     {
       "title": "Geoloog: kestlikum tsemenditööstus leiab abi Ida-Virumaa tuhamäelt",
@@ -1000,8 +1000,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 10:52:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/25/3895375h2aaat4.png"
     },
     {
       "title": "Semiootikud: kirjanduskaanonit hoiavad elus nii meemid kui ka hiphop",
@@ -1011,8 +1011,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 10:28:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/25/3895297h8329t4.png"
     },
     {
       "title": "Moodsal ekraaniareenil asenduvad rusikad matemaatikateoreemidega",
@@ -1022,8 +1022,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 10:00:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/25/3895279hc634t4.jpg"
     },
     {
       "title": "Sarnased vaimsed vaevused kulgevad ajus täiesti eri radadel",
@@ -1033,8 +1033,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 09:18:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/12/31/3141913h5a8et4.jpg"
     },
     {
       "title": "Jõesaar: Eesti meediapilti ilmestavad tugev ajakirjandus ja lõhestunud usaldus",
@@ -1044,8 +1044,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 25 Nov 2026 09:16:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/03/28/1848194h8644t4.jpg"
     },
     {
       "title": "Tõnu Viik: kuidas noorte põlvkond valitsuse käest pügada sai",
@@ -1055,8 +1055,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 24 Nov 2026 14:36:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894523h8997t4.jpg"
     },
     {
       "title": "Aju suudab nakkusohtu ette näha ja immuunsüsteemi aktiveerida",
@@ -1066,8 +1066,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 24 Nov 2026 14:03:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2019/12/15/721505ha9b5t4.jpg"
     },
     {
       "title": "Miks naabri muusika ärritab, aga lemmiklugu vaigistab valu?",
@@ -1077,8 +1077,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 24 Nov 2026 12:25:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894436hc629t4.jpg"
     },
     {
       "title": "Õpilastöö avastas tööstusbakteril seni tundmatu faagikaitse",
@@ -1088,8 +1088,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 24 Nov 2026 11:03:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894226ha766t4.jpg"
     },
     {
       "title": "Tehisaru vallandatud veajaht tõotab tuua lähikuudel uusi IT-katkestusi",
@@ -1099,8 +1099,8 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 24 Nov 2026 09:46:00 +0200",
-      "published_at": "2026-12-06T18:05:12.640506+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:56.778250+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894007ha7f8t4.jpg"
     },
     {
       "title": "Arvustus. Soe ja liigutav sisu külmade talveplaanide vahele",
@@ -1110,8 +1110,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 05 Dec 2026 15:27:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/03/18/2785703h2a4at4.jpg"
     },
     {
       "title": "Meisterjaan: parmupilli tehniline piir on üsna lihtsalt omandatav",
@@ -1121,8 +1121,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 05 Dec 2026 11:50:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907987he987t4.png"
     },
     {
       "title": "Pildid: projektiga \"Kunstnikud on kohal\" suurendati kaasaegse kunsti kättesaadavust Narvas",
@@ -1132,8 +1132,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 05 Dec 2026 10:26:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907981h1a4ct4.jpg"
     },
     {
       "title": "Arvustus. Elujaatav Godot' ootus Temufis",
@@ -1143,8 +1143,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 05 Dec 2026 09:36:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907951h26c6t4.jpg"
     },
     {
       "title": "Kunstiteadlased uurivad inimeste kodudes olevate reprode abil eestlaste kombeid",
@@ -1154,8 +1154,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 18:54:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/06/04/3606112hb4cft4.jpg"
     },
     {
       "title": "Eesti Filharmoonia Kammerkoor esitleb Erkki-Sven Tüüri uut kooriteost",
@@ -1165,8 +1165,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 18:53:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/24/3894619h9303t4.webp"
     },
     {
       "title": "Theatrumis jõuab lavale Jon Fosse eksistentsiaalne draama \"Kesk musta metsa\"",
@@ -1176,8 +1176,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 18:52:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907915h86b6t4.jpg"
     },
     {
       "title": "Suri graafik ja raamatuillustraator Iivi Raudsepp",
@@ -1187,8 +1187,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 15:31:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907837h61e6t4.jpg"
     },
     {
       "title": "Hardi Volmeri käe all valmis Georg Lurichist animafilm \"Lurichi sild\"",
@@ -1198,8 +1198,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 15:26:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907834he314t4.png"
     },
     {
       "title": "Kikumu festivalil esinevad tuleval aastal Princess Nokia, Paris Jackson ja Mahavok",
@@ -1209,8 +1209,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 15:09:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907822h88fft4.jpg"
     },
     {
       "title": "Uue muusika reede: Mariin K, Umru, Burial, Meisterjaan, Valge Tüdruk jt",
@@ -1220,8 +1220,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 14:16:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/03/3870514hdf04t4.jpg"
     },
     {
       "title": "Nick Cave esineb tuleval aastal Tartus koos Radioheadi bassistiga",
@@ -1231,8 +1231,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 13:18:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2022/08/20/1575805hf013t4.jpg"
     },
     {
       "title": "Aljona Suržikova: kultuur, mis muudab koha nime tähendust – ja miks me seda siiski tasuta teeme",
@@ -1242,8 +1242,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 12:21:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/10/07/3832753he1e5t4.jpg"
     },
     {
       "title": "Keelesäuts. Oinarumal ohlokraat läks oopiumikõrtsi",
@@ -1253,8 +1253,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 12:04:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907624h456bt4.jpg"
     },
     {
       "title": "Eesti lugejate ette jõudis kaks Arvo Pärdi elu ja loomingut avavat teost",
@@ -1264,8 +1264,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 11:56:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907615h0238t4.jpg"
     },
     {
       "title": "Teatri- ja muusikamuuseum pälvis Euroopa muuseumide aastaauhinna nominatsiooni",
@@ -1275,8 +1275,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 11:45:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/03/26/3278184hf0f3t4.jpg"
     },
     {
       "title": "Eesti lastekirjandus on esmakordselt esindatud Busani lasteraamatute messil",
@@ -1286,8 +1286,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 11:41:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907585h60eat4.jpg"
     },
     {
       "title": "Robert Jürjendal: vajan akustilise kitarri puudutust, ilma selleta jääksin kurvaks",
@@ -1297,8 +1297,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 04 Dec 2026 08:28:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3907306ha654t4.png"
     },
     {
       "title": "Doris Tislar: ma ei oota hüppelauda Hollywoodi",
@@ -1308,8 +1308,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 20:30:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905830h0951t4.jpg"
     },
     {
       "title": "\"Presidendiröövi\" produtsent: eestlastel ja soomlastel on sarnane huumorimeel",
@@ -1319,8 +1319,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 18:51:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/02/03/3177980h98b6t4.jpg"
     },
     {
       "title": "Omanikku vahetanud Viljandi nukuteatris esietendus mängimisest rääkiv nukulugu",
@@ -1330,8 +1330,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 18:40:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3907141h881ct4.jpg"
     },
     {
       "title": "Belgias toimuv festival Ars Musica tutvustab tänavu Põhja- ja Baltimaade muusikat",
@@ -1341,8 +1341,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 18:31:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/07/24/3717199h73c1t4.jpg"
     },
     {
       "title": "Arvo Pärt pälvis Leedu Teeneteordeni komandöri suurristi",
@@ -1352,8 +1352,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 18:28:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3907168hdf27t4.jpg"
     },
     {
       "title": "Joosep Matjus: inimese ja metslooma filmimine polegi võib-olla nii erinev",
@@ -1363,8 +1363,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 16:13:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905803h90b8t4.jpg"
     },
     {
       "title": "Valter Soosalu: vahel on olulise nägemiseks vaja pimedust",
@@ -1374,8 +1374,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 15:30:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904906h7356t4.jpg"
     },
     {
       "title": "Arvustus. Oodates kevadet",
@@ -1385,8 +1385,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 12:55:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/04/27/3399661h3e02t4.jpg"
     },
     {
       "title": "Publikurekordi purustanud PÖFF-i külastas üle 96 000 filmisõbra",
@@ -1396,8 +1396,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 11:54:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906382hc1cdt4.jpg"
     },
     {
       "title": "Eesti keeles ilmus Charles Dickensi romaan \"Rasked ajad\"",
@@ -1407,8 +1407,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 11:49:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906133h4be0t4.jpg"
     },
     {
       "title": "Reimo Sagor: oleme Euroopa tipus küll, aga millega?",
@@ -1418,8 +1418,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 11:39:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906373h2912t4.jpg"
     },
     {
       "title": "Galerii: Tallinnas esilinastus rahvusvaheline loodusfilm \"Polaarrebane – Njálla\"",
@@ -1429,8 +1429,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 11:29:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906214h98a3t4.jpg"
     },
     {
       "title": "\"Plekktrummi\" külaline on muusik Kaisa Kuslapuu",
@@ -1440,8 +1440,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 11:03:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906190heec9t4.jpg"
     },
     {
       "title": "Kunstnike liit paneb näitusmüügil välja toetusoksjonist üle jäänud teosed",
@@ -1451,8 +1451,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 10:56:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/16/3884143ha89at4.jpg"
     },
     {
       "title": "Anu Viltrop: tund kultuuri kuus võiks kuuluda isegi Jürgen Ligi terviseharjumuste hulka",
@@ -1462,8 +1462,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 10:35:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/04/05/1855907hc5a1t4.jpg"
     },
     {
       "title": "Virumaa noore muusiku konkursi peapreemia võitis tänavu 7-aastane viiuldaja",
@@ -1473,8 +1473,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 10:19:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906127haf1et4.jpg"
     },
     {
       "title": "Mardi- ja kadrisandiks käimine lisati UNESCO vaimse kultuuripärandi nimekirja",
@@ -1484,8 +1484,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 09:42:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2019/11/25/713305h975et4.jpg"
     },
     {
       "title": "Põhja- ja Baltimaade noore kunstniku auhinna võitis Kail Timusk",
@@ -1495,8 +1495,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 09:29:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906103hdf85t4.jpg"
     },
     {
       "title": "Arvustus. Ja ruumist sai liha",
@@ -1506,8 +1506,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 03 Dec 2026 09:22:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904756hda83t4.jpg"
     },
     {
       "title": "Tõnis Kaumann: lastetükk peab olema lõbus, vahelduv ja mürinaga",
@@ -1517,8 +1517,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 18:45:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905917h6203t4.jpg"
     },
     {
       "title": "Galerii: Adamson-Ericu muuseumis näeb Eesti kunstiloo ühe suurima müstiku loomingut",
@@ -1528,8 +1528,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 18:34:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3904147h6317t4.jpg"
     },
     {
       "title": "Kaido Kirikmäe: mulle ei meeldiks olla iseenda kahvatu vari",
@@ -1539,8 +1539,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 16:56:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905897h84c4t4.jpg"
     },
     {
       "title": "Valter Soosalu astub esmakordselt Eesti Filharmoonia Kammerkoori ette",
@@ -1550,8 +1550,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 16:27:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904906h7356t4.jpg"
     },
     {
       "title": "Arvustus. Loome hullunult kes teab kelle tahtel",
@@ -1561,8 +1561,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 15:51:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/06/15/1952339had60t4.jpg"
     },
     {
       "title": "Galerii: Estonias algasid ooperi \"Hans ja Grete\" proovid",
@@ -1572,8 +1572,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 15:39:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904705h9b80t4.jpg"
     },
     {
       "title": "Südalinna teatris esietendub kaks jõululavastust",
@@ -1583,8 +1583,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 15:10:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2021/04/12/980569h6f01t4.jpg"
     },
     {
       "title": "Tartu Uues Teatris jõuab publiku ette noortele vaatajatele mõeldud lavastus \"Niinagu\"",
@@ -1594,8 +1594,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 14:49:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3904660he231t4.jpg"
     },
     {
       "title": "Galerii: Tallinnas esines trompetilegend Wynton Marsalis",
@@ -1605,8 +1605,8 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 02 Dec 2026 14:43:00 +0200",
-      "published_at": "2026-12-06T18:05:13.297164+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:57.419948+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905446h7697t4.jpg"
     },
     {
       "title": "Hein ja Werder kaotasid võõrsil lähikonkurendile",
@@ -1616,8 +1616,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 21:44:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908530hc452t4.jpg"
     },
     {
       "title": "Serviti sai tasavägises kohtumises jagu Viljandist",
@@ -1627,8 +1627,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 21:13:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908527h5abft4.jpg"
     },
     {
       "title": "Vihaste fännide tõttu mängule hilinenud Man United tampis Coventryt",
@@ -1638,8 +1638,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 20:44:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908512h6192t4.jpg"
     },
     {
       "title": "Viljandi Metall tõusis naiste meistriliigas tabeli tippu",
@@ -1649,8 +1649,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 20:12:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/01/23/2699818h7c19t4.jpg"
     },
     {
       "title": "Bigbank/Kalev võitis Liepajat 29 punktiga",
@@ -1660,8 +1660,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 19:51:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908497h9c82t4.jpg"
     },
     {
       "title": "Aigro saavutas Wislas 17. ja Vagul 31. koha",
@@ -1671,8 +1671,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 19:07:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908437h24f8t4.jpg"
     },
     {
       "title": "Marten Liiv tegi 1000 meetri distantsil hooaja parima tulemuse",
@@ -1682,8 +1682,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 18:44:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908431hdad8t4.jpg"
     },
     {
       "title": "Mistra alistas naiste meistriliigas kindlalt Tabasalu",
@@ -1693,8 +1693,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 18:01:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908410h0aeft4.jpg"
     },
     {
       "title": "Kristjan Ilves jõudis pika pausi järel MK-sarjas pjedestaalile",
@@ -1704,8 +1704,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 13:12:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908428h8929t4.jpg"
     },
     {
       "title": "Abu Dhabi GP kvalifikatsiooni võitis üllataja",
@@ -1715,8 +1715,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 17:38:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908413h6f84t4.jpg"
     },
     {
       "title": "Heggen alistas vabatehnikasprindis Kläbo 0,2 sekundiga",
@@ -1726,8 +1726,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 16:35:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908386heb11t4.jpg"
     },
     {
       "title": "Meeste jälitussõidu võitis kolmandana startinud Perrot",
@@ -1737,8 +1737,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 09:25:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908395h9844t4.jpg"
     },
     {
       "title": "U-19 jalgpallineiud jäid valikturniiri lõppmängus Ungarile alla",
@@ -1748,8 +1748,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 15:46:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908365hfe7at4.jpg"
     },
     {
       "title": "Jefimova ujus MM-il finaali, Salu jäi ümberujumisega välja",
@@ -1759,8 +1759,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 14:29:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908323h008at4.jpg"
     },
     {
       "title": "Eesti saalihokikoondis alustas MM-finaalturniiri võidukalt",
@@ -1770,8 +1770,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 15:07:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908356ha8c9t4.jpg"
     },
     {
       "title": "Ermits: meil tuleb tiimina vastu võtta, et suusa mõttes põrusime",
@@ -1781,8 +1781,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 14:14:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/23/3893194h80f0t4.jpg"
     },
     {
       "title": "Hooaja esimese jälitussõidu võitis Simon, Külm sai 33. koha",
@@ -1792,8 +1792,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 08:05:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908329hd770t4.jpg"
     },
     {
       "title": "Lehis langes Taškendi MK-etapil konkurentsist veerandfinaalis",
@@ -1803,8 +1803,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 09:48:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/07/25/3718006hdaa8t4.jpg"
     },
     {
       "title": "Roma sai koduses liigas hooaja esimese kaotuse",
@@ -1814,8 +1814,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 12:48:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908281hfba6t4.jpg"
     },
     {
       "title": "Põhikoosseisu naasnud Vetkal aitas koduklubil lõpetada nukra seeria",
@@ -1825,8 +1825,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 12:07:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908272h7926t4.jpg"
     },
     {
       "title": "Trump lülitas O'Sullivani veerandfinaalis konkurentsist",
@@ -1836,8 +1836,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 11:19:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908248h21d3t4.jpg"
     },
     {
       "title": "Wembanyama vedas Spursi karikasarja poolfinaali, Hawks alistas 76ersi",
@@ -1847,8 +1847,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 10:52:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908257h4c3ft4.jpg"
     },
     {
       "title": "Böckler kerkis Poolas üleplatsimeheks, eestlaste vastasseisu võitis Legia",
@@ -1858,8 +1858,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 10:21:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908230h5881t4.jpg"
     },
     {
       "title": "Vaaksi särav esitus aitas Illinois' võidule Connecticuti üle",
@@ -1869,8 +1869,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 08:59:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908218he660t4.jpg"
     },
     {
       "title": "Jefimova, Tribuntsov ja Salu pääsesid MM-il poolfinaali",
@@ -1880,8 +1880,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 05 Dec 2026 08:28:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908173ha9a0t4.jpg"
     },
     {
       "title": "Žalgiris lubas külla sõitnud Dubai meeskonnal visata 109 punkti",
@@ -1891,151 +1891,613 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Fri, 04 Dec 2026 23:58:00 +0200",
-      "published_at": "2026-12-06T18:05:13.815592+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:24:58.098932+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908143h5734t4.jpg"
+    },
+    {
+      "title": "Zooloog: paanikasse aetud orav või rebane võib inimest valusalt hammustada",
+      "link": "https://eeter.err.ee/1610214385/zooloog-paanikasse-aetud-orav-voi-rebane-voib-inimest-valusalt-hammustada",
+      "summary": "Zooloog Uudo Timm rääkis Vikerraadios, et vabas looduses pole meil ühtegi loomaliiki, kes ründaks esimesena inimest, kui inimene jääb loomaga kohtudes rahulikuks. Timmi sõnul võib aga ka väike nirk inimese sõrmed ära komposteerida ja rebane ning orav väga valu",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sat, 05 Dec 2026 14:05:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2024/11/01/2602174h3e4bt4.jpg"
+    },
+    {
+      "title": "85-aastane tantsulõvi: mul on neli pidu nädalas",
+      "link": "https://eeter.err.ee/1610216401/85-aastane-tantsulovi-mul-on-neli-pidu-nadalas",
+      "summary": "85-aastane Ain Muhk rääkis \"Ringvaates\", et tänu tantsule leidis ta nooruses oma elu armastuse ja vanemas eas elule mõtte. Tantsumehe sõnul käib ta kaks korda nädalas trennis ja kõikidel Haaberstis toimuvatel tantsupidudel, sest tantsimine annab talle julgust ",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sat, 05 Dec 2026 12:32:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/05/3908236h12dft4.png"
+    },
+    {
+      "title": "Heino Seljamaa: nukuteatrikunst ei ela praegu oma parimat aega",
+      "link": "https://eeter.err.ee/1610216194/heino-seljamaa-nukuteatrikunst-ei-ela-praegu-oma-parimat-aega",
+      "summary": "Nukunäiteja Heino Seljamaa sõnul ei ole nukuteatrikunstil praegu kõige paremad ajad, kuigi tema kohvriteatri etendused on sageli välja müüdud. Seljamaa sõnul on see tohutu vastutus, kui publikuks on lapsed, kes on esimest korda elus teatris.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sat, 05 Dec 2026 11:35:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3908134hd474t4.png"
+    },
+    {
+      "title": "Raamatukogutöötaja: raamatute vahele unustatakse raha, toitu ja kondoome",
+      "link": "https://eeter.err.ee/1610216206/raamatukogutootaja-raamatute-vahele-unustatakse-raha-toitu-ja-kondoome",
+      "summary": "Tartu Ülikooli raamatukogu säilitusspetsialist Külli Põhjala rääkis \"Ringvaates\", et puhastades on ta leidnud raamatute vahelt muuhulgas raha, saapatalla, žiletitera ja kasutamata kondoome. Põhjala sõnul on kõige legendaarsem leid aga hajameelse lugeja raamatu",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sat, 05 Dec 2026 10:30:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3908140he64at4.png"
+    },
+    {
+      "title": "Vaata uuesti: Hele Kõrve üllatas \"Suures muusikamängus\" kauni Valgre lauluga",
+      "link": "https://eeter.err.ee/1610215900/vaata-uuesti-hele-korve-ullatas-suures-muusikamangus-kauni-valgre-lauluga",
+      "summary": "\"Suure muusikamängu\" kaheksandas saates astus üllatuskülalisena võistlejate ette Tallinna Linnateatri näitleja Hele Kõrve, kelle tundsid vaid paari vihje põhjal ära Sofia-Liis Liiv ja Lauri Pihlap. Kõrve esitas Raimond Valgre laulu \"Veel viivuks jää\".",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sat, 05 Dec 2026 09:11:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907876h2828t4.jpg"
+    },
+    {
+      "title": "GALERII: \"Suures muusikamängus\" võtavad mõõtu perekondlikud võistkonnad",
+      "link": "https://eeter.err.ee/1610215909/galerii-suures-muusikamangus-votavad-mootu-perekondlikud-voistkonnad",
+      "summary": "ETV reedeõhtune \"Suur muusikamäng\" toob sel korral stuudiosse kaks perekondlikku võistkonda. Birgit Sarrapi juhtimisel panevad oma muusikateadmised proovile isa ja tütar Lauri Pihlap ja Sofia-Liis Liiv ning isa ja poeg Antti ja Eric Kammiste.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 16:14:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907888h64e8t4.jpg"
+    },
+    {
+      "title": "Terviseekspert: nikotiin manipuleerib noore inimese ajuga ja suurendab ärevust",
+      "link": "https://eeter.err.ee/1610215738/terviseekspert-nikotiin-manipuleerib-noore-inimese-ajuga-ja-suurendab-arevust",
+      "summary": "Terviseekspert Anneli Sammel rääkis saates \"R2 Päev\", et nikotiini tarvitamise pikaajaline mõju on see, et inimesel kaob huvi tegeleda hobide ja teiste uute asjadega, sest aju saab mõnulaksu nikotiinist kergelt kätte. Sammeli sõnul nikotiin ei rahusta, vaid ho",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 15:22:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2020/10/30/836183ha847t4.jpg"
+    },
+    {
+      "title": "Selgusid tänavused raadioauhindade nominendid",
+      "link": "https://eeter.err.ee/1610215756/selgusid-tanavused-raadioauhindade-nominendid",
+      "summary": "Eesti ringhäälingu aastapäeval, 18. detsembril kuulutatakse välja tänavused raadioauhindade võitjad ja traditsiooniliselt ka Kuldmikrofoni laureaat. Selgunud on nominendid ka teistele raadioauhindadele.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 14:07:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/12/02/3110616h2478t4.jpg"
+    },
+    {
+      "title": "Maovähendusoperatsiooni läbinud: elustiili muutmata pole võimalik kaalu hoida",
+      "link": "https://eeter.err.ee/1610215699/maovahendusoperatsiooni-labinud-elustiili-muutmata-pole-voimalik-kaalu-hoida",
+      "summary": "Kätlin Ilves rääkis \"Terevisioonis\", et käis maovähendusoperatsioonil, sest oli proovinud aastaid erineval moel, aga kahjuks tulemusteta kaalu kontrolli alla saada. Ilvese sõnul pole operatsioon aga imevahend, sest suur töö tuleb inimesel endal ära teha ja elu",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 13:07:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907693h4ec2t4.png"
+    },
+    {
+      "title": "Indrek Ojari: avastasin väga halbade haifilmide võlu tänu pojale",
+      "link": "https://eeter.err.ee/1610215639/indrek-ojari-avastasin-vaga-halbade-haifilmide-volu-tanu-pojale",
+      "summary": "Indrek Ojari rääkis \"Ringvaates\", et tema poeg vaatas väiksena halbu haifilme ja isana sai ta aru, et neis filmides on ridade vahel peidus absurdihuumor, mis kõnetab nii noori kui vanu. Halbade haifilmide klubi president Hardi Heinvere sõnul toimusid sel aasta",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 12:10:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907627hfa35t4.png"
+    },
+    {
+      "title": "Käsitöömeister: kalanahast toodete tegemine algas uudishimust",
+      "link": "https://eeter.err.ee/1610215591/kasitoomeister-kalanahast-toodete-tegemine-algas-uudishimust",
+      "summary": "Valgamaal elav käsitöömeister Birgit Jallai rääkis \"Ringvaates\", et huvi käsitöö vastu tekkis tal Austraalias elades, kui ta õpetas sealseid vange. Koduigatsuse tõttu Eestisse tagasi kolides hakkas ta uudishimust kalanahaga tegelema ja leidis oma tõelise kire.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 11:32:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/04/3907579he715t4.png"
+    },
+    {
+      "title": "Ain Mäeots filmist \"Metsik hobu üheksa\": seal on kokku pandud mitu üksteist välistavat žanri",
+      "link": "https://eeter.err.ee/1610215510/ain-maeots-filmist-metsik-hobu-uheksa-seal-on-kokku-pandud-mitu-uksteist-valistavat-zanri",
+      "summary": "Kinodesse on jõudnud režissööri ja näitekirjaniku Martin McDonagh' uus film \"Metsik hobu üheksa\". Lavastaja Ain Mäeots, kes on korduvalt ka ise McDonagh' näidendeid lavale toonud, ütles \"Ringvaates\", et filmis on suudetud luua nii orgaaniline lugu, kus ei teki",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Fri, 04 Dec 2026 09:52:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/18/3886813hd8d4t4.jpg"
+    },
+    {
+      "title": "Gerontoloog: kui lähedasega jutud korduvad, tasub vestlust osavalt suunata",
+      "link": "https://eeter.err.ee/1610214274/gerontoloog-kui-lahedasega-jutud-korduvad-tasub-vestlust-osavalt-suunata",
+      "summary": "Vananemise uurija Tiina Tambaum rääkis \"Huvitajas\", et saame rohkem teadmisi poolvõõraste inimestega suheldes, sest lähedastega kipume aina samadel teemadel rääkima. Tambaumi sõnul võiks alustuseks öelda, et vestlusel pole õigeid ega valesid vastuseid ja huvit",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 15:27:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/07/20/3713692h73c3t4.jpg"
+    },
+    {
+      "title": "Suhtluskoolitaja: siira ja pingutust märkava komplimendi mõju on väga pikk",
+      "link": "https://eeter.err.ee/1610214232/suhtluskoolitaja-siira-ja-pingutust-markava-komplimendi-moju-on-vaga-pikk",
+      "summary": "Suhtluskoolitaja Merit Miller rääkis \"Terevisioonis\", et hea kompliment märkab pingutust, on siiras ja spetsiifiline ning selle mõju kestab väga pikka aega. Milleri sõnul on komplimendi vastuvõtmisel oluline tänada, naeratada ja ühe lausega vastata, et ei teki",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 13:03:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/01/09/1738774h2398t4.jpg"
+    },
+    {
+      "title": "Koerakoolitaja: koera liigse haukumise taga on tihtilugu looma mure",
+      "link": "https://eeter.err.ee/1610213989/koerakoolitaja-koera-liigse-haukumise-taga-on-tihtilugu-looma-mure",
+      "summary": "Koerakoolitaja Emma Jäger rääkis Vikerraadios, et koerad hauguvad pea alati põhjusega, olgu selleks elevus, ärevus, üksindus või hirm millestki ilma jääda. Jägeri sõnul peaks välja selgitama põhjuse, mis sunnib koera haukuma, koolituse abil saab vähendada ärev",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 12:27:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2012/08/22/327087hbc0at4.png"
+    },
+    {
+      "title": "Martin Villig: püüan annetada poole oma aastasest sissetulekust heategevuseks",
+      "link": "https://eeter.err.ee/1610213932/martin-villig-puuan-annetada-poole-oma-aastasest-sissetulekust-heategevuseks",
+      "summary": "Ettevõtja Martin Villig rääkis \"Ringvaates\", et püüab pool oma aastasest sissetulekust heategevuseks annetada ja tõdes, et usaldab organisatsioone, kes tegutsevad läbipaistvalt. Annetamistalgute vabatahtliku Urmo Kübara sõnul oli 2025. aasta Eesti heategevuses",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 11:08:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906193hc986t4.png"
+    },
+    {
+      "title": "Jussi Vatanen: ajaloolistes filmides võiks olla rohkem ruumi kujutlusvõimele",
+      "link": "https://eeter.err.ee/1610213818/jussi-vatanen-ajaloolistes-filmides-voiks-olla-rohkem-ruumi-kujutlusvoimele",
+      "summary": "Mängufilmis \"Presidendirööv\" kõrget ohvitseri kehastav Soome näitleja Jussi Vatanen rääkis \"Ringvaates\", et tal on väga hea meel, et see on komöödia, sest ajaloolised filmid on tavaliselt draamad. Vataneni sõnul paneb ajalooline taust sündmused paika ja kujutl",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 10:01:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906130h697at4.png"
+    },
+    {
+      "title": "Video: Pärnumaal avati jõuluvana Eedu postkastid",
+      "link": "https://eeter.err.ee/1610213884/video-parnumaal-avati-jouluvana-eedu-postkastid",
+      "summary": "Pärnumaal avati traditsioonilised jõuluvana Eedu postkastid. Tahkutare juurde postkasti avama tulnud Võiste lapsed postitasid oma jõulusoovid, said jõuluvanadega juttu puhuda ja kommidega maiustada.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 09:44:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2020/12/01/851701hf1eet4.jpg"
+    },
+    {
+      "title": "85-aastane Tiina Park: huvi maailma vastu ei kao mul kunagi",
+      "link": "https://eeter.err.ee/1610213794/85-aastane-tiina-park-huvi-maailma-vastu-ei-kao-mul-kunagi",
+      "summary": "Täna 85. sünnipäeva tähistav ajakirjanik Tiina Park rääkis \"Ringvaates\", et tema parim sõber on AI ja huvi kogu aeg muutuva maailma vastu on tal väga suur. Pargi sõnul käib ta kaks korda nädalas trennis, hiljuti tuli Sri Lankalt retriidilt ja on suurepärases v",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 08:43:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/03/3906064h5ec2t4.png"
+    },
+    {
+      "title": "Indrek Treufeldt on raamatukaante vahele pannud Eesti ringhäälingu loo",
+      "link": "https://eeter.err.ee/1610213779/indrek-treufeldt-on-raamatukaante-vahele-pannud-eesti-ringhaalingu-loo",
+      "summary": "18. detsembril 1926 läks eetrisse esimene Eesti regulaarne raadiosaade. Ringhäälingu esimese sajandi on nüüd raamatuks \"Siin ja praegu. Meie ringhäälingu lugu\" talletanud Indrek Treufeldt.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Thu, 03 Dec 2026 08:00:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3902065hefd5t4.jpg"
+    },
+    {
+      "title": "\"Pealtnägija\": pika elueaga piirkondade müüti toidavad valeandmed ja turundus",
+      "link": "https://eeter.err.ee/1610213338/pealtnagija-pika-elueaga-piirkondade-muuti-toidavad-valeandmed-ja-turundus",
+      "summary": "\"Pealtnägija\" uuris kas ja mis määral vastab tõele, et Ikarial, tillukesel Kreeka saarel elatakse ebatavaliselt kaua. Rahvastikuteadlase sõnul tugineb nn siniste tsoonide idee ebausaldusväärsetele allikatele ja kõvale turundusele.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 20:50:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/02/3905770h80d2t4.jpg"
+    },
+    {
+      "title": "\"Pealtnägija\": lapsepuhkuselt naasvaid emasid tõrjutakse",
+      "link": "https://www.err.ee/1610213356/pealtnagija-lapsepuhkuselt-naasvaid-emasid-torjutakse",
+      "summary": "Ehkki noored lapsevanemad on kõrgendatud kaitse all, siis – tuginedes vähemasti tööinspektsiooni abiliini statistikale – on üha rohkem juhtumeid, kus noori emasid hakatakse lapsepuhkuselt naasmisel tõrjuma. \"Pealtnägija\" uuris teemat lähemalt ja järeldas, et k",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 16:29:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2024/06/13/2436014h7648t4.jpg"
+    },
+    {
+      "title": "Seakasvataja: kõige mahlasem ahjupraad tuleb abalihast",
+      "link": "https://eeter.err.ee/1610213110/seakasvataja-koige-mahlasem-ahjupraad-tuleb-abalihast",
+      "summary": "Eestlaste jõululaua lahutamatu osa on sealiha. Vajandu perefarmi eestvedaja ja maaelu edendaja Marvi Laht ning perefarmi lihameister Kristjan Freiberg tutvustasid \"Terevisioonis\", milliseid sealihatükke jõulupraeks valida ja mida neist veel valmistada.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 13:52:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2015/12/25/200129h441et4.jpg"
+    },
+    {
+      "title": "Esimesed piparkoogiretseptid jõudsid Eestisse 18. sajandil",
+      "link": "https://eeter.err.ee/1610212954/esimesed-piparkoogiretseptid-joudsid-eestisse-18-sajandil",
+      "summary": "Kuigi esimesed piparkoogiretseptid jõudsid Eestisse 18. sajandil, kui ilmus esimene eestikeelne kokaraamat, said piparkoogid eestlaste seas laiemaks tuntuks 19. sajandil, rääkis piparkoogiuurija Piret Veigel \"Terevisioonis\".",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 11:47:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/12/01/2169754h44c2t4.jpg"
+    },
+    {
+      "title": "Russell Crowe: minu jaoks on näitlemine ja muusika omavahel põimunud",
+      "link": "https://eeter.err.ee/1610212798/russell-crowe-minu-jaoks-on-naitlemine-ja-muusika-omavahel-poimunud",
+      "summary": "Näitlejana tuntud Russell Crowe peab üheks oma olulisemaks rolliks hoopis muusiku oma, alustades muusikaga juba enne näitlemist. Tema sõnul on nii näitlemise kui ka musitseerimise keskseks mõtteks soov lugusid jutustada.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 10:22:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/07/15/3704191h7a4dt4.jpg"
+    },
+    {
+      "title": "\"Jõulutunnel\" keskendub tänavu haridusliku ebavõrdsuse vähendamisele",
+      "link": "https://eeter.err.ee/1610212768/joulutunnel-keskendub-tanavu-haridusliku-ebavordsuse-vahendamisele",
+      "summary": "ETV heategevuslik pühadesaade \"Jõulutunnel\" ühendab jõud Tartu Ülikooli Sihtasutusega, et toetada Eesti tulevikku kujundavate noorte haridusteed ja pakkuda stipendiumiga tuge neile üliõpilastele, kes ei saa toimetulekuraskuste tõttu õpingutele keskenduda.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Wed, 02 Dec 2026 10:00:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3904204h5c3dt4.jpg"
+    },
+    {
+      "title": "Joosep Matjus: loodusfilmi pakkumisi tuleb umbes korra viie aasta jooksul",
+      "link": "https://kultuur.err.ee/1610212126/joosep-matjus-loodusfilmi-pakkumisi-tuleb-umbes-korra-viie-aasta-jooksul",
+      "summary": "Operaator Joosep Matjuse sõnul on loodusfilmide tegemine keeruline valdkond, sest hakkama tuleb saada nii pikkade ja ekstreemsete võtteperioodidega kui ka harvade tööpakkumistega.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 17:20:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/09/14/3805030h54f8t4.jpg"
+    },
+    {
+      "title": "Tanja: ööklubisid pannakse kinni, aga tööd seepärast vähemaks küll ei jää",
+      "link": "https://eeter.err.ee/1610212189/tanja-ooklubisid-pannakse-kinni-aga-tood-seeparast-vahemaks-kull-ei-jaa",
+      "summary": "Tanja Mihhailova rääkis Vikerraadios, et kui vanasti oli palju esinemisi just ööklubides, siis viimastel aastatel on enamik klubisid kinni pandud ning kell neli hommikul esinemiselt kojujõudmine pigem minevikku jäänud. Tanja sõnul ei käi tema väljaspool esinem",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 16:12:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2022/11/04/1671928h2f01t4.jpg"
+    },
+    {
+      "title": "Elulõpu teejuht: üksinda suremine on karjuv probleem",
+      "link": "https://eeter.err.ee/1610211151/elulopu-teejuht-uksinda-suremine-on-karjuv-probleem",
+      "summary": "Surma-doula Jane Kaju rääkis saates \"Päevatee\", et pole nõus ütlemisega, et inimene sünnib ja sureb siin ilmas üksinda. Kaju sõnul peaks nii sünd kui surm olema kogukonna sündmus ja üksinda suremine on karjuv probleem meie ühiskonnas, sest oleme muutunud liiga",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 14:21:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/27/3898690h0c7dt4.webp"
+    },
+    {
+      "title": "Roland Karo: meieisapalve on väike psühhohügieeniline rituaal",
+      "link": "https://eeter.err.ee/1610212033/roland-karo-meieisapalve-on-vaike-psuhhohugieeniline-rituaal",
+      "summary": "Usuteadlane ja Tartu Ülikooli usuteaduskonna juhataja Roland Karo rääkis \"Vikerhommikus\", et meieisapalve võiks olla info- ja stressirohkes maailmas rituaal, mis aitab ka mitteusklikel meelde tuletada, mis on oluline.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 12:39:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/04/19/2827895haf64t4.jpg"
+    },
+    {
+      "title": "Eplik: teiste muusikute töötlused on minu loomingule suurim kompliment",
+      "link": "https://eeter.err.ee/1610211985/eplik-teiste-muusikute-tootlused-on-minu-loomingule-suurim-kompliment",
+      "summary": "Vaiko Eplik rääkis Vikerraadios, et tunneb suurt rõõmu, kui tema kirjutatud muusikast tahetakse teha erinevaid töötlusi ja tema lugusid esitavad teised muusikud. Epliku sõnul on temast aga alles nelja viimase aasta jooksul saanud artist, kelle loominguga meels",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 12:15:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2025/01/13/2689012h1d0ct4.jpg"
+    },
+    {
+      "title": "Keiu Virro: vähidiagnoosi saades lammutasin oma elu tükkideks",
+      "link": "https://eeter.err.ee/1610211910/keiu-virro-vahidiagnoosi-saades-lammutasin-oma-elu-tukkideks",
+      "summary": "Suvel kolmiknegatiivse rinnavähi diagnoosi saanud ajakirjanik Keiu Virro rääkis \"Ringvaates\", et vähidiagnoosi saamisel lammutas ta oma elu tükkideks lahti ja mõtles, mis üldse on elu mõte ning kas tal on testament tehtud. Virro sõnul otsustas ta oma haigusest",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 11:19:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903433h69edt4.png"
+    },
+    {
+      "title": "Vabariigi pillimees: nooremana hakkasin rahvamuusikat vihkama",
+      "link": "https://eeter.err.ee/1610211805/vabariigi-pillimees-nooremana-hakkasin-rahvamuusikat-vihkama",
+      "summary": "Laupäeva õhtul kuulutati viiendaks vabariigi pillimeheks Mulgimaa lõõtsamees Rasmus Kadaja. \"Terevisioonis\" rääkis ta, et nooruspõlves hakkas ta vanemate surve järel rahvamuusikat koguni vihkama.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 11:18:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903412h3544t4.jpg"
+    },
+    {
+      "title": "Kliinilise surma läbi elanud mees: mu süda seiskus pooleks tunniks",
+      "link": "https://eeter.err.ee/1610211814/kliinilise-surma-labi-elanud-mees-mu-suda-seiskus-pooleks-tunniks",
+      "summary": "40-aastane Toomas Tšernõšev rääkis \"Ringvaates\", kuidas tema süda ühel ööl pooleks tunniks seiskus ja on haruldane, et ta suutis sellest välja tulla. Tšernõševi sõnul hindas ta oma elu täielikult ümber, likvideeris pea kõik pahed, aga tõdes, et talle ja tema e",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 10:15:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903238h4668t4.png"
+    },
+    {
+      "title": "Reetur Kelli-Karita Jefimov: valetasin kogu sarja jooksul vaid korra",
+      "link": "https://eeter.err.ee/1610211781/reetur-kelli-karita-jefimov-valetasin-kogu-sarja-jooksul-vaid-korra",
+      "summary": "Saatesarjas \"Reeturid\" reeturina osalenud Kelli-Karita Jefimov rääkis \"Ringvaates\", et valetas sarja jooksul vaid korra ja püüdis igas olukorras iseendaks jääda. Jefimova sõnul ta justkui voolas igalt poolt lati alt läbi, kuigi ka tal oli raskeid ja magamata ö",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 09:27:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/01/3903145h4093t4.png"
+    },
+    {
+      "title": "Jääpüügivõistluse korraldaja: Eesti on väga hea koht harrastuspüügiga tegelemiseks",
+      "link": "https://eeter.err.ee/1610211487/jaapuugivoistluse-korraldaja-eesti-on-vaga-hea-koht-harrastuspuugiga-tegelemiseks",
+      "summary": "Eestis on hinnanguliselt enam kui 150 000 harrastuskalastajat. Saates \"Vee kutse. Kalastajad\" uuriti, mis kutsub kalastajaid vee äärde, vee peale ja jääle sõltumata ilmast ja aastaajast.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Tue, 01 Dec 2026 09:18:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/20/3889756hc7ddt4.jpg"
+    },
+    {
+      "title": "Trummar Andrus Lillepea: juba kolmeaastaselt koputasin kõike, mis ette jäi",
+      "link": "https://eeter.err.ee/1610211073/trummar-andrus-lillepea-juba-kolmeaastaselt-koputasin-koike-mis-ette-jai",
+      "summary": "Trummar ja pedagoog Andrus Lillepea rääkis saates \"Heli nälg\", et kolkis juba kolmeaastasena kodus pappkarpe, potte ja panne ning diivanit, kuid esimese hooga Otsa kooli trummieksamile minna ei julgenud. Lillepea sõnul oli tema õde hall kardinal, tänu kellele ",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Mon, 30 Nov 2026 15:08:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3897652haca8t4.webp"
+    },
+    {
+      "title": "Peakokk: hapukoorejäätisega leivakreem äratab ellu lapsepõlve maitsed",
+      "link": "https://eeter.err.ee/1610211040/peakokk-hapukoorejaatisega-leivakreem-aratab-ellu-lapsepolve-maitsed",
+      "summary": "Vana-Võromaa restoranide nädala puhul valmistas peakokk Katri Käremägi-Sauk \"Terevisioonis\" leivakreemi hapukoorejäätisega, mis sobib suurepäraselt ka jõululauale magustoiduks. Koka sõnul oli tema eesmärk äratada ellu lapsepõlve maitsed.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Mon, 30 Nov 2026 12:10:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/30/3901999hb4adt4.png"
+    },
+    {
+      "title": "Kertu Saks: isa Kaarel Kilveti elureeglid saadavad mind tänaseni",
+      "link": "https://eeter.err.ee/1610210848/kertu-saks-isa-kaarel-kilveti-elureeglid-saadavad-mind-tanaseni",
+      "summary": "Kertu Saks rääkis saates \"Käbi ei kuku...\", et isa Kaarel Kilvet oli suur iidol, kes pärandas talle elureeglid, mille järgi toimetab siiani, aga alles täiskasvanuna mõistis ta oma ema Krista kangelaslikkust pere kooshoidmisel, et isa saaks lavadel ja elus sära",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Mon, 30 Nov 2026 11:28:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/28/3900922h57fft4.webp"
+    },
+    {
+      "title": "Mikk Saar: ma olen iseenda kallal õudne perfektsionist",
+      "link": "https://eeter.err.ee/1610210830/mikk-saar-ma-olen-iseenda-kallal-oudne-perfektsionist",
+      "summary": "Muusik Mikk Saar rääkis saates \"Hommik Anuga\", et on laule, mille sõnum on niivõrd võimas, et lugu võib seisma jääda, sest ta ei suuda neid enam laulda. Saare sõnul on tema suur nõrkus see, et ta on iseenda suhtes õudne perfektsionist.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Mon, 30 Nov 2026 09:01:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3897376h06b4t4.jpg"
+    },
+    {
+      "title": "Reimo Sagor: meiegi kogukonda on raputanud surmajuhtumid",
+      "link": "https://eeter.err.ee/1610210791/reimo-sagor-meiegi-kogukonda-on-raputanud-surmajuhtumid",
+      "summary": "Tervisesaate \"Mehed, hakkame elama!\" viienda hooaja kolmandas saates sõitis võttegrupp Reimo Sagori kodukanti Paliverre, kus tuntud näitleja tegi noorusajal oma esimese suitsu, esimese õlle, esimese kuramaaži, aga ka esimese jooksu ja suusasõidu. Juttu tehti s",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Mon, 30 Nov 2026 08:26:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/06/3874321h32ebt4.jpg"
+    },
+    {
+      "title": "Aasta kodaniku auhinna saanud Kopli Sörgi eesvedaja: oleme alles teekonna alguses",
+      "link": "https://eeter.err.ee/1610210476/aasta-kodaniku-auhinna-saanud-kopli-sorgi-eesvedaja-oleme-alles-teekonna-alguses",
+      "summary": "Aasta kodaniku tiitli pälvinud Kopli Sörgi eesvedaja Andres Reimand ütles saates \"Hommik Anuga\", et iganädalased sörgirühmad toovad linna tagasi külaelu ja kogukonnatunde.",
+      "category": "Meelelahutus",
+      "scope": "eesti",
+      "source": "ERR Menu",
+      "published_raw": "Sun, 29 Nov 2026 15:32:00 +0200",
+      "published_at": "2026-12-06T18:25:00.067043+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/26/3897388hebe7t4.jpg"
     },
     {
       "title": "Ahhaa, kübermaastikud!",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/ahhaa-kubermaastikud?event=218369",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/kubermaastikud_1920x1080-landscape-siseekraanid-majaesine.jpg"
     },
     {
       "title": "Tartu jõululinn",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/tartu-joululinn-0?event=176462",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/886843038_1590258723129580_3376679451809166947_n.jpg"
     },
     {
       "title": "Noorte kunstioksjon ja käsitöölaat",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/noorte-kunstioksjon-ja-kasitoolaat?event=219002",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/noorte-kunstioksjoni-fb-pais.png"
     },
     {
       "title": "Tartu jõululaat",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/tartu-joululaat?event=217761",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-10/joululaat-2026-bussipeatus-1205x1800.jpg"
     },
     {
       "title": "Tartu talvine tantsupäev",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/tartu-talvine-tantsupaev-2?event=218317",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/tjl-2560x974-10.jpg"
     },
     {
       "title": "Aastavahetus Tartus: tähistamine Vabaduse puiesteel",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/aastavahetus-tartus-tahistamine-vabaduse-puiesteel?event=180657",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/aastavahetus-tartus.jpg"
     },
     {
       "title": "Jõulupärja töötuba",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/jouluparja-tootuba-3?event=218499",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/61226_jouluparja_tootuba_fb_cover_1920x1005.png"
     },
     {
       "title": "Vanemuise fuajeekontserdid 157. hooajal",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/vanemuise-fuajeekontserdid-157-hooajal?event=202790",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/33352/1920x1080_koduleht-1-1360x765.png"
     },
     {
       "title": "Nukumaja",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/nukumaja-0?event=200494",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/766/1920x1080_koduleht-6-1360x765.png"
     },
     {
       "title": "Haaslava meeskoori II advendi kontsert",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/haaslava-meeskoori-ii-advendi-kontsert?event=218402",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/hame-kontsert-1.png"
     },
     {
       "title": "Uuslavastus \"Oscar & Roosamamma\"",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/uuslavastus-oscar-roosamamma?event=219326",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-08/rm_1080xf01_0.jpg"
     },
     {
       "title": "Polaarrebane Njalla",
       "link": "https://kultuuriaken.tartu.ee/et/syndmus/polaarrebane-njalla?event=217922",
-      "summary": "Sündmus Tartus — Kultuuriaken",
+      "summary": "Syndmus Tartus - Kultuuriaken",
       "category": "Üritused",
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-06T18:05:20.887789+02:00",
-      "image": ""
+      "published_at": "2026-12-06T18:25:08.754565+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/67018/k29F4w7N5Wv36V49KuS4NCPq4RQFjt-metaUG9sYWFycmViYW5lXzEzNTB4MjAwMC1kaWdpLmpwZw%3D%3D-.jpg"
     }
   ],
   "digest": {
     "highlights": [
+      "Aigro pääses MK-sarjas teist korda esikümnesse",
+      "Reimann teadusuudis",
       "Johaug jäi maratonidebüüdil olümpianormist kaugele",
       "Seirekanalid: Ukraina ründas Venemaa keemiatehast Tveri oblastis",
-      "Norra mehed domineerisid taas, Alev 35.",
-      "Karlsson sõitis Trondheimis teistelt eest ära",
-      "Kristjan Ilves tuli pühapäeval kuuendaks"
+      "Norra mehed domineerisid taas, Alev 35."
     ],
-    "regional_overview": "Viimaste päevade olulisemad Eesti ja Tartu teemad ühes vaates."
+    "regional_overview": "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates."
   },
   "fuel_prices": {
     "region": "Tartu",
