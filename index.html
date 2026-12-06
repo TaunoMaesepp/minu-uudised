@@ -285,6 +285,10 @@
         }
 
         .news-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 14px;
             background: var(--card-bg);
             border: 1px solid var(--border);
             border-radius: 10px;
@@ -294,6 +298,11 @@
 
         .news-card:hover {
             background: var(--card-hover);
+        }
+
+        .news-card-body {
+            flex: 1;
+            min-width: 0;
         }
 
         .news-meta {
@@ -324,6 +333,16 @@
             margin: 0;
             font-size: 0.88rem;
             color: var(--text-older);
+        }
+
+        .news-thumb {
+            width: 124px;
+            height: 84px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+            background: rgba(15, 23, 42, 0.6);
         }
 
         /* Parem infotulp (235px) */
@@ -458,6 +477,13 @@
             }
             .right-rail {
                 grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .news-thumb {
+                width: 92px;
+                height: 68px;
             }
         }
     </style>
@@ -736,18 +762,34 @@
 
             listEl.innerHTML = filtered.map(item => {
                 const safeLink = isSafeUrl(item.link) ? escapeHtml(item.link) : "#";
+                const rawImg = item.image || item.image_url || item.thumbnail || item.img || "";
+                const safeImg = rawImg && isSafeUrl(rawImg) ? escapeHtml(rawImg) : "";
                 const metaLeft = `${escapeHtml(item.category || "")} · ${escapeHtml(item.source || "")}`;
                 const metaRight = escapeHtml(item.published_raw || "");
+
                 return `
                     <article class="news-card">
-                        <div class="news-meta">
-                            <span>${metaLeft}</span>
-                            <span>${metaRight}</span>
+                        <div class="news-card-body">
+                            <div class="news-meta">
+                                <span>${metaLeft}</span>
+                                <span>${metaRight}</span>
+                            </div>
+                            <h3 class="news-title">
+                                <a href="${safeLink}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || "")}</a>
+                            </h3>
+                            ${item.summary ? `<p class="news-summary">${escapeHtml(item.summary)}</p>` : ""}
                         </div>
-                        <h3 class="news-title">
-                            <a href="${safeLink}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || "")}</a>
-                        </h3>
-                        ${item.summary ? `<p class="news-summary">${escapeHtml(item.summary)}</p>` : ""}
+                        ${safeImg ? `
+                            <a href="${safeLink}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                                <img
+                                    class="news-thumb"
+                                    src="${safeImg}"
+                                    alt=""
+                                    loading="lazy"
+                                    onerror="this.parentElement.remove()"
+                                />
+                            </a>
+                        ` : ""}
                     </article>
                 `;
             }).join("");
