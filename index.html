@@ -15,6 +15,19 @@
             --muted: #94a3b8;
             --accent: #38bdf8;
             --accent-soft: rgba(56, 189, 248, 0.14);
+
+            /* Ühtsed teemavärvid (Eesti ja Tartu) */
+            --topic-poliitika: #60a5fa;
+            --topic-majandus: #34d399;
+            --topic-teadus: #a78bfa;
+            --topic-kultuur: #f472b6;
+            --topic-sport: #fb923c;
+            --topic-valismaailm: #38bdf8;
+            --topic-meelelahutus: #e879f9;
+            --topic-varia: #94a3b8;
+            --topic-haridus: #facc15;
+            --topic-liiklus: #f87171;
+            --topic-uritused: #2dd4bf;
         }
 
         *,
@@ -91,10 +104,17 @@
             max-height: calc(100vh - 32px);
             overflow-y: auto;
             padding-right: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
         }
 
+        /* Vasaku veeru kategooriaplokid */
         .sidebar-group {
-            margin-bottom: 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 10px;
         }
 
         .sidebar-heading {
@@ -103,13 +123,13 @@
             text-transform: uppercase;
             letter-spacing: 0.6px;
             color: var(--muted);
-            margin: 0 0 8px 6px;
+            margin: 0 0 8px 4px;
         }
 
         .nav-list {
             display: flex;
             flex-direction: column;
-            gap: 5px;
+            gap: 6px;
         }
 
         .nav-btn {
@@ -118,12 +138,13 @@
             align-items: center;
             gap: 8px;
             width: 100%;
-            padding: 7px 10px;
+            padding: 8px 10px;
             border: 1px solid var(--border);
+            border-left-width: 3px;
             border-radius: 8px;
-            background: var(--card-bg);
+            background: rgba(15, 23, 42, 0.55);
             color: var(--text-older);
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             text-align: left;
             cursor: pointer;
             transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
@@ -131,41 +152,46 @@
 
         .nav-btn:hover {
             background: var(--card-hover);
-            border-color: rgba(148, 163, 184, 0.32);
+            color: #fff;
         }
 
         .nav-btn.active {
             background: var(--accent-soft);
-            border-color: rgba(56, 189, 248, 0.45);
+            border-color: var(--accent);
             color: #fff;
             font-weight: 600;
         }
 
-        /* Kategooriate värvipalett */
-        .nav-btn[data-cat="Poliitika"]   { --cat-color: #60a5fa; }
-        .nav-btn[data-cat="Majandus"]    { --cat-color: #34d399; }
-        .nav-btn[data-cat="Teadus"]      { --cat-color: #a78bfa; }
-        .nav-btn[data-cat="Kultuur"]     { --cat-color: #f472b6; }
-        .nav-btn[data-cat="Sport"]       { --cat-color: #fb923c; }
-        .nav-btn[data-cat="Välismaailm"] { --cat-color: #38bdf8; }
-        .nav-btn[data-cat="Haridus"]     { --cat-color: #facc15; }
-        .nav-btn[data-cat="Liiklus"]     { --cat-color: #f87171; }
-        .nav-btn[data-cat="Üritused"]    { --cat-color: #2dd4bf; }
+        /* Ühtsed teemavärvid (kehtivad võrdselt nii Eesti kui ka Tartu plokkides) */
+        [data-cat="Poliitika"]    { --cat-color: var(--topic-poliitika); }
+        [data-cat="Majandus"]     { --cat-color: var(--topic-majandus); }
+        [data-cat="Teadus"]       { --cat-color: var(--topic-teadus); }
+        [data-cat="Kultuur"]      { --cat-color: var(--topic-kultuur); }
+        [data-cat="Sport"]        { --cat-color: var(--topic-sport); }
+        [data-cat="Välismaailm"]  { --cat-color: var(--topic-valismaailm); }
+        [data-cat="Meelelahutus"] { --cat-color: var(--topic-meelelahutus); }
+        [data-cat="Varia"]        { --cat-color: var(--topic-varia); }
+        [data-cat="Haridus"]      { --cat-color: var(--topic-haridus); }
+        [data-cat="Liiklus"]      { --cat-color: var(--topic-liiklus); }
+        [data-cat="Üritused"]     { --cat-color: var(--topic-uritused); }
 
         .nav-btn[data-cat] {
             background: color-mix(in srgb, var(--cat-color) 11%, var(--card-bg));
             border-color: color-mix(in srgb, var(--cat-color) 28%, transparent);
+            border-left-color: var(--cat-color);
         }
 
         .nav-btn[data-cat]:hover {
             background: color-mix(in srgb, var(--cat-color) 18%, var(--card-bg));
-            border-color: color-mix(in srgb, var(--cat-color) 48%, transparent);
+            border-color: color-mix(in srgb, var(--cat-color) 50%, transparent);
+            border-left-color: var(--cat-color);
             color: #fff;
         }
 
         .nav-btn[data-cat].active {
-            background: color-mix(in srgb, var(--cat-color) 24%, var(--card-bg));
-            border-color: color-mix(in srgb, var(--cat-color) 70%, transparent);
+            background: color-mix(in srgb, var(--cat-color) 25%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 75%, transparent);
+            border-left-color: var(--cat-color);
             color: #fff;
             font-weight: 600;
         }
@@ -196,7 +222,7 @@
         }
 
         .nav-btn[data-cat] .nav-count {
-            color: color-mix(in srgb, var(--cat-color) 75%, #e2e8f0);
+            color: color-mix(in srgb, var(--cat-color) 78%, #e2e8f0);
         }
 
         .content-area {
@@ -257,8 +283,13 @@
             margin-bottom: 16px;
         }
 
+        .digest-box[data-cat] {
+            border-left-color: var(--cat-color);
+        }
+
         .digest-header {
             display: flex;
+            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
             gap: 8px;
@@ -271,6 +302,10 @@
             text-transform: uppercase;
             letter-spacing: 0.5px;
             color: var(--accent);
+        }
+
+        .digest-box[data-cat] .digest-title {
+            color: var(--cat-color);
         }
 
         .digest-list {
@@ -291,9 +326,14 @@
             gap: 14px;
             background: var(--card-bg);
             border: 1px solid var(--border);
+            border-left-width: 3px;
             border-radius: 10px;
             padding: 14px 16px;
             margin-bottom: 10px;
+        }
+
+        .news-card[data-cat] {
+            border-left-color: var(--cat-color);
         }
 
         .news-card:hover {
@@ -312,6 +352,14 @@
             font-size: 0.78rem;
             color: var(--muted);
             margin-bottom: 5px;
+        }
+
+        .news-cat-pill {
+            font-weight: 600;
+        }
+
+        .news-card[data-cat] .news-cat-pill {
+            color: var(--cat-color);
         }
 
         .news-title {
@@ -335,14 +383,37 @@
             color: var(--text-older);
         }
 
+        .news-thumb-link {
+            flex-shrink: 0;
+            display: block;
+        }
+
         .news-thumb {
-            width: 124px;
-            height: 84px;
+            width: 128px;
+            height: 86px;
             object-fit: cover;
             border-radius: 8px;
             border: 1px solid var(--border);
-            flex-shrink: 0;
-            background: rgba(15, 23, 42, 0.6);
+            background: rgba(15, 23, 42, 0.75);
+            display: block;
+        }
+
+        .news-thumb-badge {
+            width: 128px;
+            height: 86px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));
+            color: var(--accent);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6px;
         }
 
         /* Parem infotulp (235px) */
@@ -481,8 +552,9 @@
         }
 
         @media (max-width: 560px) {
-            .news-thumb {
-                width: 92px;
+            .news-thumb,
+            .news-thumb-badge {
+                width: 96px;
                 height: 68px;
             }
         }
@@ -506,7 +578,7 @@
     </header>
 
     <div class="app-layout">
-        <!-- Vasak veerg: kategooriad -->
+        <!-- Vasak veerg: Eesti ja Tartu uudiste plokid -->
         <aside class="sidebar" id="sidebar-nav" aria-label="Kategooriad"></aside>
 
         <!-- Keskmine veerg: kõige laiem uudisteala -->
@@ -521,8 +593,8 @@
 
             <section class="digest-box hidden" id="digest-box">
                 <div class="digest-header">
-                    <span class="digest-title" id="digest-title">Päeva lühikokkuvõte</span>
-                    <button class="btn-pill" id="digest-toggle-btn" onclick="toggleDigestMode()">Näita kogu piirkonna ülevaadet</button>
+                    <span class="digest-title" id="digest-title">AI päeva lühikokkuvõte</span>
+                    <button class="btn-pill" id="digest-toggle-btn" onclick="toggleDigestMode()">Näita kogu ploki ülevaadet</button>
                 </div>
                 <ul class="digest-list" id="digest-list"></ul>
             </section>
@@ -583,6 +655,22 @@
     <script>
         const VAT_MULTIPLIER = 1.24;
 
+        const CATEGORY_FALLBACK_IMAGES = {
+            "Poliitika": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=480&q=80",
+            "Majandus": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=480&q=80",
+            "Teadus": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=480&q=80",
+            "Kultuur": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=480&q=80",
+            "Sport": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=480&q=80",
+            "Välismaailm": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=480&q=80",
+            "Meelelahutus": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=480&q=80",
+            "Varia": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
+            "Haridus": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=480&q=80",
+            "Liiklus": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=480&q=80",
+            "Üritused": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=480&q=80"
+        };
+
+        const DEFAULT_FALLBACK_IMAGE = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80";
+
         let appData = {
             updated_at: "",
             articles: [],
@@ -617,6 +705,14 @@
             } catch {
                 return false;
             }
+        }
+
+        function resolveArticleImage(item) {
+            const rawImg = item.image || item.image_url || item.thumbnail || item.img || "";
+            if (rawImg && isSafeUrl(rawImg)) {
+                return rawImg;
+            }
+            return CATEGORY_FALLBACK_IMAGES[item.category] || DEFAULT_FALLBACK_IMAGE;
         }
 
         function getTallinnDateKey(dateInput) {
@@ -655,6 +751,15 @@
             window.history.replaceState(null, "", encoded ? `#${encoded}` : window.location.pathname + window.location.search);
         }
 
+        function getActiveBlockLabel() {
+            const scopeLabel = state.scope === "eesti"
+                ? "Eesti uudised"
+                : state.scope === "tartu"
+                    ? "Tartu uudised"
+                    : "Kõik uudised";
+            return state.category === "Kõik" ? scopeLabel : `${scopeLabel} — ${state.category}`;
+        }
+
         function getFilteredArticles() {
             const q = state.searchQuery.trim().toLowerCase();
             return (appData.articles || [])
@@ -671,11 +776,36 @@
                 .sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
         }
 
+        function buildBlockDigest(blockArticles, blockLabel) {
+            if (!Array.isArray(blockArticles) || blockArticles.length === 0) {
+                return {
+                    highlights: [],
+                    overview: ""
+                };
+            }
+
+            const highlights = blockArticles
+                .slice(0, 5)
+                .map(item => {
+                    const title = (item.title || "").trim();
+                    const source = (item.source || "").trim();
+                    return source ? `${title} (${source})` : title;
+                })
+                .filter(Boolean);
+
+            const sources = [...new Set(blockArticles.map(a => (a.source || "").trim()).filter(Boolean))];
+            const sourceText = sources.length ? `Allikad: ${sources.slice(0, 4).join(", ")}.` : "";
+            const leadTitles = blockArticles.slice(0, 3).map(a => `„${(a.title || "").trim()}”`).filter(Boolean);
+            const overview = `Plokis „${blockLabel}” on kokku ${blockArticles.length} uudist. ${sourceText} ${leadTitles.length ? `Fookuses on teemad: ${leadTitles.join(", ")}.` : ""}`.trim();
+
+            return { highlights, overview };
+        }
+
         function renderSidebar() {
             const navEl = document.getElementById("sidebar-nav");
             const articles = appData.articles || [];
 
-            const eestiCats = ["Kõik", "Poliitika", "Majandus", "Teadus", "Kultuur", "Sport", "Välismaailm"];
+            const eestiCats = ["Kõik", "Poliitika", "Majandus", "Teadus", "Kultuur", "Sport", "Välismaailm", "Meelelahutus", "Varia"];
             const tartuCats = ["Kõik", "Poliitika", "Kultuur", "Haridus", "Liiklus", "Üritused"];
 
             const countFor = (scope, cat) => {
@@ -717,13 +847,22 @@
             `;
         }
 
-        function renderDigest() {
+        function renderDigest(blockArticles = getFilteredArticles()) {
             const box = document.getElementById("digest-box");
+            const titleEl = document.getElementById("digest-title");
             const listEl = document.getElementById("digest-list");
             const toggleBtn = document.getElementById("digest-toggle-btn");
-            const digest = appData.digest || {};
-            const highlights = Array.isArray(digest.highlights) ? digest.highlights : [];
-            const overview = digest.regional_overview || "";
+
+            const blockLabel = getActiveBlockLabel();
+            const digest = buildBlockDigest(blockArticles, blockLabel);
+            const highlights = digest.highlights;
+            const overview = digest.overview;
+
+            if (state.category !== "Kõik") {
+                box.setAttribute("data-cat", state.category);
+            } else {
+                box.removeAttribute("data-cat");
+            }
 
             if (!highlights.length && !overview) {
                 box.classList.add("hidden");
@@ -731,11 +870,13 @@
             }
 
             box.classList.remove("hidden");
+            titleEl.textContent = `AI päeva lühikokkuvõte — ${blockLabel}`;
+
             if (state.digestOverview && overview) {
-                toggleBtn.textContent = "Näita päeva lühikokkuvõtet";
+                toggleBtn.textContent = "Näita ploki lühikokkuvõtet";
                 listEl.innerHTML = `<li>${escapeHtml(overview)}</li>`;
             } else {
-                toggleBtn.textContent = "Näita kogu piirkonna ülevaadet";
+                toggleBtn.textContent = "Näita kogu ploki ülevaadet";
                 listEl.innerHTML = highlights.map(h => `<li>${escapeHtml(h)}</li>`).join("");
             }
         }
@@ -748,12 +889,14 @@
 
             todayBtn.classList.toggle("active", state.todayOnly);
 
-            const scopeLabel = state.scope === "eesti" ? "Eesti uudised" : state.scope === "tartu" ? "Tartu uudised" : "Kõik uudised";
-            titleEl.textContent = state.category === "Kõik" ? scopeLabel : `${scopeLabel} — ${state.category}`;
+            const blockLabel = getActiveBlockLabel();
+            titleEl.textContent = blockLabel;
 
             const filtered = getFilteredArticles();
             const todayCount = filtered.filter(a => isTodayTallinn(a.published_at)).length;
             subEl.textContent = `Kokku ${filtered.length} kirjet (neist täna ${todayCount})`;
+
+            renderDigest(filtered);
 
             if (!filtered.length) {
                 listEl.innerHTML = `<div class="news-card"><p class="news-summary">Valitud filtritele vastavaid uudiseid ei leitud.</p></div>`;
@@ -762,13 +905,16 @@
 
             listEl.innerHTML = filtered.map(item => {
                 const safeLink = isSafeUrl(item.link) ? escapeHtml(item.link) : "#";
-                const rawImg = item.image || item.image_url || item.thumbnail || item.img || "";
-                const safeImg = rawImg && isSafeUrl(rawImg) ? escapeHtml(rawImg) : "";
-                const metaLeft = `${escapeHtml(item.category || "")} · ${escapeHtml(item.source || "")}`;
+                const safeImg = escapeHtml(resolveArticleImage(item));
+                const badgeText = escapeHtml(item.category || item.source || "Uudis");
+                const catAttr = item.category ? `data-cat="${escapeHtml(item.category)}"` : "";
+                const catPart = item.category ? `<span class="news-cat-pill">${escapeHtml(item.category)}</span>` : "";
+                const srcPart = item.source ? `<span>${escapeHtml(item.source)}</span>` : "";
+                const metaLeft = [catPart, srcPart].filter(Boolean).join(" · ");
                 const metaRight = escapeHtml(item.published_raw || "");
 
                 return `
-                    <article class="news-card">
+                    <article class="news-card" ${catAttr}>
                         <div class="news-card-body">
                             <div class="news-meta">
                                 <span>${metaLeft}</span>
@@ -779,17 +925,15 @@
                             </h3>
                             ${item.summary ? `<p class="news-summary">${escapeHtml(item.summary)}</p>` : ""}
                         </div>
-                        ${safeImg ? `
-                            <a href="${safeLink}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-                                <img
-                                    class="news-thumb"
-                                    src="${safeImg}"
-                                    alt=""
-                                    loading="lazy"
-                                    onerror="this.parentElement.remove()"
-                                />
-                            </a>
-                        ` : ""}
+                        <a class="news-thumb-link" href="${safeLink}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img
+                                class="news-thumb"
+                                src="${safeImg}"
+                                alt=""
+                                loading="lazy"
+                                onerror="this.outerHTML='<div class=&quot;news-thumb-badge&quot;>${badgeText}</div>'"
+                            />
+                        </a>
                     </article>
                 `;
             }).join("");
@@ -802,7 +946,6 @@
                 : "Andmed laaditud";
 
             renderSidebar();
-            renderDigest();
             renderNews();
             renderFuelCard(appData.fuel_prices);
             renderElectricityCard(electricitySlots);
