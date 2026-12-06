@@ -109,7 +109,7 @@
         .nav-list {
             display: flex;
             flex-direction: column;
-            gap: 4px;
+            gap: 5px;
         }
 
         .nav-btn {
@@ -119,36 +119,84 @@
             gap: 8px;
             width: 100%;
             padding: 7px 10px;
-            border: 1px solid transparent;
+            border: 1px solid var(--border);
             border-radius: 8px;
-            background: transparent;
+            background: var(--card-bg);
             color: var(--text-older);
             font-size: 0.86rem;
             text-align: left;
             cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
         }
 
         .nav-btn:hover {
             background: var(--card-hover);
+            border-color: rgba(148, 163, 184, 0.32);
         }
 
         .nav-btn.active {
             background: var(--accent-soft);
-            border-color: rgba(56, 189, 248, 0.35);
+            border-color: rgba(56, 189, 248, 0.45);
+            color: #fff;
+            font-weight: 600;
+        }
+
+        /* Kategooriate värvipalett */
+        .nav-btn[data-cat="Poliitika"]   { --cat-color: #60a5fa; }
+        .nav-btn[data-cat="Majandus"]    { --cat-color: #34d399; }
+        .nav-btn[data-cat="Teadus"]      { --cat-color: #a78bfa; }
+        .nav-btn[data-cat="Kultuur"]     { --cat-color: #f472b6; }
+        .nav-btn[data-cat="Sport"]       { --cat-color: #fb923c; }
+        .nav-btn[data-cat="Välismaailm"] { --cat-color: #38bdf8; }
+        .nav-btn[data-cat="Haridus"]     { --cat-color: #facc15; }
+        .nav-btn[data-cat="Liiklus"]     { --cat-color: #f87171; }
+        .nav-btn[data-cat="Üritused"]    { --cat-color: #2dd4bf; }
+
+        .nav-btn[data-cat] {
+            background: color-mix(in srgb, var(--cat-color) 11%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 28%, transparent);
+        }
+
+        .nav-btn[data-cat]:hover {
+            background: color-mix(in srgb, var(--cat-color) 18%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 48%, transparent);
+            color: #fff;
+        }
+
+        .nav-btn[data-cat].active {
+            background: color-mix(in srgb, var(--cat-color) 24%, var(--card-bg));
+            border-color: color-mix(in srgb, var(--cat-color) 70%, transparent);
             color: #fff;
             font-weight: 600;
         }
 
         .nav-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
+        }
+
+        .nav-btn[data-cat] .nav-label::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            background: var(--cat-color);
+            box-shadow: 0 0 0 3px color-mix(in srgb, var(--cat-color) 22%, transparent);
         }
 
         .nav-count {
             font-size: 0.72rem;
             color: var(--muted);
             white-space: nowrap;
+        }
+
+        .nav-btn[data-cat] .nav-count {
+            color: color-mix(in srgb, var(--cat-color) 75%, #e2e8f0);
         }
 
         .content-area {
@@ -612,8 +660,9 @@
 
             const makeBtn = (label, scope, cat) => {
                 const active = state.scope === scope && state.category === cat;
+                const catAttr = cat !== "Kõik" ? `data-cat="${escapeHtml(cat)}"` : "";
                 return `
-                    <button type="button" class="nav-btn ${active ? "active" : ""}" onclick="selectView('${escapeHtml(scope)}', '${escapeHtml(cat)}')">
+                    <button type="button" class="nav-btn ${active ? "active" : ""}" ${catAttr} onclick="selectView('${escapeHtml(scope)}', '${escapeHtml(cat)}')">
                         <span class="nav-label">${escapeHtml(label)}</span>
                         <span class="nav-count">${countFor(scope, cat)}</span>
                     </button>
