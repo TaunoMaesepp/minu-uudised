@@ -475,32 +475,41 @@ def get_estonia_electricity_price(existing_data):
     }
 
 
-def _extract_tanklad_price(plain_text, fuel_label):
-    match = re.search(
-        rf"(?<![a-zA-Z0-9]){re.escape(fuel_label)}(?![a-zA-Z0-9])[^\d]{{0,35}}(\d+[.,]\d{{2,3}})\s*€\s*/\s*l",
-        plain_text,
-        flags=re.I,
-    )
-    if not match:
-        return ""
-    return match.group(1).replace(",", ".")
+def _extract_fuel_price(plain_text, fuel_labels):
+    for label in fuel_labels:
+        patterns = [
+            rf"(?<![a-zA-Z0-9]){re.escape(label)}(?![a-zA-Z0-9])[^\d]{{0,40}}(\d+[.,]\d{{2,3}})\s*(?:€|eur)\s*/\s*l",
+            rf"(?<![a-zA-Z0-9]){re.escape(label)}(?![a-zA-Z0-9])[^\d]{{0,25}}(\d+[.,]\d{{2,3}})",
+        ]
+        for pattern in patterns:
+            match = re.search(pattern, plain_text, flags=re.I)
+            if match:
+                val_str = match.group(1).replace(",", ".")
+                try:
+                    num = float(val_str)
+                    if 0.80 <= num <= 4.00:
+                        return f"{num:.3f}".rstrip("0").rstrip(".") if len(val_str.split(".")[-1]) == 3 else f"{num:.2f}"
+                except ValueError:
+                    continue
+    return ""
 
 
 def get_tartu_fuel_prices(existing_data):
     now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
     previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
 
-    tanklad_urls = [
-        "https://tanklad.ee/tanklad/tartu",
-        "https://tanklad.ee/",
+    sources = [
+        ("https://autoportaal.ee/et/kutusehinnad/tartu", "Autoportaal.ee"),
+        ("https://tanklad.ee/tanklad/tartu", "Tanklad.ee"),
+        ("https://tanklad.ee/", "Tanklad.ee"),
     ]
 
-    for url in tanklad_urls:
+    for url, source_name in sources:
         try:
             raw_html = fetch_url_text(url, timeout=12)
             plain_text = clean_text(raw_html)
-            p95 = _extract_tanklad_price(plain_text, "95")
-            p_diesel = _extract_tanklad_price(plain_text, "Diisel")
+            p95 = _extract_fuel_price(plain_text, ["Bensiin 95", "95"])
+            p_diesel = _extract_fuel_price(plain_text, ["Diisel", "D"])
 
             if p95 and p_diesel:
                 return {
@@ -508,7 +517,7 @@ def get_tartu_fuel_prices(existing_data):
                     "bensiin_95": p95,
                     "diisel": p_diesel,
                     "unit": "€/l",
-                    "source": "Tanklad.ee",
+                    "source": source_name,
                     "updated_at": now_str,
                 }
         except Exception as exc:
@@ -523,7 +532,7 @@ def get_tartu_fuel_prices(existing_data):
             "bensiin_95": previous_fuel.get("bensiin_95", "--"),
             "diisel": previous_fuel.get("diisel", "--"),
             "unit": previous_fuel.get("unit", "€/l"),
-            "source": previous_fuel.get("source", "Tanklad.ee"),
+            "source": previous_fuel.get("source", "Autoportaal.ee"),
             "updated_at": previous_fuel.get("updated_at", now_str),
         }
 
@@ -532,7 +541,7 @@ def get_tartu_fuel_prices(existing_data):
         "bensiin_95": "--",
         "diisel": "--",
         "unit": "€/l",
-        "source": "Tanklad.ee",
+        "source": "Autoportaal.ee",
         "updated_at": now_str,
     }
 
