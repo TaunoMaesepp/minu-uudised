@@ -3,6 +3,7 @@ import html as html_lib
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
@@ -82,7 +83,7 @@ CATEGORY_KEYWORDS = {
         "voistlus", "võistlus", "voistlused", "võistlused", "medal", "staadion", "liiga"
     ],
     "Välismaailm": [
-        "ukraina", "venemaa", "venemaa", "moskva", "kiiev", "usa",
+        "ukraina", "venemaa", "moskva", "kiiev", "usa",
         "ameerika uhendriigid", "ameerika ühendriigid", "valge maja", "hiina",
         "peking", "rootsi", "soome", "lati", "läti", "leedu", "poola",
         "saksamaa", "prantsusmaa", "suurbritannia", "lahis-ida", "lähis-ida",
@@ -407,6 +408,76 @@ def deduplicate_shared_images(items):
             item["image"] = ""
 
 
+def get_estonia_electricity_price(existing_data):
+    now_et = datetime.datetime.now(ESTONIA_TZ)
+    now_str = now_et.strftime("%d.%m.%Y %H:%M")
+    previous_elec = existing_data.get("electricity_price") if isinstance(existing_data, dict) else None
+
+    try:
+        start_utc = (now_et - datetime.timedelta(hours=2)).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        end_utc = (now_et + datetime.timedelta(hours=2)).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        query = urllib.parse.urlencode({"start": start_utc, "end": end_utc})
+        api_url = f"https://dashboard.elering.ee/api/nps/price?{query}"
+
+        raw_json = fetch_url_text(api_url, timeout=10)
+        parsed = json.loads(raw_json)
+        ee_list = parsed.get("data", {}).get("ee", []) if isinstance(parsed, dict) else []
+
+        now_ts = int(now_et.timestamp())
+        chosen = None
+        best_diff = None
+
+        for row in ee_list:
+            if not isinstance(row, dict) or row.get("price") is None:
+                continue
+            ts = row.get("timestamp")
+            if isinstance(ts, (int, float)):
+                diff = abs(int(ts) - now_ts)
+                if best_diff is None or diff < best_diff:
+                    best_diff = diff
+                    chosen = row
+
+        if chosen is None and ee_list:
+            chosen = ee_list[-1]
+
+        if chosen and chosen.get("price") is not None:
+            mwh_price = float(chosen["price"])
+            kwh_price = mwh_price / 1000.0
+            cents_per_kwh = mwh_price / 10.0
+            return {
+                "region": "Eesti (NP)",
+                "price_mwh": round(mwh_price, 2),
+                "price_kwh": round(kwh_price, 4),
+                "price_senti_kwh": round(cents_per_kwh, 2),
+                "unit": "EUR/MWh",
+                "source": "Elering / Nord Pool",
+                "updated_at": now_str,
+            }
+    except Exception as exc:
+        print(f"[warn] Elektrihinna automaatne lugemine ebaonnestus: {exc}")
+
+    if isinstance(previous_elec, dict) and previous_elec.get("price_mwh") is not None:
+        return {
+            "region": previous_elec.get("region", "Eesti (NP)"),
+            "price_mwh": previous_elec.get("price_mwh", "--"),
+            "price_kwh": previous_elec.get("price_kwh", "--"),
+            "price_senti_kwh": previous_elec.get("price_senti_kwh", "--"),
+            "unit": previous_elec.get("unit", "EUR/MWh"),
+            "source": previous_elec.get("source", "Elering / Nord Pool"),
+            "updated_at": previous_elec.get("updated_at", now_str),
+        }
+
+    return {
+        "region": "Eesti (NP)",
+        "price_mwh": "--",
+        "price_kwh": "--",
+        "price_senti_kwh": "--",
+        "unit": "EUR/MWh",
+        "source": "Elering / Nord Pool",
+        "updated_at": now_str,
+    }
+
+
 def get_tartu_fuel_prices(existing_data):
     now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
     previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
@@ -462,83 +533,3 @@ def enrich_with_gemini(articles):
             method="POST",
         )
         with urllib.request.urlopen(req, timeout=20) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-            text = body["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(text)
-            highlights = [str(x).strip() for x in parsed.get("highlights", []) if str(x).strip()][:5]
-            overview = str(parsed.get("regional_overview", "")).strip()
-            return {
-                "highlights": highlights or fallback_highlights,
-                "regional_overview": overview or "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates.",
-            }
-    except Exception as exc:
-        print(f"[warn] Gemini kokkuvotte loomine ebaonnestus: {exc}")
-        return {
-            "highlights": fallback_highlights,
-            "regional_overview": "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates.",
-        }
-
-
-def load_existing_json(path):
-    if not os.path.exists(path):
-        return {}
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data if isinstance(data, dict) else {}
-    except Exception:
-        return {}
-
-
-def main():
-    existing = load_existing_json(OUTPUT_FILE)
-    now_et = datetime.datetime.now(ESTONIA_TZ)
-
-    all_items = []
-    seen_links = set()
-
-    for feed in RSS_FEEDS:
-        try:
-            xml_text = fetch_url_text(feed["url"])
-            parsed_items = parse_rss_items(xml_text, feed)
-            for item in parsed_items:
-                if item["link"] not in seen_links:
-                    seen_links.add(item["link"])
-                    all_items.append(item)
-        except Exception as exc:
-            print(f"[warn] Voog ebaonnestus ({feed['source']}): {exc}")
-
-    for ev in fetch_tartu_events():
-        if ev["link"] not in seen_links:
-            seen_links.add(ev["link"])
-            all_items.append(ev)
-
-    og_fetches = 0
-    for item in all_items:
-        if not item.get("image") and item.get("link") and og_fetches < 45:
-            og_fetches += 1
-            og_img = extract_article_og_image(item["link"])
-            if og_img:
-                item["image"] = og_img
-
-    deduplicate_shared_images(all_items)
-
-    digest = enrich_with_gemini(all_items)
-    fuel_prices = get_tartu_fuel_prices(existing)
-
-    output_payload = {
-        "updated_at": now_et.strftime("%d.%m.%Y %H:%M"),
-        "updated_iso": now_et.isoformat(),
-        "articles": all_items,
-        "digest": digest,
-        "fuel_prices": fuel_prices,
-    }
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(output_payload, f, ensure_ascii=False, indent=2)
-
-    print(f"Salvestatud {len(all_items)} kirjet faili {OUTPUT_FILE} ({output_payload['updated_at']}).")
-
-
-if __name__ == "__main__":
-    main()
