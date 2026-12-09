@@ -494,6 +494,36 @@
             margin-top: 4px;
         }
 
+        .elec-chart-wrap {
+            margin-top: 9px;
+            padding-top: 8px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .elec-chart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.68rem;
+            color: var(--muted);
+            margin-bottom: 4px;
+        }
+
+        .elec-chart-svg {
+            width: 100%;
+            height: 54px;
+            display: block;
+            overflow: visible;
+        }
+
+        .elec-chart-footer {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.66rem;
+            color: var(--muted);
+            margin-top: 3px;
+        }
+
         .fuel-rows {
             display: flex;
             flex-direction: column;
@@ -630,6 +660,19 @@
                         <div class="info-sub" id="elec-minmax">Min -- · Max --</div>
                     </div>
                 </div>
+                <div class="elec-chart-wrap" id="elec-chart-wrap">
+                    <div class="elec-chart-header">
+                        <span>Viimased 30 päeva</span>
+                        <span id="elec-30d-range">--</span>
+                    </div>
+                    <svg class="elec-chart-svg" id="elec-30d-svg" viewBox="0 0 205 54" preserveAspectRatio="none" aria-label="Elektrihinna graafik viimase 30 päeva jooksul">
+                        <text x="102.5" y="30" text-anchor="middle" fill="#94a3b8" font-size="9">Laadin graafikut...</text>
+                    </svg>
+                    <div class="elec-chart-footer">
+                        <span id="elec-30d-start">-30p</span>
+                        <span id="elec-30d-end">Täna</span>
+                    </div>
+                </div>
             </section>
 
             <section class="info-card" id="fuel-widget">
@@ -693,6 +736,7 @@
         };
 
         let electricitySlots = [];
+        let electricity30dDaily = [];
 
         function escapeHtml(str) {
             return String(str ?? "")
@@ -979,6 +1023,94 @@
             return finalCents.toFixed(2);
         }
 
+        function buildDailySeriesFromSlots(slots) {
+            const byDay = new Map();
+            for (const slot of slots) {
+                const ts = Number(slot?.timestamp);
+                const priceMwh = Number(slot?.price);
+                if (!Number.isFinite(ts) || !Number.isFinite(priceMwh)) continue;
+                const dayKey = getTallinnDateKey(ts * 1000);
+                if (!dayKey) continue;
+                const entry = byDay.get(dayKey) || { day: dayKey, sumMwh: 0, count: 0 };
+                entry.sumMwh += priceMwh;
+                entry.count += 1;
+                byDay.set(dayKey, entry);
+            }
+
+            return [...byDay.values()]
+                .sort((a, b) => a.day.localeCompare(b.day))
+                .slice(-30)
+                .map(d => ({
+                    day: d.day,
+                    avgMwh: d.sumMwh / d.count
+                }));
+        }
+
+        function renderElectricity30dChart() {
+            const svg = document.getElementById("elec-30d-svg");
+            const rangeEl = document.getElementById("elec-30d-range");
+            const startEl = document.getElementById("elec-30d-start");
+            const endEl = document.getElementById("elec-30d-end");
+
+            if (!svg) return;
+
+            if (!Array.isArray(electricity30dDaily) || electricity30dDaily.length < 2) {
+                svg.innerHTML = `<text x="102.5" y="30" text-anchor="middle" fill="#94a3b8" font-size="9">30p graafik pole saadaval</text>`;
+                if (rangeEl) rangeEl.textContent = "--";
+                return;
+            }
+
+            const vals = electricity30dDaily
+                .map(d => {
+                    const c = Number(formatCentsPerKwh(d.avgMwh));
+                    return { day: d.day, cents: Number.isFinite(c) ? c : 0 };
+                });
+
+            const minVal = Math.min(...vals.map(v => v.cents));
+            const maxVal = Math.max(...vals.map(v => v.cents));
+            const span = maxVal - minVal || 1;
+
+            const width = 205;
+            const height = 54;
+            const padX = 2;
+            const padTop = 6;
+            const padBottom = 6;
+            const usableW = width - padX * 2;
+            const usableH = height - padTop - padBottom;
+
+            const coords = vals.map((v, idx) => {
+                const x = padX + (idx / (vals.length - 1)) * usableW;
+                const norm = (v.cents - minVal) / span;
+                const y = padTop + (1 - norm) * usableH;
+                return { x: Number(x.toFixed(1)), y: Number(y.toFixed(1)), day: v.day, cents: v.cents };
+            });
+
+            const linePoints = coords.map(c => `${c.x},${c.y}`).join(" ");
+            const areaPoints = `${coords[0].x},${height - padBottom} ${linePoints} ${coords[coords.length - 1].x},${height - padBottom}`;
+
+            svg.innerHTML = `
+                <defs>
+                    <linearGradient id="elec30dGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02" />
+                    </linearGradient>
+                </defs>
+                <line x1="0" y1="${height - padBottom}" x2="${width}" y2="${height - padBottom}" stroke="rgba(148,163,184,0.18)" stroke-width="1" />
+                <polygon points="${areaPoints}" fill="url(#elec30dGrad)" />
+                <polyline points="${linePoints}" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+            `;
+
+            if (rangeEl) {
+                rangeEl.textContent = `${minVal.toFixed(1)}–${maxVal.toFixed(1)} s/kWh`;
+            }
+            if (startEl) {
+                startEl.textContent = vals[0].day.slice(5);
+            }
+            if (endEl) {
+                endEl.textContent = vals[vals.length - 1].day.slice(5);
+            }
+        }
+
         function renderElectricityWidget() {
             const nowEl = document.getElementById("elec-now");
             const avgEl = document.getElementById("elec-avg");
@@ -1020,6 +1152,7 @@
                 minMaxEl.textContent = (minFormatted !== null && maxFormatted !== null)
                     ? `Min ${minFormatted} · Max ${maxFormatted}`
                     : "Min -- · Max --";
+                renderElectricity30dChart();
                 return;
             }
 
@@ -1029,29 +1162,36 @@
                 nowEl.textContent = nowFormatted !== null ? `${nowFormatted} s/kWh` : "-- s/kWh";
                 avgEl.textContent = fallbackElec.source ? `Allikas: ${fallbackElec.source}` : "Nord Pool EE";
                 minMaxEl.textContent = fallbackElec.updated_at ? `Uuendatud: ${fallbackElec.updated_at}` : "Eesti börsihind";
+                renderElectricity30dChart();
                 return;
             }
 
             nowEl.textContent = "-- s/kWh";
             avgEl.textContent = "Keskmine: --";
             minMaxEl.textContent = "Min -- · Max --";
+            renderElectricity30dChart();
         }
 
         async function loadElectricityPrices() {
             try {
                 const now = new Date();
-                const start = new Date(now.getTime() - 12 * 3600 * 1000).toISOString();
-                const end = new Date(now.getTime() + 12 * 3600 * 1000).toISOString();
-                const url = `https://dashboard.elering.ee/api/nps/price?start=${encodeURIComponent(start)}&end=${encodeURIComponent(end)}`;
+                const start30d = new Date(now.getTime() - 30 * 24 * 3600 * 1000).toISOString();
+                const endNow = new Date(now.getTime() + 24 * 3600 * 1000).toISOString();
+                const url = `https://dashboard.elering.ee/api/nps/price?start=${encodeURIComponent(start30d)}&end=${encodeURIComponent(endNow)}`;
                 const res = await fetch(url, { cache: "no-store" });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 const json = await res.json();
                 const ee = json?.data?.ee;
                 if (Array.isArray(ee) && ee.length > 0) {
-                    electricitySlots = ee.filter(x => x && typeof x.price === "number" && Number.isFinite(x.price));
+                    const valid = ee.filter(x => x && typeof x.price === "number" && Number.isFinite(x.price));
+                    electricity30dDaily = buildDailySeriesFromSlots(valid);
+
+                    const cutoff24h = Math.floor(now.getTime() / 1000) - 24 * 3600;
+                    const recent24h = valid.filter(x => Number(x.timestamp) >= cutoff24h);
+                    electricitySlots = recent24h.length > 0 ? recent24h : valid.slice(-96);
                 }
             } catch {
-                // Kui otsepäring brauserist ei õnnestu, kasutatakse news.json varuväärtust
+                // Kui otsepäring brauserist ei õnnestu, kasutatakse olemasolevat/varuväärtust
             }
             renderElectricityWidget();
         }
