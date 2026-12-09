@@ -475,17 +475,55 @@ def get_estonia_electricity_price(existing_data):
     }
 
 
+def _extract_tanklad_price(plain_text, fuel_label):
+    match = re.search(
+        rf"(?<![a-zA-Z0-9]){re.escape(fuel_label)}(?![a-zA-Z0-9])[^\d]{{0,35}}(\d+[.,]\d{{2,3}})\s*€\s*/\s*l",
+        plain_text,
+        flags=re.I,
+    )
+    if not match:
+        return ""
+    return match.group(1).replace(",", ".")
+
+
 def get_tartu_fuel_prices(existing_data):
     now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
     previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
 
-    if isinstance(previous_fuel, dict) and (previous_fuel.get("bensiin_95") or previous_fuel.get("diisel")):
+    tanklad_urls = [
+        "https://tanklad.ee/tanklad/tartu",
+        "https://tanklad.ee/",
+    ]
+
+    for url in tanklad_urls:
+        try:
+            raw_html = fetch_url_text(url, timeout=12)
+            plain_text = clean_text(raw_html)
+            p95 = _extract_tanklad_price(plain_text, "95")
+            p_diesel = _extract_tanklad_price(plain_text, "Diisel")
+
+            if p95 and p_diesel:
+                return {
+                    "region": "Tartu",
+                    "bensiin_95": p95,
+                    "diisel": p_diesel,
+                    "unit": "€/l",
+                    "source": "Tanklad.ee",
+                    "updated_at": now_str,
+                }
+        except Exception as exc:
+            print(f"[warn] Kutusehindade lugemine ebaonnestus ({url}): {exc}")
+
+    if isinstance(previous_fuel, dict) and (
+        (previous_fuel.get("bensiin_95") and previous_fuel.get("bensiin_95") != "--")
+        or (previous_fuel.get("diisel") and previous_fuel.get("diisel") != "--")
+    ):
         return {
             "region": "Tartu",
             "bensiin_95": previous_fuel.get("bensiin_95", "--"),
             "diisel": previous_fuel.get("diisel", "--"),
-            "unit": previous_fuel.get("unit", "EUR/l"),
-            "source": previous_fuel.get("source", "Ulevaade"),
+            "unit": previous_fuel.get("unit", "€/l"),
+            "source": previous_fuel.get("source", "Tanklad.ee"),
             "updated_at": previous_fuel.get("updated_at", now_str),
         }
 
@@ -493,8 +531,8 @@ def get_tartu_fuel_prices(existing_data):
         "region": "Tartu",
         "bensiin_95": "--",
         "diisel": "--",
-        "unit": "EUR/l",
-        "source": "Tartu ulevaade",
+        "unit": "€/l",
+        "source": "Tanklad.ee",
         "updated_at": now_str,
     }
 
