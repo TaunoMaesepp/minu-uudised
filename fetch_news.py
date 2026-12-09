@@ -12,14 +12,11 @@ ESTONIA_TZ = ZoneInfo("Europe/Tallinn")
 OUTPUT_FILE = "news.json"
 
 RSS_FEEDS = [
-    # Eesti uudised
     {"default_category": "Poliitika", "default_scope": "eesti", "source": "ERR", "url": "https://www.err.ee/rss"},
     {"default_category": "Teadus", "default_scope": "eesti", "source": "ERR Novaator", "url": "https://novaator.err.ee/rss"},
     {"default_category": "Kultuur", "default_scope": "eesti", "source": "ERR Kultuur", "url": "https://kultuur.err.ee/rss"},
     {"default_category": "Sport", "default_scope": "eesti", "source": "ERR Sport", "url": "https://sport.err.ee/rss"},
     {"default_category": "Meelelahutus", "default_scope": "eesti", "source": "ERR Menu", "url": "https://menu.err.ee/rss"},
-
-    # Tartu uudised (kui ametlik RSS on saadaval, voetakse ka see)
     {"default_category": "Poliitika", "default_scope": "tartu", "source": "Tartu", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
 ]
 
@@ -533,3 +530,85 @@ def enrich_with_gemini(articles):
             method="POST",
         )
         with urllib.request.urlopen(req, timeout=20) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+            text = body["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = json.loads(text)
+            highlights = [str(x).strip() for x in parsed.get("highlights", []) if str(x).strip()][:5]
+            overview = str(parsed.get("regional_overview", "")).strip()
+            return {
+                "highlights": highlights or fallback_highlights,
+                "regional_overview": overview or "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates.",
+            }
+    except Exception as exc:
+        print(f"[warn] Gemini kokkuvotte loomine ebaonnestus: {exc}")
+        return {
+            "highlights": fallback_highlights,
+            "regional_overview": "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates.",
+        }
+
+
+def load_existing_json(path):
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def main():
+    existing = load_existing_json(OUTPUT_FILE)
+    now_et = datetime.datetime.now(ESTONIA_TZ)
+
+    all_items = []
+    seen_links = set()
+
+    for feed in RSS_FEEDS:
+        try:
+            xml_text = fetch_url_text(feed["url"])
+            parsed_items = parse_rss_items(xml_text, feed)
+            for item in parsed_items:
+                if item["link"] not in seen_links:
+                    seen_links.add(item["link"])
+                    all_items.append(item)
+        except Exception as exc:
+            print(f"[warn] Voog ebaonnestus ({feed['source']}): {exc}")
+
+    for ev in fetch_tartu_events():
+        if ev["link"] not in seen_links:
+            seen_links.add(ev["link"])
+            all_items.append(ev)
+
+    og_fetches = 0
+    for item in all_items:
+        if not item.get("image") and item.get("link") and og_fetches < 45:
+            og_fetches += 1
+            og_img = extract_article_og_image(item["link"])
+            if og_img:
+                item["image"] = og_img
+
+    deduplicate_shared_images(all_items)
+
+    digest = enrich_with_gemini(all_items)
+    fuel_prices = get_tartu_fuel_prices(existing)
+    electricity_price = get_estonia_electricity_price(existing)
+
+    output_payload = {
+        "updated_at": now_et.strftime("%d.%m.%Y %H:%M"),
+        "updated_iso": now_et.isoformat(),
+        "articles": all_items,
+        "digest": digest,
+        "fuel_prices": fuel_prices,
+        "electricity_price": electricity_price,
+    }
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(output_payload, f, ensure_ascii=False, indent=2)
+
+    print(f"Salvestatud {len(all_items)} kirjet faili {OUTPUT_FILE} ({output_payload['updated_at']}).")
+
+
+if __name__ == "__main__":
+    main()
