@@ -12,20 +12,74 @@ OUTPUT_FILE = "news.json"
 
 RSS_FEEDS = [
     # Eesti uudised
-    {"category": "Poliitika", "scope": "eesti", "source": "ERR", "url": "https://www.err.ee/rss"},
-    {"category": "Majandus", "scope": "eesti", "source": "ERR Majandus", "url": "https://www.err.ee/rss"},
-    {"category": "Teadus", "scope": "eesti", "source": "ERR Novaator", "url": "https://novaator.err.ee/rss"},
-    {"category": "Kultuur", "scope": "eesti", "source": "ERR Kultuur", "url": "https://kultuur.err.ee/rss"},
-    {"category": "Sport", "scope": "eesti", "source": "ERR Sport", "url": "https://sport.err.ee/rss"},
-    {"category": "Välismaailm", "scope": "eesti", "source": "ERR Välismaa", "url": "https://www.err.ee/rss"},
-    {"category": "Meelelahutus", "scope": "eesti", "source": "ERR Menu", "url": "https://menu.err.ee/rss"},
-    {"category": "Varia", "scope": "eesti", "source": "ERR Elu", "url": "https://www.err.ee/rss"},
+    {"default_category": "Poliitika", "default_scope": "eesti", "source": "ERR", "url": "https://www.err.ee/rss"},
+    {"default_category": "Teadus", "default_scope": "eesti", "source": "ERR Novaator", "url": "https://novaator.err.ee/rss"},
+    {"default_category": "Kultuur", "default_scope": "eesti", "source": "ERR Kultuur", "url": "https://kultuur.err.ee/rss"},
+    {"default_category": "Sport", "default_scope": "eesti", "source": "ERR Sport", "url": "https://sport.err.ee/rss"},
+    {"default_category": "Meelelahutus", "default_scope": "eesti", "source": "ERR Menu", "url": "https://menu.err.ee/rss"},
 
-    # Tartu uudised
-    {"category": "Poliitika", "scope": "tartu", "source": "Tartu Linnavalitsus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Kultuur", "scope": "tartu", "source": "Tartu Kultuur", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Haridus", "scope": "tartu", "source": "Tartu Haridus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
-    {"category": "Liiklus", "scope": "tartu", "source": "Tartu Liiklus", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
+    # Tartu uudised (kui ametlik RSS on saadaval, voetakse ka see)
+    {"default_category": "Poliitika", "default_scope": "tartu", "source": "Tartu", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
+]
+
+CATEGORY_KEYWORDS = {
+    "Poliitika": [
+        "valitsus", "riigikogu", "minister", "peaminister", "president", "erakond",
+        "seadus", "eelnou", "eelnõu", "koalitsioon", "oppositsioon", "valimised",
+        "volikogu", "linnavalitsus", "maksu", "eelarve", "kaitsepolitsei", "kohus",
+        "ametnik", "poliitika", "riigikaitse", "nato", "euroopa liit"
+    ],
+    "Majandus": [
+        "majandus", "ettevote", "ettevõte", "pank", "hind", "hinnad", "turg",
+        "eksport", "import", "tootmine", "investeering", "töö", "too", "palk",
+        "inflatsioon", "euribor", "aktsia", "kinnisvara", "kaubandus", "laen",
+        "maks", "maksud", "energia", "elekter", "kutuse", "kütuse", "kasum", "kahjum"
+    ],
+    "Teadus": [
+        "teadus", "teadlased", "uuring", "uurimus", "ulikool", "ülikool", "kliima",
+        "kosmos", "meditsiin", "geen", "bioloogia", "fuusika", "füüsika", "tehnoloogia",
+        "tehisintellekt", "arheoloogia", "loodus", "liik", "avastus", "labor"
+    ],
+    "Kultuur": [
+        "kultuur", "teater", "muuseum", "naitus", "näitus", "kirjandus", "raamat",
+        "kunst", "film", "kino", "muusika", "orkester", "ooper", "arhitektuur",
+        "laulupidu", "keel", "rahvakultuur", "preemia", "stipendium"
+    ],
+    "Sport": [
+        "sport", "jalgpall", "korvpall", "suusatamine", "laskesuusatamine", "kergejoustik",
+        "kergejõustik", "tennis", "ralli", "olumpia", "olümpia", "koondis", "turniir",
+        "meistrivoistlused", "meistrivõistlused", "treener", "matš", "mats", "voistlus", "võistlus"
+    ],
+    "Välismaailm": [
+        "ukraina", "venemaa", "usa", "ameerika", "hiina", "euroopa", "rootsi",
+        "soome", "lati", "läti", "leedu", "poola", "saksamaa", "prantsusmaa",
+        "suurbritannia", "lahis-ida", "lähis-ida", "valismaa", "välismaa", "konflikt", "soda", "sõda"
+    ],
+    "Meelelahutus": [
+        "meelelahutus", "saade", "tele", "raadio", "staar", "kuulsus", "skandaal",
+        "konkurss", "eurovisioon", "nalja", "huumor", "elu", "suhted", "perekond"
+    ],
+    "Haridus": [
+        "haridus", "kool", "opetaja", "õpetaja", "opilane", "õpilane", "lasteaed",
+        "gymnaasium", "gümnaasium", "kutsekool", "ulikool", "ülikool", "tudeng",
+        "eksam", "vastuvott", "vastuvõtt", "oppekava", "õppekava"
+    ],
+    "Liiklus": [
+        "liiklus", "tee", "teed", "teetood", "teetööd", "tanav", "tänav", "sild",
+        "buss", "uhistransport", "ühistransport", "rong", "jalgratas", "kergliiklustee",
+        "avarii", "onkson", "õnnetus", "umberkorraldus", "ümberkorraldus", "parkimine", "ummik"
+    ],
+    "Üritused": [
+        "uritus", "üritus", "festival", "kontsert", "pidu", "laat", "etendus",
+        "konverents", "seminar", "matk", "jooks", "paev", "päev", "avatud", "programm"
+    ],
+}
+
+TARTU_KEYWORDS = [
+    "tartu", "tartumaa", "emajogi", "emajõgi", "raekoja plats", "toomemagi", "toomemägi",
+    "karlova", "supilinn", "annelinn", "ihaste", "veeriku", "tammelinn", "raadi",
+    "tartu ulikool", "tartu ülikool", "maaulikool", "maaülikool", "vanemuine",
+    "ahhaa", "erm", "eesti rahva muuseum", "kultuuriaken"
 ]
 
 
@@ -126,6 +180,37 @@ def extract_article_og_image(article_url):
     return ""
 
 
+def classify_item(title, summary, source, default_scope, default_category):
+    text = f"{title} {summary} {source}".lower()
+    src_lower = (source or "").lower()
+
+    scope = default_scope
+    if "tartu" in src_lower or "kultuuriaken" in src_lower or any(k in text for k in TARTU_KEYWORDS):
+        scope = "tartu"
+
+    allowed_cats = (
+        ["Poliitika", "Kultuur", "Haridus", "Liiklus", "Üritused"]
+        if scope == "tartu"
+        else ["Poliitika", "Majandus", "Teadus", "Kultuur", "Sport", "Välismaailm", "Meelelahutus", "Varia"]
+    )
+
+    scores = {}
+    for cat in allowed_cats:
+        kws = CATEGORY_KEYWORDS.get(cat, [])
+        score = sum(1 for kw in kws if kw in text)
+        if score > 0:
+            scores[cat] = score
+
+    if scores:
+        best_cat = max(scores.items(), key=lambda x: x[1])[0]
+        return scope, best_cat
+
+    if default_category in allowed_cats:
+        return scope, default_category
+
+    return scope, ("Üritused" if scope == "tartu" else "Varia")
+
+
 def parse_rss_items(xml_text, feed_cfg):
     items = []
     try:
@@ -147,12 +232,20 @@ def parse_rss_items(xml_text, feed_cfg):
         if not title or not link:
             continue
 
+        scope, category = classify_item(
+            title,
+            desc,
+            feed_cfg["source"],
+            feed_cfg.get("default_scope", "eesti"),
+            feed_cfg.get("default_category", "Varia"),
+        )
+
         items.append({
             "title": title,
             "link": link,
             "summary": desc[:260],
-            "category": feed_cfg["category"],
-            "scope": feed_cfg["scope"],
+            "category": category,
+            "scope": scope,
             "source": feed_cfg["source"],
             "published_raw": pub_date,
             "published_at": iso_now,
@@ -184,45 +277,42 @@ def fetch_tartu_events():
                 else ""
             )
             seen_urls.add(full_url)
+            scope, category = classify_item(clean_title, "Syndmus Tartus", "Kultuuriaken", "tartu", "Üritused")
             events.append({
                 "title": clean_title,
                 "link": full_url,
                 "summary": "Syndmus Tartus - Kultuuriaken",
-                "category": "Üritused",
-                "scope": "tartu",
+                "category": category,
+                "scope": scope,
                 "source": "Kultuuriaken",
                 "published_raw": "",
                 "published_at": now_et,
                 "image": img_url,
             })
-            if len(events) >= 12:
+            if len(events) >= 15:
                 break
     except Exception as exc:
         print(f"[warn] Tartu urituste lugemine ebaonnestus: {exc}")
     return events
 
 
+def deduplicate_shared_images(items):
+    """Eemaldab pildi-URL-id, mis korduvad mitmel eri uudisel (nt vaikepildid/logod)."""
+    counts = {}
+    for item in items:
+        img = (item.get("image") or "").strip()
+        if img:
+            counts[img] = counts.get(img, 0) + 1
+
+    for item in items:
+        img = (item.get("image") or "").strip()
+        if img and counts.get(img, 0) > 1:
+            item["image"] = ""
+
+
 def get_tartu_fuel_prices(existing_data):
     now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
     previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
-
-    try:
-        page_html = fetch_url_text("https://www.kutusehinnad.ee/", timeout=10)
-        tartu_match = re.search(r"Tartu[\s\S]{0,800}", page_html, flags=re.I)
-        if tartu_match:
-            block = clean_text(tartu_match.group(0))
-            prices = re.findall(r"\b1\.\d{3}\b", block)
-            if len(prices) >= 2:
-                return {
-                    "region": "Tartu",
-                    "bensiin_95": prices[0],
-                    "diisel": prices[1],
-                    "unit": "EUR/l",
-                    "source": "Kutusehinnad.ee",
-                    "updated_at": now_str,
-                }
-    except Exception as exc:
-        print(f"[warn] Tartu kutusehindade automaatne lugemine ebaonnestus: {exc}")
 
     if isinstance(previous_fuel, dict) and (previous_fuel.get("bensiin_95") or previous_fuel.get("diisel")):
         return {
@@ -262,7 +352,7 @@ def enrich_with_gemini(articles):
             "\"highlights\" (massiiv stringidest) ja \"regional_overview\" (string).\n\n"
             f"{sample_titles}"
         )
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
         payload = json.dumps({
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json"},
@@ -328,11 +418,13 @@ def main():
 
     og_fetches = 0
     for item in all_items:
-        if not item.get("image") and item.get("link") and og_fetches < 40:
+        if not item.get("image") and item.get("link") and og_fetches < 45:
             og_fetches += 1
             og_img = extract_article_og_image(item["link"])
             if og_img:
                 item["image"] = og_img
+
+    deduplicate_shared_images(all_items)
 
     digest = enrich_with_gemini(all_items)
     fuel_prices = get_tartu_fuel_prices(existing)
