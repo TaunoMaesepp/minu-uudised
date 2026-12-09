@@ -22,76 +22,81 @@ RSS_FEEDS = [
     {"default_category": "Poliitika", "default_scope": "tartu", "source": "Tartu", "url": "https://www.tartu.ee/et/uudised/rss.xml"},
 ]
 
+URL_CATEGORY_HINTS = [
+    (r"/majandus|/rahandus|/ari|/ettevotlus", "Majandus"),
+    (r"/sport|/jalgpall|/korvpall|/ralli|/suusatamine", "Sport"),
+    (r"/kultuur|/teater|/muusika|/kunst|/kirjandus", "Kultuur"),
+    (r"/teadus|/novaator|/loodus|/kosmos", "Teadus"),
+    (r"/valismaa|/maailm|/ukraina|/euroopa", "Välismaailm"),
+    (r"/menu|/meelelahutus|/elu|/saated", "Meelelahutus"),
+    (r"/haridus|/kool|/ulikool", "Haridus"),
+    (r"/liiklus|/transport|/tee", "Liiklus"),
+]
+
 CATEGORY_KEYWORDS = {
     "Poliitika": [
         "valitsus", "riigikogu", "minister", "peaminister", "president", "erakond",
         "seadus", "eelnou", "eelnõu", "koalitsioon", "oppositsioon", "valimised",
-        "volikogu", "linnavalitsus", "riigieelarve", "eelarve", "kaitsepolitsei",
-        "prokuratuur", "kohus", "kohtuotsus", "ametnik", "poliitika", "riigikaitse",
-        "kaitsevagi", "kaitsevägi", "nato", "euroopa liit", "suursaadik", "ministeerium"
+        "volikogu", "linnavalitsus", "riigieelarve", "kaitsepolitsei", "prokuratuur",
+        "poliitika", "riigikaitse", "kaitsevagi", "kaitsevägi", "nato", "ministeerium"
     ],
     "Majandus": [
-        "majandus", "ettevote", "ettevõte", "pank", "pangandus", "hind", "hinnad",
-        "turg", "eksport", "import", "tootmine", "investeering", "tooturg", "tööturg",
-        "palk", "palgad", "inflatsioon", "euribor", "aktsia", "bors", "kinnisvara",
-        "kaubandus", "laen", "maksu", "maksud", "kaibemaks", "käibemaks", "energia",
-        "elekter", "elektrihind", "kutusehind", "kütusehind", "kasum", "kahjum", "ettevotja", "ettevõtja"
+        "majandus", "ettevote", "ettevõte", "pank", "pangandus", "tooturg", "tööturg",
+        "palgad", "inflatsioon", "euribor", "aktsia", "bors", "kinnisvara",
+        "kaubandus", "laen", "kaibemaks", "käibemaks", "elektrihind", "kutusehind",
+        "kütusehind", "kasum", "kahjum", "eksport", "import"
     ],
     "Teadus": [
-        "teadus", "teadlased", "teadlane", "uuring", "uurimus", "ulikool", "ülikool",
-        "kliima", "kliimamuutus", "kosmos", "meditsiin", "geen", "bioloogia",
-        "fuusika", "füüsika", "tehnoloogia", "tehisintellekt", "arheoloogia",
-        "loodus", "liik", "avastus", "labor", "eksperiment", "akadeemia"
+        "teadus", "teadlased", "teadlane", "uurimus", "kliima", "kliimamuutus",
+        "kosmos", "meditsiin", "geen", "bioloogia", "fuusika", "füüsika",
+        "tehisintellekt", "arheoloogia", "avastus", "labor", "eksperiment", "teadusajakiri"
     ],
     "Kultuur": [
         "kultuur", "teater", "muuseum", "naitus", "näitus", "kirjandus", "raamat",
-        "kunst", "kunstnik", "film", "kino", "muusika", "helilooja", "orkester",
-        "ooper", "arhitektuur", "laulupidu", "tantsupidu", "keel", "rahvakultuur",
-        "kultuuripreemia", "stipendium", "romaan", "luule"
+        "kunst", "kunstnik", "kino", "helilooja", "orkester", "ooper",
+        "arhitektuur", "laulupidu", "tantsupidu", "kultuuripreemia", "romaan", "luule"
     ],
     "Sport": [
         "sport", "sportlane", "jalgpall", "korvpall", "suusatamine", "laskesuusatamine",
         "kergejoustik", "kergejõustik", "tennis", "ralli", "olumpia", "olümpia",
         "koondis", "turniir", "meistrivoistlused", "meistrivõistlused", "treener",
-        "mats", "matš", "voistlus", "võistlus", "medal", "staadion", "liiga"
+        "mats", "matš", "voistlus", "võistlus", "medal", "staadion"
     ],
     "Välismaailm": [
-        "ukraina", "venemaa", "moskva", "kiiev", "usa", "ameerika uhendriigid",
+        "ukraina", "venemaa", "moskva", "kiiev", "ameerika uhendriigid",
         "ameerika ühendriigid", "valge maja", "hiina", "peking", "rootsi", "soome",
         "lati", "läti", "leedu", "poola", "saksamaa", "prantsusmaa", "suurbritannia",
-        "lahis-ida", "lähis-ida", "valismaa", "välismaa", "valispoliitika", "välispoliitika",
-        "relvarahu", "sanktsioonid", "president trump", "kreml"
+        "lahis-ida", "lähis-ida", "valispoliitika", "välispoliitika", "relvarahu",
+        "sanktsioonid", "kreml"
     ],
     "Meelelahutus": [
-        "meelelahutus", "telesaade", "saade", "telekanal", "raadio", "staar",
-        "kuulsus", "konkurss", "eurovisioon", "huumor", "suhted", "perekond",
-        "seltskond", "intervjuu", "podcast"
+        "meelelahutus", "telesaade", "telekanal", "eurovisioon", "huumor",
+        "seltskond", "podcast", "reality", "staar"
     ],
     "Haridus": [
-        "haridus", "kool", "koolimaja", "opetaja", "õpetaja", "opilane", "õpilane",
-        "lasteaed", "gymnaasium", "gümnaasium", "kutsekool", "ulikool", "ülikool",
-        "tudeng", "uliopilane", "üliõpilane", "eksam", "riigieksam", "vastuvott",
-        "vastuvõtt", "oppekava", "õppekava", "korgkool", "kõrgkool"
+        "haridus", "koolimaja", "opetaja", "õpetaja", "opilane", "õpilane",
+        "lasteaed", "gymnaasium", "gümnaasium", "kutsekool", "tudeng",
+        "uliopilane", "üliõpilane", "riigieksam", "vastuvott", "vastuvõtt",
+        "oppekava", "õppekava", "korgkool", "kõrgkool"
     ],
     "Liiklus": [
         "liiklus", "liikluskorraldus", "maantee", "tee-ehitus", "teetood", "teetööd",
-        "tanav", "tänav", "sild", "bussiliin", "buss", "uhistransport", "ühistransport",
-        "rongiliiklus", "rong", "jalgrattatee", "kergliiklustee", "avarii",
-        "liiklusonnetus", "liiklusõnnetus", "umberkorraldus", "ümberkorraldus",
-        "parkimine", "ummik", "kiiruspiirang"
+        "bussiliin", "uhistransport", "ühistransport", "rongiliiklus",
+        "jalgrattatee", "kergliiklustee", "liiklusonnetus", "liiklusõnnetus",
+        "umberkorraldus", "ümberkorraldus", "parkimine", "ummik", "kiiruspiirang"
     ],
     "Üritused": [
-        "uritus", "üritus", "festival", "kontsert", "pidu", "rahvapidu", "laat",
-        "etendus", "konverents", "seminar", "matk", "rahvajooks", "jooks",
-        "avatud uste", "programm", "tuhistati", "tühistati"
+        "uritus", "üritus", "festival", "kontsert", "rahvapidu", "laat",
+        "etendus", "konverents", "seminar", "rahvajooks", "avatud uste", "programm"
     ],
 }
 
-TARTU_KEYWORDS = [
-    "tartu", "tartumaa", "emajogi", "emajõgi", "raekoja plats", "toomemagi", "toomemägi",
-    "karlova", "supilinn", "annelinn", "ihaste", "veeriku", "tammelinn", "raadi",
+TARTU_STRONG_KEYWORDS = [
+    "tartu linn", "tartu linnavalitsus", "tartu volikogu", "tartumaa",
+    "emajogi", "emajõgi", "raekoja plats", "toomemagi", "toomemägi",
+    "karlova", "supilinn", "annelinn", "ihaste", "veeriku", "tammelinn",
     "tartu ulikool", "tartu ülikool", "maaulikool", "maaülikool", "vanemuine",
-    "ahhaa", "erm", "eesti rahva muuseum", "kultuuriaken"
+    "ahhaa", "kultuuriaken"
 ]
 
 
@@ -205,17 +210,26 @@ def count_keyword_hits(text_lower, keywords):
     return hits
 
 
-def classify_item(title, summary, source, default_scope, default_category):
+def hint_category_from_link(link):
+    link_l = (link or "").lower()
+    for pattern, cat in URL_CATEGORY_HINTS:
+        if re.search(pattern, link_l):
+            return cat
+    return ""
+
+
+def classify_item(title, summary, link, source, default_scope, default_category):
     title_l = (title or "").lower()
     summary_l = (summary or "").lower()
-    full_l = f"{title_l} {summary_l} {(source or '').lower()}"
+    full_l = f"{title_l} {summary_l}"
     src_lower = (source or "").lower()
 
     scope = default_scope
     if (
         src_lower.startswith("tartu")
         or "kultuuriaken" in src_lower
-        or count_keyword_hits(full_l, TARTU_KEYWORDS) > 0
+        or count_keyword_hits(full_l, TARTU_STRONG_KEYWORDS) > 0
+        or re.search(r"(?<![a-zäöüõšž])tartus?(?![a-zäöüõšž])", title_l)
     ):
         scope = "tartu"
 
@@ -230,21 +244,28 @@ def classify_item(title, summary, source, default_scope, default_category):
         kws = CATEGORY_KEYWORDS.get(cat, [])
         title_hits = count_keyword_hits(title_l, kws)
         summary_hits = count_keyword_hits(summary_l, kws)
-        total_score = title_hits * 3 + summary_hits
+        total_score = title_hits * 4 + summary_hits
         if total_score > 0:
             scores[cat] = total_score
 
     if scores:
-        best_cat, best_score = max(scores.items(), key=lambda x: x[1])
-        if best_score >= 2:
+        ranked = sorted(scores.items(), key=lambda x: x[1], reverse=True)
+        best_cat, best_score = ranked[0]
+        second_score = ranked[1][1] if len(ranked) > 1 else 0
+        if best_score >= 4 and (best_score - second_score) >= 2:
             return scope, best_cat
 
-    if default_category in allowed_cats:
+    link_hint = hint_category_from_link(link)
+    if link_hint in allowed_cats:
+        return scope, link_hint
+
+    if default_category in allowed_cats and src_lower != "err":
         return scope, default_category
 
     if scores:
-        best_cat = max(scores.items(), key=lambda x: x[1])[0]
-        return scope, best_cat
+        best_cat, best_score = max(scores.items(), key=lambda x: x[1])
+        if best_score >= 3:
+            return scope, best_cat
 
     return scope, ("Üritused" if scope == "tartu" else "Varia")
 
@@ -273,6 +294,7 @@ def parse_rss_items(xml_text, feed_cfg):
         scope, category = classify_item(
             title,
             desc,
+            link,
             feed_cfg["source"],
             feed_cfg.get("default_scope", "eesti"),
             feed_cfg.get("default_category", "Varia"),
@@ -315,7 +337,9 @@ def fetch_tartu_events():
                 else ""
             )
             seen_urls.add(full_url)
-            scope, category = classify_item(clean_title, "Syndmus Tartus", "Kultuuriaken", "tartu", "Üritused")
+            scope, category = classify_item(
+                clean_title, "Syndmus Tartus", full_url, "Kultuuriaken", "tartu", "Üritused"
+            )
             events.append({
                 "title": clean_title,
                 "link": full_url,
