@@ -635,12 +635,16 @@
             <section class="info-card" id="fuel-widget">
                 <div class="info-card-header">
                     <span class="info-card-title">Tartu kütus</span>
-                    <span class="info-card-tag" id="fuel-source">Ülevaade</span>
+                    <span class="info-card-tag" id="fuel-source">Circle K · Tartu</span>
                 </div>
                 <div class="fuel-rows">
                     <div class="fuel-row">
                         <span>Bensiin 95</span>
                         <strong id="fuel-95">-- €/l</strong>
+                    </div>
+                    <div class="fuel-row">
+                        <span>Bensiin 98</span>
+                        <strong id="fuel-98">-- €/l</strong>
                     </div>
                     <div class="fuel-row">
                         <span>Diisel</span>
@@ -945,22 +949,25 @@
         function renderFuelWidget() {
             const fuel = appData.fuel_prices;
             const el95 = document.getElementById("fuel-95");
+            const el98 = document.getElementById("fuel-98");
             const elDiesel = document.getElementById("fuel-diesel");
             const elSource = document.getElementById("fuel-source");
             const elUpdated = document.getElementById("fuel-updated");
 
             if (!fuel || typeof fuel !== "object") {
                 el95.textContent = "-- €/l";
+                el98.textContent = "-- €/l";
                 elDiesel.textContent = "-- €/l";
-                elSource.textContent = "Ülevaade";
+                elSource.textContent = "Circle K · Tartu";
                 elUpdated.textContent = "Andmed lisamisel";
                 return;
             }
 
             const unit = fuel.unit || "€/l";
             el95.textContent = fuel.bensiin_95 && fuel.bensiin_95 !== "--" ? `${fuel.bensiin_95} ${unit}` : `-- ${unit}`;
+            el98.textContent = fuel.bensiin_98 && fuel.bensiin_98 !== "--" ? `${fuel.bensiin_98} ${unit}` : `-- ${unit}`;
             elDiesel.textContent = fuel.diisel && fuel.diisel !== "--" ? `${fuel.diisel} ${unit}` : `-- ${unit}`;
-            elSource.textContent = fuel.source || "Ülevaade";
+            elSource.textContent = fuel.source || "Circle K · Tartu";
             elUpdated.textContent = fuel.updated_at ? `Uuendatud: ${fuel.updated_at}` : "Andmed lisamisel";
         }
 
