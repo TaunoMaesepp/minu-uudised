@@ -123,6 +123,12 @@ TARTU_STRONG_KEYWORDS = [
     "vanemuine", "vanemuise", "ahhaa", "kultuuriaken"
 ]
 
+TARTU_AREA_MARKERS = [
+    "tartu", "tartumaa", "lääneringtee", "ringtee", "kalda tee",
+    "aardla", "anne", "turu", "raadi", "võru tn", "riia tn", "narva mnt",
+    "tähe", "kärevere", "ülejõe", "karlova", "ihaste", "veeriku", "tammelinn"
+]
+
 
 def clean_text(raw):
     if not raw:
@@ -475,47 +481,86 @@ def get_estonia_electricity_price(existing_data):
     }
 
 
-def _extract_fuel_price(plain_text, fuel_labels):
+def _extract_prices_for_fuel(text, fuel_labels):
+    found = []
     for label in fuel_labels:
         patterns = [
-            rf"(?<![a-zA-Z0-9]){re.escape(label)}(?![a-zA-Z0-9])[^\d]{{0,40}}(\d+[.,]\d{{2,3}})\s*(?:€|eur)\s*/\s*l",
+            rf"(?<![a-zA-Z0-9]){re.escape(label)}(?![a-zA-Z0-9])[^\d]{{0,45}}(\d+[.,]\d{{2,3}})\s*(?:€|eur)\s*/\s*l",
             rf"(?<![a-zA-Z0-9]){re.escape(label)}(?![a-zA-Z0-9])[^\d]{{0,25}}(\d+[.,]\d{{2,3}})",
         ]
         for pattern in patterns:
-            match = re.search(pattern, plain_text, flags=re.I)
-            if match:
+            for match in re.finditer(pattern, text, flags=re.I):
                 val_str = match.group(1).replace(",", ".")
                 try:
                     num = float(val_str)
                     if 0.80 <= num <= 4.00:
-                        return f"{num:.3f}".rstrip("0").rstrip(".") if len(val_str.split(".")[-1]) == 3 else f"{num:.2f}"
+                        found.append(round(num, 3))
                 except ValueError:
                     continue
-    return ""
+    return found
+
+
+def _format_fuel_value(val):
+    if val is None:
+        return "--"
+    s = f"{val:.3f}".rstrip("0").rstrip(".")
+    if "." in s and len(s.split(".")[1]) == 1:
+        s += "0"
+    return s
+
+
+def _collect_circle_k_tartu_candidates(raw_html, today_str, today_iso):
+    chunks = re.split(r"</(?:tr|li|article|section|div)>", raw_html, flags=re.I)
+    matched_texts = []
+    for chunk in chunks:
+        plain = clean_text(chunk)
+        low = plain.lower()
+        if "circle k" not in low:
+            continue
+        if not any(marker in low for marker in TARTU_AREA_MARKERS):
+            continue
+        has_any_date = bool(re.search(r"\b\d{2}\.\d{2}\.\d{4}\b|\b\d{4}-\d{2}-\d{2}\b", plain))
+        if has_any_date and (today_str not in plain and today_iso not in plain):
+            continue
+        matched_texts.append(plain)
+    return matched_texts
 
 
 def get_tartu_fuel_prices(existing_data):
-    now_str = datetime.datetime.now(ESTONIA_TZ).strftime("%d.%m.%Y %H:%M")
+    now_et = datetime.datetime.now(ESTONIA_TZ)
+    now_str = now_et.strftime("%d.%m.%Y %H:%M")
+    today_str = now_et.strftime("%d.%m.%Y")
+    today_iso = now_et.strftime("%Y-%m-%d")
     previous_fuel = existing_data.get("fuel_prices") if isinstance(existing_data, dict) else None
 
     sources = [
-        ("https://autoportaal.ee/et/kutusehinnad/tartu", "Autoportaal.ee"),
-        ("https://tanklad.ee/tanklad/tartu", "Tanklad.ee"),
-        ("https://tanklad.ee/", "Tanklad.ee"),
+        ("https://autoportaal.ee/et/kutusehinnad/tartu", "Circle K · Tartu"),
+        ("https://tanklad.ee/tanklad/tartu", "Circle K · Tartu"),
+        ("https://tanklad.ee/", "Circle K · Tartu"),
     ]
 
     for url, source_name in sources:
         try:
             raw_html = fetch_url_text(url, timeout=12)
-            plain_text = clean_text(raw_html)
-            p95 = _extract_fuel_price(plain_text, ["Bensiin 95", "95"])
-            p_diesel = _extract_fuel_price(plain_text, ["Diisel", "D"])
+            circle_k_chunks = _collect_circle_k_tartu_candidates(raw_html, today_str, today_iso)
+            if not circle_k_chunks:
+                continue
 
-            if p95 and p_diesel:
+            p95_vals = []
+            p98_vals = []
+            pdiesel_vals = []
+
+            for block_text in circle_k_chunks:
+                p95_vals.extend(_extract_prices_for_fuel(block_text, ["Bensiin 95", "95"]))
+                p98_vals.extend(_extract_prices_for_fuel(block_text, ["Bensiin 98", "98"]))
+                pdiesel_vals.extend(_extract_prices_for_fuel(block_text, ["Diisel", "D"]))
+
+            if p95_vals or p98_vals or pdiesel_vals:
                 return {
                     "region": "Tartu",
-                    "bensiin_95": p95,
-                    "diisel": p_diesel,
+                    "bensiin_95": _format_fuel_value(min(p95_vals)) if p95_vals else "--",
+                    "bensiin_98": _format_fuel_value(min(p98_vals)) if p98_vals else "--",
+                    "diisel": _format_fuel_value(min(pdiesel_vals)) if pdiesel_vals else "--",
                     "unit": "€/l",
                     "source": source_name,
                     "updated_at": now_str,
@@ -523,25 +568,27 @@ def get_tartu_fuel_prices(existing_data):
         except Exception as exc:
             print(f"[warn] Kutusehindade lugemine ebaonnestus ({url}): {exc}")
 
-    if isinstance(previous_fuel, dict) and (
-        (previous_fuel.get("bensiin_95") and previous_fuel.get("bensiin_95") != "--")
-        or (previous_fuel.get("diisel") and previous_fuel.get("diisel") != "--")
+    if isinstance(previous_fuel, dict) and any(
+        previous_fuel.get(k) and previous_fuel.get(k) != "--"
+        for k in ("bensiin_95", "bensiin_98", "diisel")
     ):
         return {
             "region": "Tartu",
             "bensiin_95": previous_fuel.get("bensiin_95", "--"),
+            "bensiin_98": previous_fuel.get("bensiin_98", "--"),
             "diisel": previous_fuel.get("diisel", "--"),
             "unit": previous_fuel.get("unit", "€/l"),
-            "source": previous_fuel.get("source", "Autoportaal.ee"),
+            "source": previous_fuel.get("source", "Circle K · Tartu"),
             "updated_at": previous_fuel.get("updated_at", now_str),
         }
 
     return {
         "region": "Tartu",
         "bensiin_95": "--",
+        "bensiin_98": "--",
         "diisel": "--",
         "unit": "€/l",
-        "source": "Autoportaal.ee",
+        "source": "Circle K · Tartu",
         "updated_at": now_str,
     }
 
