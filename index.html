@@ -1060,11 +1060,10 @@
                 return;
             }
 
-            const vals = electricity30dDaily
-                .map(d => {
-                    const c = Number(formatCentsPerKwh(d.avgMwh));
-                    return { day: d.day, cents: Number.isFinite(c) ? c : 0 };
-                });
+            const vals = electricity30dDaily.map(d => {
+                const c = Number(formatCentsPerKwh(d.avgMwh));
+                return { day: d.day, cents: Number.isFinite(c) ? c : 0 };
+            });
 
             const minVal = Math.min(...vals.map(v => v.cents));
             const maxVal = Math.max(...vals.map(v => v.cents));
@@ -1172,18 +1171,44 @@
             renderElectricity30dChart();
         }
 
+        async function fetchEleringChunk(startDate, endDate) {
+            const url = `https://dashboard.elering.ee/api/nps/price?start=${encodeURIComponent(startDate.toISOString())}&end=${encodeURIComponent(endDate.toISOString())}`;
+            const res = await fetch(url, { cache: "no-store" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const json = await res.json();
+            const ee = json?.data?.ee;
+            if (!Array.isArray(ee)) return [];
+            return ee.filter(x => x && typeof x.price === "number" && Number.isFinite(x.price));
+        }
+
         async function loadElectricityPrices() {
             try {
                 const now = new Date();
-                const start30d = new Date(now.getTime() - 30 * 24 * 3600 * 1000).toISOString();
-                const endNow = new Date(now.getTime() + 24 * 3600 * 1000).toISOString();
-                const url = `https://dashboard.elering.ee/api/nps/price?start=${encodeURIComponent(start30d)}&end=${encodeURIComponent(endNow)}`;
-                const res = await fetch(url, { cache: "no-store" });
-                if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                const json = await res.json();
-                const ee = json?.data?.ee;
-                if (Array.isArray(ee) && ee.length > 0) {
-                    const valid = ee.filter(x => x && typeof x.price === "number" && Number.isFinite(x.price));
+                const endOverall = new Date(now.getTime() + 24 * 3600 * 1000);
+                const startOverall = new Date(now.getTime() - 32 * 24 * 3600 * 1000);
+
+                // Jagame 33 päeva 7-päevasteks akendeks, et vältida Eleringi pika aknapäringu tühja vastust
+                const chunkDays = 7;
+                const requests = [];
+                for (let cursor = new Date(startOverall); cursor < endOverall; cursor = new Date(cursor.getTime() + chunkDays * 24 * 3600 * 1000)) {
+                    const chunkStart = new Date(cursor);
+                    const chunkEnd = new Date(Math.min(endOverall.getTime(), chunkStart.getTime() + chunkDays * 24 * 3600 * 1000));
+                    requests.push(fetchEleringChunk(chunkStart, chunkEnd).catch(() => []));
+                }
+
+                const results = await Promise.all(requests);
+                const mergedByTs = new Map();
+                for (const chunk of results) {
+                    for (const row of chunk) {
+                        const ts = Number(row.timestamp);
+                        if (Number.isFinite(ts)) {
+                            mergedByTs.set(ts, row);
+                        }
+                    }
+                }
+
+                const valid = [...mergedByTs.values()].sort((a, b) => Number(a.timestamp) - Number(b.timestamp));
+                if (valid.length > 0) {
                     electricity30dDaily = buildDailySeriesFromSlots(valid);
 
                     const cutoff24h = Math.floor(now.getTime() / 1000) - 24 * 3600;
