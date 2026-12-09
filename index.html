@@ -621,4 +621,562 @@
             <section class="info-card" id="electricity-widget">
                 <div class="info-card-header">
                     <span class="info-card-title">Elekter (EE)</span>
-                    <button type="button" class="info-card-tag tag-btn" id="elec-vat-label" onclick="toggleElectricityVat()" title="Vaheta kä
+                    <button type="button" class="info-card-tag tag-btn" id="elec-vat-label" onclick="toggleElectricityVat()" title="Vaheta käibemaksuga / käibemaksuta">koos KM-ga</button>
+                </div>
+                <div class="info-main-row">
+                    <span class="info-big-value" id="elec-now">-- s/kWh</span>
+                    <div class="info-main-meta">
+                        <div id="elec-avg">Keskmine: --</div>
+                        <div class="info-sub" id="elec-minmax">Min -- · Max --</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-card" id="fuel-widget">
+                <div class="info-card-header">
+                    <span class="info-card-title">Tartu kütus</span>
+                    <span class="info-card-tag" id="fuel-source">Ülevaade</span>
+                </div>
+                <div class="fuel-rows">
+                    <div class="fuel-row">
+                        <span>Bensiin 95</span>
+                        <strong id="fuel-95">-- €/l</strong>
+                    </div>
+                    <div class="fuel-row">
+                        <span>Diisel</span>
+                        <strong id="fuel-diesel">-- €/l</strong>
+                    </div>
+                </div>
+                <div class="info-sub" id="fuel-updated">Andmed lisamisel</div>
+            </section>
+        </aside>
+    </div>
+
+    <script>
+        const VAT_MULTIPLIER = 1.24;
+
+        const CATEGORY_FALLBACK_IMAGES = {
+            "Poliitika": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=480&q=80",
+            "Majandus": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=480&q=80",
+            "Teadus": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=480&q=80",
+            "Kultuur": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=480&q=80",
+            "Sport": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=480&q=80",
+            "Välismaailm": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=480&q=80",
+            "Meelelahutus": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=480&q=80",
+            "Varia": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80",
+            "Haridus": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=480&q=80",
+            "Liiklus": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=480&q=80",
+            "Üritused": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=480&q=80"
+        };
+
+        const DEFAULT_FALLBACK_IMAGE = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=480&q=80";
+
+        let appData = {
+            updated_at: "",
+            articles: [],
+            digest: { highlights: [], regional_overview: "" },
+            fuel_prices: null,
+            electricity_price: null
+        };
+
+        let state = {
+            scope: "all",       // "all" | "eesti" | "tartu"
+            category: "Kõik",
+            todayOnly: false,
+            digestOverview: false,
+            searchQuery: "",
+            showVat: true
+        };
+
+        let electricitySlots = [];
+
+        function escapeHtml(str) {
+            return String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function isSafeUrl(url) {
+            try {
+                const parsed = new URL(url, window.location.href);
+                return parsed.protocol === "http:" || parsed.protocol === "https:";
+            } catch {
+                return false;
+            }
+        }
+
+        function resolveArticleImage(item) {
+            const rawImg = item.image || item.image_url || item.thumbnail || item.img || "";
+            if (rawImg && isSafeUrl(rawImg)) {
+                return rawImg;
+            }
+            return CATEGORY_FALLBACK_IMAGES[item.category] || DEFAULT_FALLBACK_IMAGE;
+        }
+
+        function getTallinnDateKey(dateInput) {
+            const d = dateInput ? new Date(dateInput) : new Date();
+            if (Number.isNaN(d.getTime())) return "";
+            return new Intl.DateTimeFormat("sv-SE", {
+                timeZone: "Europe/Tallinn",
+                year: "numeric",
+                month: "2-digit",
+                day: "2-digit"
+            }).format(d);
+        }
+
+        function isTodayTallinn(isoOrDate) {
+            if (!isoOrDate) return false;
+            return getTallinnDateKey(isoOrDate) === getTallinnDateKey(new Date());
+        }
+
+        function setStateFromHash() {
+            const hash = window.location.hash.replace(/^#/, "");
+            if (!hash) return;
+            const params = new URLSearchParams(hash);
+            if (params.get("scope")) state.scope = params.get("scope");
+            if (params.get("cat")) state.category = params.get("cat");
+            if (params.get("q") !== null) state.searchQuery = params.get("q");
+            if (params.get("today") === "1") state.todayOnly = true;
+        }
+
+        function syncHashFromState() {
+            const params = new URLSearchParams();
+            if (state.scope !== "all") params.set("scope", state.scope);
+            if (state.category !== "Kõik") params.set("cat", state.category);
+            if (state.searchQuery.trim()) params.set("q", state.searchQuery.trim());
+            if (state.todayOnly) params.set("today", "1");
+            const encoded = params.toString();
+            window.history.replaceState(null, "", encoded ? `#${encoded}` : window.location.pathname + window.location.search);
+        }
+
+        function getActiveBlockLabel() {
+            const scopeLabel = state.scope === "eesti"
+                ? "Eesti uudised"
+                : state.scope === "tartu"
+                    ? "Tartu uudised"
+                    : "Kõik uudised";
+            return state.category === "Kõik" ? scopeLabel : `${scopeLabel} — ${state.category}`;
+        }
+
+        function getFilteredArticles() {
+            const q = state.searchQuery.trim().toLowerCase();
+            return (appData.articles || [])
+                .filter(item => {
+                    if (state.scope !== "all" && item.scope !== state.scope) return false;
+                    if (state.category !== "Kõik" && item.category !== state.category) return false;
+                    if (state.todayOnly && !isTodayTallinn(item.published_at)) return false;
+                    if (q) {
+                        const hay = `${item.title || ""} ${item.summary || ""} ${item.source || ""} ${item.category || ""}`.toLowerCase();
+                        if (!hay.includes(q)) return false;
+                    }
+                    return true;
+                })
+                .sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
+        }
+
+        function buildBlockDigest(blockArticles, blockLabel) {
+            if (!Array.isArray(blockArticles) || blockArticles.length === 0) {
+                return {
+                    highlights: [],
+                    overview: ""
+                };
+            }
+
+            const highlights = blockArticles
+                .slice(0, 5)
+                .map(item => {
+                    const title = (item.title || "").trim();
+                    const source = (item.source || "").trim();
+                    return source ? `${title} (${source})` : title;
+                })
+                .filter(Boolean);
+
+            const sources = [...new Set(blockArticles.map(a => (a.source || "").trim()).filter(Boolean))];
+            const sourceText = sources.length ? `Allikad: ${sources.slice(0, 4).join(", ")}.` : "";
+            const leadTitles = blockArticles.slice(0, 3).map(a => `„${(a.title || "").trim()}”`).filter(Boolean);
+            const overview = `Plokis „${blockLabel}” on kokku ${blockArticles.length} uudist. ${sourceText} ${leadTitles.length ? `Fookuses on teemad: ${leadTitles.join(", ")}.` : ""}`.trim();
+
+            return { highlights, overview };
+        }
+
+        function renderSidebar() {
+            const navEl = document.getElementById("sidebar-nav");
+            const articles = appData.articles || [];
+
+            const eestiCats = ["Kõik", "Poliitika", "Majandus", "Teadus", "Kultuur", "Sport", "Välismaailm", "Meelelahutus", "Varia"];
+            const tartuCats = ["Kõik", "Poliitika", "Kultuur", "Haridus", "Liiklus", "Üritused"];
+
+            const countFor = (scope, cat) => {
+                const list = articles.filter(a => (!scope || a.scope === scope) && (cat === "Kõik" || a.category === cat));
+                const todayCount = list.filter(a => isTodayTallinn(a.published_at)).length;
+                return todayCount > 0 ? `+${todayCount} | ${list.length}` : `${list.length}`;
+            };
+
+            const makeBtn = (label, scope, cat) => {
+                const active = state.scope === scope && state.category === cat;
+                const catAttr = cat !== "Kõik" ? `data-cat="${escapeHtml(cat)}"` : "";
+                return `
+                    <button type="button" class="nav-btn ${active ? "active" : ""}" ${catAttr} onclick="selectView('${escapeHtml(scope)}', '${escapeHtml(cat)}')">
+                        <span class="nav-label">${escapeHtml(label)}</span>
+                        <span class="nav-count">${countFor(scope, cat)}</span>
+                    </button>
+                `;
+            };
+
+            navEl.innerHTML = `
+                <div class="sidebar-group">
+                    <div class="sidebar-heading">Üldvaade</div>
+                    <div class="nav-list">
+                        ${makeBtn("Kõik uudised", "all", "Kõik")}
+                    </div>
+                </div>
+                <div class="sidebar-group">
+                    <div class="sidebar-heading">Eesti uudised</div>
+                    <div class="nav-list">
+                        ${eestiCats.map(c => makeBtn(c, "eesti", c)).join("")}
+                    </div>
+                </div>
+                <div class="sidebar-group">
+                    <div class="sidebar-heading">Tartu uudised</div>
+                    <div class="nav-list">
+                        ${tartuCats.map(c => makeBtn(c, "tartu", c)).join("")}
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderDigest(blockArticles = getFilteredArticles()) {
+            const box = document.getElementById("digest-box");
+            const titleEl = document.getElementById("digest-title");
+            const listEl = document.getElementById("digest-list");
+            const toggleBtn = document.getElementById("digest-toggle-btn");
+
+            const blockLabel = getActiveBlockLabel();
+            const digest = buildBlockDigest(blockArticles, blockLabel);
+            const highlights = digest.highlights;
+            const overview = digest.overview;
+
+            if (state.category !== "Kõik") {
+                box.setAttribute("data-cat", state.category);
+            } else {
+                box.removeAttribute("data-cat");
+            }
+
+            if (!highlights.length && !overview) {
+                box.classList.add("hidden");
+                return;
+            }
+
+            box.classList.remove("hidden");
+            titleEl.textContent = `AI päeva lühikokkuvõte — ${blockLabel}`;
+
+            if (state.digestOverview && overview) {
+                toggleBtn.textContent = "Näita ploki lühikokkuvõtet";
+                listEl.innerHTML = `<li>${escapeHtml(overview)}</li>`;
+            } else {
+                toggleBtn.textContent = "Näita kogu ploki ülevaadet";
+                listEl.innerHTML = highlights.map(h => `<li>${escapeHtml(h)}</li>`).join("");
+            }
+        }
+
+        function renderNews() {
+            const listEl = document.getElementById("news-list");
+            const titleEl = document.getElementById("active-view-title");
+            const subEl = document.getElementById("active-view-subtitle");
+            const todayBtn = document.getElementById("today-filter-btn");
+
+            todayBtn.classList.toggle("active", state.todayOnly);
+
+            const blockLabel = getActiveBlockLabel();
+            titleEl.textContent = blockLabel;
+
+            const filtered = getFilteredArticles();
+            const todayCount = filtered.filter(a => isTodayTallinn(a.published_at)).length;
+            subEl.textContent = `Kokku ${filtered.length} kirjet (neist täna ${todayCount})`;
+
+            renderDigest(filtered);
+
+            if (!filtered.length) {
+                listEl.innerHTML = `<div class="news-card"><p class="news-summary">Valitud filtritele vastavaid uudiseid ei leitud.</p></div>`;
+                return;
+            }
+
+            listEl.innerHTML = filtered.map(item => {
+                const safeLink = isSafeUrl(item.link) ? escapeHtml(item.link) : "#";
+                const safeImg = escapeHtml(resolveArticleImage(item));
+                const badgeText = escapeHtml(item.category || item.source || "Uudis");
+                const catAttr = item.category ? `data-cat="${escapeHtml(item.category)}"` : "";
+                const catPart = item.category ? `<span class="news-cat-pill">${escapeHtml(item.category)}</span>` : "";
+                const srcPart = item.source ? `<span>${escapeHtml(item.source)}</span>` : "";
+                const metaLeft = [catPart, srcPart].filter(Boolean).join(" · ");
+                const metaRight = escapeHtml(item.published_raw || "");
+                const titleText = escapeHtml(item.title || "Pealkiri puudub");
+                const summaryText = escapeHtml(item.summary || "");
+
+                return `
+                    <article class="news-card" ${catAttr}>
+                        <div class="news-card-body">
+                            <div class="news-meta">
+                                <span>${metaLeft}</span>
+                                <span>${metaRight}</span>
+                            </div>
+                            <h3 class="news-title">
+                                <a href="${safeLink}" target="_blank" rel="noopener noreferrer">${titleText}</a>
+                            </h3>
+                            ${summaryText ? `<p class="news-summary">${summaryText}</p>` : ""}
+                        </div>
+                        <a class="news-thumb-link" href="${safeLink}" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                            <img
+                                class="news-thumb"
+                                src="${safeImg}"
+                                alt="${titleText}"
+                                loading="lazy"
+                                onerror="this.outerHTML='<div class=&quot;news-thumb-badge&quot;>${badgeText}</div>'"
+                            />
+                        </a>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        function renderFuelWidget() {
+            const fuel = appData.fuel_prices;
+            const el95 = document.getElementById("fuel-95");
+            const elDiesel = document.getElementById("fuel-diesel");
+            const elSource = document.getElementById("fuel-source");
+            const elUpdated = document.getElementById("fuel-updated");
+
+            if (!fuel || typeof fuel !== "object") {
+                el95.textContent = "-- €/l";
+                elDiesel.textContent = "-- €/l";
+                elSource.textContent = "Ülevaade";
+                elUpdated.textContent = "Andmed lisamisel";
+                return;
+            }
+
+            const unit = fuel.unit || "€/l";
+            el95.textContent = fuel.bensiin_95 && fuel.bensiin_95 !== "--" ? `${fuel.bensiin_95} ${unit}` : `-- ${unit}`;
+            elDiesel.textContent = fuel.diisel && fuel.diisel !== "--" ? `${fuel.diisel} ${unit}` : `-- ${unit}`;
+            elSource.textContent = fuel.source || "Ülevaade";
+            elUpdated.textContent = fuel.updated_at ? `Uuendatud: ${fuel.updated_at}` : "Andmed lisamisel";
+        }
+
+        function formatCentsPerKwh(rawMwh) {
+            const num = Number(rawMwh);
+            if (!Number.isFinite(num)) return null;
+            const baseCents = num / 10;
+            const finalCents = state.showVat ? baseCents * VAT_MULTIPLIER : baseCents;
+            return finalCents.toFixed(2);
+        }
+
+        function renderElectricityWidget() {
+            const nowEl = document.getElementById("elec-now");
+            const avgEl = document.getElementById("elec-avg");
+            const minMaxEl = document.getElementById("elec-minmax");
+            const vatBtn = document.getElementById("elec-vat-label");
+
+            vatBtn.textContent = state.showVat ? "koos KM-ga" : "KM-ta";
+
+            if (Array.isArray(electricitySlots) && electricitySlots.length > 0) {
+                const nowSec = Math.floor(Date.now() / 1000);
+                let currentSlot = electricitySlots[0];
+                let bestDiff = Math.abs((currentSlot.timestamp || 0) - nowSec);
+
+                for (const slot of electricitySlots) {
+                    const diff = Math.abs((slot.timestamp || 0) - nowSec);
+                    if (diff < bestDiff) {
+                        bestDiff = diff;
+                        currentSlot = slot;
+                    }
+                }
+
+                const valuesMwh = electricitySlots
+                    .map(s => Number(s.price))
+                    .filter(v => Number.isFinite(v));
+
+                const nowFormatted = formatCentsPerKwh(currentSlot.price);
+                const avgMwh = valuesMwh.length
+                    ? valuesMwh.reduce((acc, v) => acc + v, 0) / valuesMwh.length
+                    : NaN;
+                const minMwh = valuesMwh.length ? Math.min(...valuesMwh) : NaN;
+                const maxMwh = valuesMwh.length ? Math.max(...valuesMwh) : NaN;
+
+                const avgFormatted = formatCentsPerKwh(avgMwh);
+                const minFormatted = formatCentsPerKwh(minMwh);
+                const maxFormatted = formatCentsPerKwh(maxMwh);
+
+                nowEl.textContent = nowFormatted !== null ? `${nowFormatted} s/kWh` : "-- s/kWh";
+                avgEl.textContent = avgFormatted !== null ? `Keskmine: ${avgFormatted} s/kWh` : "Keskmine: --";
+                minMaxEl.textContent = (minFormatted !== null && maxFormatted !== null)
+                    ? `Min ${minFormatted} · Max ${maxFormatted}`
+                    : "Min -- · Max --";
+                return;
+            }
+
+            const fallbackElec = appData.electricity_price;
+            if (fallbackElec && typeof fallbackElec === "object" && fallbackElec.price_mwh !== undefined && fallbackElec.price_mwh !== "--") {
+                const nowFormatted = formatCentsPerKwh(fallbackElec.price_mwh);
+                nowEl.textContent = nowFormatted !== null ? `${nowFormatted} s/kWh` : "-- s/kWh";
+                avgEl.textContent = fallbackElec.source ? `Allikas: ${fallbackElec.source}` : "Nord Pool EE";
+                minMaxEl.textContent = fallbackElec.updated_at ? `Uuendatud: ${fallbackElec.updated_at}` : "Eesti börsihind";
+                return;
+            }
+
+            nowEl.textContent = "-- s/kWh";
+            avgEl.textContent = "Keskmine: --";
+            minMaxEl.textContent = "Min -- · Max --";
+        }
+
+        async function loadElectricityPrices() {
+            try {
+                const now = new Date();
+                const start = new Date(now.getTime() - 12 * 3600 * 1000).toISOString();
+                const end = new Date(now.getTime() + 12 * 3600 * 1000).toISOString();
+                const url = `https://dashboard.elering.ee/api/nps/price?start=${encodeURIComponent(start)}&end=${encodeURIComponent(end)}`;
+                const res = await fetch(url, { cache: "no-store" });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const json = await res.json();
+                const ee = json?.data?.ee;
+                if (Array.isArray(ee) && ee.length > 0) {
+                    electricitySlots = ee.filter(x => x && typeof x.price === "number" && Number.isFinite(x.price));
+                }
+            } catch {
+                // Kui otsepäring brauserist ei õnnestu, kasutatakse news.json varuväärtust
+            }
+            renderElectricityWidget();
+        }
+
+        function mapWeatherCode(code) {
+            if (code === 0) return "Selge";
+            if ([1, 2].includes(code)) return "Vahelduv pilvisus";
+            if (code === 3) return "Pilves";
+            if ([45, 48].includes(code)) return "Udu";
+            if ([51, 53, 55, 56, 57].includes(code)) return "Uduvihm";
+            if ([61, 63, 65, 66, 67, 80, 81, 82].includes(code)) return "Vihm";
+            if ([71, 73, 75, 77, 85, 86].includes(code)) return "Lumi";
+            if ([95, 96, 99].includes(code)) return "Äike";
+            return "Ilmateade";
+        }
+
+        async function loadTartuWeather() {
+            const tempEl = document.getElementById("weather-temp");
+            const descEl = document.getElementById("weather-desc");
+            const subEl = document.getElementById("weather-sub");
+
+            try {
+                const url = "https://api.open-meteo.com/v1/forecast?latitude=58.3776&longitude=26.729&current=temperature_2m,weather_code,wind_speed_10m&timezone=Europe%2FTallinn";
+                const res = await fetch(url, { cache: "no-store" });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                const cur = data?.current;
+                if (!cur) throw new Error("Andmed puuduvad");
+
+                const temp = Math.round(Number(cur.temperature_2m));
+                const code = Number(cur.weather_code);
+                const wind = Math.round(Number(cur.wind_speed_10m));
+
+                tempEl.textContent = Number.isFinite(temp) ? `${temp}°` : "--°";
+                descEl.textContent = mapWeatherCode(code);
+                subEl.textContent = Number.isFinite(wind) ? `Tartu · Tuul ${wind} km/h` : "Tartu";
+            } catch {
+                tempEl.textContent = "--°";
+                descEl.textContent = "Ilmateade pole saadaval";
+                subEl.textContent = "Tartu";
+            }
+        }
+
+        function selectView(scope, category) {
+            state.scope = scope;
+            state.category = category;
+            state.digestOverview = false;
+            syncHashFromState();
+            renderSidebar();
+            renderNews();
+        }
+
+        function toggleTodayOnly() {
+            state.todayOnly = !state.todayOnly;
+            syncHashFromState();
+            renderSidebar();
+            renderNews();
+        }
+
+        function toggleDigestMode() {
+            state.digestOverview = !state.digestOverview;
+            renderDigest();
+        }
+
+        function toggleElectricityVat() {
+            state.showVat = !state.showVat;
+            renderElectricityWidget();
+        }
+
+        async function loadNewsData() {
+            const metaEl = document.getElementById("global-meta");
+            try {
+                const res = await fetch(`news.json?t=${Date.now()}`, { cache: "no-store" });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                appData = {
+                    updated_at: data.updated_at || "",
+                    articles: Array.isArray(data.articles) ? data.articles : [],
+                    digest: data.digest || { highlights: [], regional_overview: "" },
+                    fuel_prices: data.fuel_prices || null,
+                    electricity_price: data.electricity_price || null
+                };
+
+                metaEl.textContent = appData.updated_at
+                    ? `Viimati uuendatud: ${appData.updated_at} · Kokku ${appData.articles.length} uudist`
+                    : `Kokku ${appData.articles.length} uudist`;
+            } catch {
+                metaEl.textContent = "Uudiste faili (news.json) laadimine ebaõnnestus.";
+            }
+
+            renderSidebar();
+            renderNews();
+            renderFuelWidget();
+            renderElectricityWidget();
+        }
+
+        function initEvents() {
+            const searchInput = document.getElementById("search-input");
+            searchInput.value = state.searchQuery;
+
+            searchInput.addEventListener("input", e => {
+                state.searchQuery = e.target.value || "";
+                syncHashFromState();
+                renderNews();
+            });
+
+            document.addEventListener("keydown", e => {
+                if (e.key === "/" && document.activeElement !== searchInput) {
+                    e.preventDefault();
+                    searchInput.focus();
+                }
+            });
+
+            window.addEventListener("hashchange", () => {
+                state.scope = "all";
+                state.category = "Kõik";
+                state.todayOnly = false;
+                state.searchQuery = "";
+                setStateFromHash();
+                searchInput.value = state.searchQuery;
+                renderSidebar();
+                renderNews();
+            });
+        }
+
+        setStateFromHash();
+        initEvents();
+        loadNewsData();
+        loadTartuWeather();
+        loadElectricityPrices();
+        setInterval(loadElectricityPrices, 15 * 60 * 1000);
+        setInterval(loadTartuWeather, 15 * 60 * 1000);
+    </script>
+</body>
+</html>
