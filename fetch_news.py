@@ -26,52 +26,64 @@ CATEGORY_KEYWORDS = {
     "Poliitika": [
         "valitsus", "riigikogu", "minister", "peaminister", "president", "erakond",
         "seadus", "eelnou", "eelnõu", "koalitsioon", "oppositsioon", "valimised",
-        "volikogu", "linnavalitsus", "maksu", "eelarve", "kaitsepolitsei", "kohus",
-        "ametnik", "poliitika", "riigikaitse", "nato", "euroopa liit"
+        "volikogu", "linnavalitsus", "riigieelarve", "eelarve", "kaitsepolitsei",
+        "prokuratuur", "kohus", "kohtuotsus", "ametnik", "poliitika", "riigikaitse",
+        "kaitsevagi", "kaitsevägi", "nato", "euroopa liit", "suursaadik", "ministeerium"
     ],
     "Majandus": [
-        "majandus", "ettevote", "ettevõte", "pank", "hind", "hinnad", "turg",
-        "eksport", "import", "tootmine", "investeering", "töö", "too", "palk",
-        "inflatsioon", "euribor", "aktsia", "kinnisvara", "kaubandus", "laen",
-        "maks", "maksud", "energia", "elekter", "kutuse", "kütuse", "kasum", "kahjum"
+        "majandus", "ettevote", "ettevõte", "pank", "pangandus", "hind", "hinnad",
+        "turg", "eksport", "import", "tootmine", "investeering", "tooturg", "tööturg",
+        "palk", "palgad", "inflatsioon", "euribor", "aktsia", "bors", "kinnisvara",
+        "kaubandus", "laen", "maksu", "maksud", "kaibemaks", "käibemaks", "energia",
+        "elekter", "elektrihind", "kutusehind", "kütusehind", "kasum", "kahjum", "ettevotja", "ettevõtja"
     ],
     "Teadus": [
-        "teadus", "teadlased", "uuring", "uurimus", "ulikool", "ülikool", "kliima",
-        "kosmos", "meditsiin", "geen", "bioloogia", "fuusika", "füüsika", "tehnoloogia",
-        "tehisintellekt", "arheoloogia", "loodus", "liik", "avastus", "labor"
+        "teadus", "teadlased", "teadlane", "uuring", "uurimus", "ulikool", "ülikool",
+        "kliima", "kliimamuutus", "kosmos", "meditsiin", "geen", "bioloogia",
+        "fuusika", "füüsika", "tehnoloogia", "tehisintellekt", "arheoloogia",
+        "loodus", "liik", "avastus", "labor", "eksperiment", "akadeemia"
     ],
     "Kultuur": [
         "kultuur", "teater", "muuseum", "naitus", "näitus", "kirjandus", "raamat",
-        "kunst", "film", "kino", "muusika", "orkester", "ooper", "arhitektuur",
-        "laulupidu", "keel", "rahvakultuur", "preemia", "stipendium"
+        "kunst", "kunstnik", "film", "kino", "muusika", "helilooja", "orkester",
+        "ooper", "arhitektuur", "laulupidu", "tantsupidu", "keel", "rahvakultuur",
+        "kultuuripreemia", "stipendium", "romaan", "luule"
     ],
     "Sport": [
-        "sport", "jalgpall", "korvpall", "suusatamine", "laskesuusatamine", "kergejoustik",
-        "kergejõustik", "tennis", "ralli", "olumpia", "olümpia", "koondis", "turniir",
-        "meistrivoistlused", "meistrivõistlused", "treener", "matš", "mats", "voistlus", "võistlus"
+        "sport", "sportlane", "jalgpall", "korvpall", "suusatamine", "laskesuusatamine",
+        "kergejoustik", "kergejõustik", "tennis", "ralli", "olumpia", "olümpia",
+        "koondis", "turniir", "meistrivoistlused", "meistrivõistlused", "treener",
+        "mats", "matš", "voistlus", "võistlus", "medal", "staadion", "liiga"
     ],
     "Välismaailm": [
-        "ukraina", "venemaa", "usa", "ameerika", "hiina", "euroopa", "rootsi",
-        "soome", "lati", "läti", "leedu", "poola", "saksamaa", "prantsusmaa",
-        "suurbritannia", "lahis-ida", "lähis-ida", "valismaa", "välismaa", "konflikt", "soda", "sõda"
+        "ukraina", "venemaa", "moskva", "kiiev", "usa", "ameerika uhendriigid",
+        "ameerika ühendriigid", "valge maja", "hiina", "peking", "rootsi", "soome",
+        "lati", "läti", "leedu", "poola", "saksamaa", "prantsusmaa", "suurbritannia",
+        "lahis-ida", "lähis-ida", "valismaa", "välismaa", "valispoliitika", "välispoliitika",
+        "relvarahu", "sanktsioonid", "president trump", "kreml"
     ],
     "Meelelahutus": [
-        "meelelahutus", "saade", "tele", "raadio", "staar", "kuulsus", "skandaal",
-        "konkurss", "eurovisioon", "nalja", "huumor", "elu", "suhted", "perekond"
+        "meelelahutus", "telesaade", "saade", "telekanal", "raadio", "staar",
+        "kuulsus", "konkurss", "eurovisioon", "huumor", "suhted", "perekond",
+        "seltskond", "intervjuu", "podcast"
     ],
     "Haridus": [
-        "haridus", "kool", "opetaja", "õpetaja", "opilane", "õpilane", "lasteaed",
-        "gymnaasium", "gümnaasium", "kutsekool", "ulikool", "ülikool", "tudeng",
-        "eksam", "vastuvott", "vastuvõtt", "oppekava", "õppekava"
+        "haridus", "kool", "koolimaja", "opetaja", "õpetaja", "opilane", "õpilane",
+        "lasteaed", "gymnaasium", "gümnaasium", "kutsekool", "ulikool", "ülikool",
+        "tudeng", "uliopilane", "üliõpilane", "eksam", "riigieksam", "vastuvott",
+        "vastuvõtt", "oppekava", "õppekava", "korgkool", "kõrgkool"
     ],
     "Liiklus": [
-        "liiklus", "tee", "teed", "teetood", "teetööd", "tanav", "tänav", "sild",
-        "buss", "uhistransport", "ühistransport", "rong", "jalgratas", "kergliiklustee",
-        "avarii", "onkson", "õnnetus", "umberkorraldus", "ümberkorraldus", "parkimine", "ummik"
+        "liiklus", "liikluskorraldus", "maantee", "tee-ehitus", "teetood", "teetööd",
+        "tanav", "tänav", "sild", "bussiliin", "buss", "uhistransport", "ühistransport",
+        "rongiliiklus", "rong", "jalgrattatee", "kergliiklustee", "avarii",
+        "liiklusonnetus", "liiklusõnnetus", "umberkorraldus", "ümberkorraldus",
+        "parkimine", "ummik", "kiiruspiirang"
     ],
     "Üritused": [
-        "uritus", "üritus", "festival", "kontsert", "pidu", "laat", "etendus",
-        "konverents", "seminar", "matk", "jooks", "paev", "päev", "avatud", "programm"
+        "uritus", "üritus", "festival", "kontsert", "pidu", "rahvapidu", "laat",
+        "etendus", "konverents", "seminar", "matk", "rahvajooks", "jooks",
+        "avatud uste", "programm", "tuhistati", "tühistati"
     ],
 }
 
@@ -180,12 +192,31 @@ def extract_article_og_image(article_url):
     return ""
 
 
+def count_keyword_hits(text_lower, keywords):
+    hits = 0
+    for kw in keywords:
+        kw_l = kw.lower()
+        if " " in kw_l or "-" in kw_l:
+            if kw_l in text_lower:
+                hits += 1
+        else:
+            if re.search(r"(?<![a-zäöüõšž])" + re.escape(kw_l) + r"(?![a-zäöüõšž])", text_lower):
+                hits += 1
+    return hits
+
+
 def classify_item(title, summary, source, default_scope, default_category):
-    text = f"{title} {summary} {source}".lower()
+    title_l = (title or "").lower()
+    summary_l = (summary or "").lower()
+    full_l = f"{title_l} {summary_l} {(source or '').lower()}"
     src_lower = (source or "").lower()
 
     scope = default_scope
-    if "tartu" in src_lower or "kultuuriaken" in src_lower or any(k in text for k in TARTU_KEYWORDS):
+    if (
+        src_lower.startswith("tartu")
+        or "kultuuriaken" in src_lower
+        or count_keyword_hits(full_l, TARTU_KEYWORDS) > 0
+    ):
         scope = "tartu"
 
     allowed_cats = (
@@ -197,16 +228,23 @@ def classify_item(title, summary, source, default_scope, default_category):
     scores = {}
     for cat in allowed_cats:
         kws = CATEGORY_KEYWORDS.get(cat, [])
-        score = sum(1 for kw in kws if kw in text)
-        if score > 0:
-            scores[cat] = score
+        title_hits = count_keyword_hits(title_l, kws)
+        summary_hits = count_keyword_hits(summary_l, kws)
+        total_score = title_hits * 3 + summary_hits
+        if total_score > 0:
+            scores[cat] = total_score
+
+    if scores:
+        best_cat, best_score = max(scores.items(), key=lambda x: x[1])
+        if best_score >= 2:
+            return scope, best_cat
+
+    if default_category in allowed_cats:
+        return scope, default_category
 
     if scores:
         best_cat = max(scores.items(), key=lambda x: x[1])[0]
         return scope, best_cat
-
-    if default_category in allowed_cats:
-        return scope, default_category
 
     return scope, ("Üritused" if scope == "tartu" else "Varia")
 
@@ -297,7 +335,6 @@ def fetch_tartu_events():
 
 
 def deduplicate_shared_images(items):
-    """Eemaldab pildi-URL-id, mis korduvad mitmel eri uudisel (nt vaikepildid/logod)."""
     counts = {}
     for item in items:
         img = (item.get("image") or "").strip()
