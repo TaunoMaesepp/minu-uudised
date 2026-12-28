@@ -1,7 +1,183 @@
 {
-  "updated_at": "28.12.2026 14:40",
-  "updated_iso": "2026-12-28T14:40:27.776489+02:00",
+  "updated_at": "28.12.2026 16:43",
+  "updated_iso": "2026-12-28T16:43:15.553131+02:00",
   "articles": [
+    {
+      "title": "Kai Leas: kõige riskantsem on jääda koju ja elu lihtsalt mööda saata",
+      "link": "https://eeter.err.ee/1610235007/kai-leas-koige-riskantsem-on-jaada-koju-ja-elu-lihtsalt-mooda-saata",
+      "summary": "Kihnu saarelt pärit Kai Leas võttis möödunud talvel ette mitu ebatavalist uisumatka, millest üks viis ta koos sõbrannaga Vormsile. Leasi sõnul on sellised ettevõtmised võimalus ennast proovile panna ja kogeda midagi, mis jääb pikaks ajaks meelde.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 16:16:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934123h2287t4.webp"
+    },
+    {
+      "title": "Naiste aastalõputurniiri võitis Harju Laagri",
+      "link": "https://sport.err.ee/1610235061/naiste-aastaloputurniiri-voitis-harju-laagri",
+      "summary": "Kalevi spordihallis toimuval jalgpalli aastalõputurniiril võitis naiste turniiri Harju JK Laagri.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 16:14:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934159haba4t4.jpg"
+    },
+    {
+      "title": "Michal: Kuuba ründamine viib tähelepanu Ukraina sõjalt",
+      "link": "https://www.err.ee/1610235055/michal-kuuba-rundamine-viib-tahelepanu-ukraina-sojalt",
+      "summary": "Peaminister Kristen Michali (RE) sõnul ei jää Eesti Kuuba kommuniste taga igatsema, aga USA rünnak Kuubale ei ole selle tõttu hea, et viib tähelepanu kõrvale Venemaa agressioonilt Ukrainas.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 16:08:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/11/3914749h48d4t4.jpg"
+    },
+    {
+      "title": "Kuressaare pikendas kogenud Sinilaiuga lepingut",
+      "link": "https://sport.err.ee/1610235064/kuressaare-pikendas-kogenud-sinilaiuga-lepingut",
+      "summary": "FC Kuressaare teatas, et on sõlminud lepingupikenduse keskväljamehe Sander Sinilaiu ja ääreründaja Jevgeni Demidoviga.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:56:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934144h4994t4.png"
+    },
+    {
+      "title": "Veidenberg: Kroonika muutus sotsiaalmeedia laienduseks ja sisuturundusajakirjaks",
+      "link": "https://eeter.err.ee/1610234998/veidenberg-kroonika-muutus-sotsiaalmeedia-laienduseks-ja-sisuturundusajakirjaks",
+      "summary": "Endine Kroonika peatoimetaja Ingrid Veidenberg möönis Vikerraadio aastalõpu saates \"Lõpp hea, kõik hea\", et Kroonikast peletas teda eemale ajakirja muutumine sotsiaalmeedia laienduseks.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:55:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934135h9bfet4.webp"
+    },
+    {
+      "title": "USA andis Kuubale õhulöögi",
+      "link": "https://www.err.ee/1610234749/usa-andis-kuubale-ohuloogi",
+      "summary": "USA relvajõud korraldasid ööl vastu esmaspäeva õhurünnaku Kuuba vastu. President Donald Trump teatas, et USA ründas Havanna sadamas asuvat sõjaväerajatist ja mereväe laevatehast ning hoiatas Kuubat vastusammude eest.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 09:30:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3933553h0ed8t4.jpg"
+    },
+    {
+      "title": "Sotsiaalministeerium uuris alkoholi müügilubade võimalust",
+      "link": "https://www.err.ee/1610235044/sotsiaalministeerium-uuris-alkoholi-muugilubade-voimalust",
+      "summary": "Sotsiaalministeerium tellis uuringu, kus analüüsiti alkoholi müügiloa mudeli väljatöötamist.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:35:01 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": ""
+    },
+    {
+      "title": "Slovakkia peaminister Fico kohtus Moskvas Putiniga",
+      "link": "https://www.err.ee/1610235034/slovakkia-peaminister-fico-kohtus-moskvas-putiniga",
+      "summary": "Slovakkia peaminister Robert Fico kohtus esmaspäeval Moskvas Venemaa presidendi Vladimir Putiniga. Tegemist on Fico neljanda visiidiga Kremlisse pärast seda, kui Venemaa alustas 2022. aastal täiemahulist sissetungi Ukrainasse.",
+      "category": "Poliitika",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:21:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934132h6849t4.jpg"
+    },
+    {
+      "title": "Raadiouudised (28.12.2026 15:00:00)",
+      "link": "https://www.err.ee/1610235041/raadiouudised-28-12-2026-15-00-00",
+      "summary": "",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:20:01 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": ""
+    },
+    {
+      "title": "Horvaatlanna saavutas Gosaus esimese suurslaalomi võidu",
+      "link": "https://sport.err.ee/1610235037/horvaatlanna-saavutas-gosaus-esimese-suurslaalomi-voidu",
+      "summary": "Austrias Gosaus toimuval mäesuusatamise MK-etapil võidutses suurslaalomis horvaatlanna Zrinka Ljutic, kelle jaoks oli see esimene võit sel alal.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:18:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934111h06e3t4.jpg"
+    },
+    {
+      "title": "Uus \"Angry Birdsi\" film kogus avanädalavahetusel 12 000 vaatamist",
+      "link": "https://kultuur.err.ee/1610235022/uus-angry-birdsi-film-kogus-avanadalavahetusel-12-000-vaatamist",
+      "summary": "Jõulupühade nädalavahetusel kinodesse jõudnud \"Angry Birdsi\" kolmas film tõi avanädalavahetusel kinno 12 000 vaatajat.",
+      "category": "Kultuur",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:13:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934117h8cc5t4.jpg"
+    },
+    {
+      "title": "Helme: USA likvideerib teda ohustavaid platsdarme",
+      "link": "https://www.err.ee/1610235004/helme-usa-likvideerib-teda-ohustavaid-platsdarme",
+      "summary": "Riigikogu väliskomisjoni aseesimees Mart Helme (EKRE) ütles, et Ameerika Ühendriigid likvideerivad Kuuba ründamisega taas ühe platsdarmi, mida on võimalik USA julgeoleku ohustamiseks kasutada. Helme hinnangul võib järgmine USA rünnaku alla sattuv riik olla Nic",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:12:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/05/06/3519685hb3e5t4.jpg"
+    },
+    {
+      "title": "Burnham kutsus Euroopat üles kasutama Vene külmutatud vara Ukraina toetuseks",
+      "link": "https://www.err.ee/1610235016/burnham-kutsus-euroopat-ules-kasutama-vene-kulmutatud-vara-ukraina-toetuseks",
+      "summary": "Suurbritannia peaminister Andy Burnhami sõnul peab Euroopa otsima lahendusi, et võtta Ukraina toetuseks kasutusele miljardite väärtuses sanktsioneeritud Venemaa varasid.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:04:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934114hb76ct4.jpg"
+    },
+    {
+      "title": "\"Jõulutunneli\" üleskutse peale kogunes tudengitele enam kui 200 000 eurot",
+      "link": "https://eeter.err.ee/1610235019/joulutunneli-uleskutse-peale-kogunes-tudengitele-enam-kui-200-000-eurot",
+      "summary": "Heategevussaade \"Jõulutunnel\" ühendas sel aastal käed Tartu Ülikooli sihtasutusega, et toetada toimetulekuraskustega tudengeid. Telefoniannetuste ja ülekannetega kogunes seitsmenda samba fondile 209 135 eurot.",
+      "category": "Üritused",
+      "scope": "tartu",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 15:03:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/27/3933394hddddt4.jpg"
+    },
+    {
+      "title": "Stelvios võidutsenud Odermatt pääses eksklusiivsesse klubisse",
+      "link": "https://sport.err.ee/1610235001/stelvios-voidutsenud-odermatt-paases-eksklusiivsesse-klubisse",
+      "summary": "Meeste mäesuusatamise MK-sari jätkub sel nädalal Itaalias Stelvios, kus kiirlaskumisel oli parim šveitslane Marco Odermatt. Eestlane Juhan Luik sai 50. koha.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 14:41:00 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934099h5b66t4.jpg"
+    },
+    {
+      "title": "Serbia presidendivalimised võitis üliõpilasliikumise kandidaat",
+      "link": "https://www.err.ee/1610234999/serbia-presidendivalimised-voitis-uliopilasliikumise-kandidaat",
+      "summary": "Serbia presidendivalimised võitis üliõpilasliikumise kandidaat Radomir Saičić.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 14:40:01 +0200",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
+      "image": ""
+    },
     {
       "title": "Otse kell 18: mida otsustas Estonia nõukogu peadirektor Ott Maateni suhtes?",
       "link": "https://kultuur.err.ee/1610234995/otse-kell-18-mida-otsustas-estonia-noukogu-peadirektor-ott-maateni-suhtes",
@@ -10,7 +186,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:33:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/02/13/3201614h6676t4.jpg"
     },
     {
@@ -21,7 +197,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:24:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934096ha7c1t4.jpg"
     },
     {
@@ -32,7 +208,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:20:01 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": ""
     },
     {
@@ -43,7 +219,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:09:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934084h0ecft4.jpg"
     },
     {
@@ -54,7 +230,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:58:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934042h9cbct4.jpg"
     },
     {
@@ -65,19 +241,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 05:46:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933505hbc15t4.jpg"
-    },
-    {
-      "title": "USA andis Kuubale õhulöögi",
-      "link": "https://www.err.ee/1610234749/usa-andis-kuubale-ohuloogi",
-      "summary": "USA relvajõud korraldasid ööl vastu esmaspäeva õhurünnaku Kuuba vastu. President Donald Trump teatas, et USA ründas Havanna sadamas asuvat sõjaväerajatist ja mereväe laevatehast ning hoiatas Kuubat vastusammude eest.",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 09:30:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933553h0ed8t4.jpg"
     },
     {
       "title": "Tsahkna Kuubast: peab lähtuma rahvusvahelisest õigusest ja ÜRO põhikirjast",
@@ -87,7 +252,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:33:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/04/01/3286101h55a3t4.jpg"
     },
     {
@@ -98,7 +263,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:23:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933994h2409t4.jpg"
     },
     {
@@ -109,7 +274,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:54:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933973hdf8at4.jpg"
     },
     {
@@ -120,7 +285,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:50:01 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": ""
     },
     {
@@ -131,7 +296,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:49:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933946h5cfdt4.jpg"
     },
     {
@@ -142,7 +307,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:20:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/05/21/3591226h3f27t4.jpg"
     },
     {
@@ -153,7 +318,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:15:01 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": ""
     },
     {
@@ -164,7 +329,7 @@
       "scope": "tartu",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:08:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933928hc14ct4.jpg"
     },
     {
@@ -175,7 +340,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:07:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933904h1383t4.jpg"
     },
     {
@@ -186,7 +351,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:54:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933910h10e2t4.jpg"
     },
     {
@@ -197,7 +362,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:32:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933838h9b84t4.jpg"
     },
     {
@@ -208,7 +373,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:30:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/01/05/3144976h8d29t4.jpg"
     },
     {
@@ -219,7 +384,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:30:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/10/08/3835306had65t4.jpg"
     },
     {
@@ -230,7 +395,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:54:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/09/01/3789814h6100t4.jpg"
     },
     {
@@ -241,7 +406,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:52:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929446h88e6t4.jpg"
     },
     {
@@ -252,7 +417,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:22:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933556he1b1t4.jpg"
     },
     {
@@ -263,7 +428,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:19:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2023/12/30/2199835h4bc3t4.jpg"
     },
     {
@@ -274,7 +439,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:15:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2017/09/27/408394h0760t4.jpg"
     },
     {
@@ -285,7 +450,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:07:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933574hc79bt4.jpg"
     },
     {
@@ -296,7 +461,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 09:48:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933544h418ct4.jpg"
     },
     {
@@ -307,7 +472,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 09:43:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933562ha027t4.jpg"
     },
     {
@@ -318,7 +483,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 09:35:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2025/12/02/3110700h57b9t4.jpg"
     },
     {
@@ -329,7 +494,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 09:15:02 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": ""
     },
     {
@@ -340,7 +505,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 09:13:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933532ha0aet4.jpg"
     },
     {
@@ -351,7 +516,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 08:58:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933541he56ft4.jpg"
     },
     {
@@ -362,7 +527,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 08:50:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933535h2172t4.jpg"
     },
     {
@@ -373,7 +538,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 08:48:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2022/02/13/1356620h6baat4.png"
     },
     {
@@ -384,173 +549,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 08:39:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
+      "published_at": "2026-12-28T16:43:15.982052+02:00",
       "image": "https://s.err.ee/photo/crop/2026/10/17/3847912h1efct4.jpg"
-    },
-    {
-      "title": "Herem: Venemaa jätkab piiride nihutamist segaduse külvamiseks",
-      "link": "https://www.err.ee/1610234698/herem-venemaa-jatkab-piiride-nihutamist-segaduse-kulvamiseks",
-      "summary": "Kaitseminister Martin Herem peab Venemaa tegevust NATO riikide närvidel mängides ja piiride järjest edasi nihutamisel ootuspäraseks ning vahet ei ole, kas jõuluaegne raketiintsident Soomes juhtus kogemata või oli sihilik. Venemaa ohjeldamiseks näeb ta pikas pe",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 08:28:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/09/13/3804352h6813t4.jpg"
-    },
-    {
-      "title": "Paskotši aitas Gentil enne talvepuhkust mõõnale veenva punkti panna",
-      "link": "https://sport.err.ee/1610234686/paskotsi-aitas-gentil-enne-talvepuhkust-moonale-veenva-punkti-panna",
-      "summary": "Eesti jalgpallikoondise kaitsja Maksim Paskotši tööandja Gent lõpetas Belgia kõrgliigas neljamängulise võiduta seeria, alistades koduväljakul 3:0 Royal Antwerpi meeskonna.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 08:05:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933529hab48t4.jpg"
-    },
-    {
-      "title": "Tudengite toetatud kandidaat võitis Serbia presidendivalimised",
-      "link": "https://www.err.ee/1610234677/tudengite-toetatud-kandidaat-voitis-serbia-presidendivalimised",
-      "summary": "Serbias võitis presidendivalimised ülekaalukalt üliõpilasliikumise toetatud kandidaat Radomir Saičić. Esialgsetel andmetel kogus 65-aastane keemiaprofessor Saičić umbes 84 protsenti häältest.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 07:47:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933526h8337t4.jpg"
-    },
-    {
-      "title": "Trump ei toeta Hiina kiibipiiranguid, kuid laseb seadusel jõustuda",
-      "link": "https://www.err.ee/1610234659/trump-ei-toeta-hiina-kiibipiiranguid-kuid-laseb-seadusel-joustuda",
-      "summary": "USA president Donald Trump jättis allkirjastamata kongressis heaks kiidetud seaduseelnõu, millega karmistatakse tehisintellekti kiipide eksporti Hiinasse. Trump ei pannud eelnõule siiski ka vetot, kuid tema sõnul kahjustaks seadus Hiina ja USA suhteid ning suu",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 07:14:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933514h3801t4.jpg"
-    },
-    {
-      "title": "Yle: NATO saadab Põhjamaade kohale AWACS-i radarlennuki",
-      "link": "https://www.err.ee/1610234647/yle-nato-saadab-pohjamaade-kohale-awacs-i-radarlennuki",
-      "summary": "Soome rahvusringhääling Yle teatas, et NATO saadab jaanuaris Põhjamaade kohale AWACS-tüüpi radarseirelennuki. NATO tugevdab piirkonna õhuseiret ja kaitsevalmidust.",
-      "category": "Poliitika",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 06:48:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933508h238bt4.jpg"
-    },
-    {
-      "title": "Eesti hokikoondislased tulid taas jõuluks koos jääle",
-      "link": "https://sport.err.ee/1610234533/eesti-hokikoondislased-tulid-taas-jouluks-koos-jaale",
-      "summary": "Jäähokikoondislastel on saanud traditsiooniks jõuluajal kokku tulla ja koos treenida. Ka tänavu peale edukat aastat jagasid koondisekaaslased taas jääd.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 23:48:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933484h4eb7t4.jpg"
-    },
-    {
-      "title": "Anu Annus: see tähendab väga palju, et spordiala on nähtud ja tunnustatud",
-      "link": "https://sport.err.ee/1610234527/anu-annus-see-tahendab-vaga-palju-et-spordiala-on-nahtud-ja-tunnustatud",
-      "summary": "Tulevikutähtede kõrval pärjati \"Spordiaasta tähed 2026\" galal ka neid tegijaid, kes teevad ilma veteransportlaste klassis, kuigi ihult ja hingelt neid veteraniks ehk kuidagi nimetada ei saaks. Eesti aasta veteransportlane Anu Annus tunneb uue tiitli üle suurt ",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 23:04:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933481h72eft4.jpg"
-    },
-    {
-      "title": "Serbias toimuvad pühapäeval presidendivalimised ning võitu ennustatakse üliõpilaste esitatud kandidaadile",
-      "link": "https://www.err.ee/1610234542/serbias-toimuvad-puhapaeval-presidendivalimised-ning-voitu-ennustatakse-uliopilaste-esitatud-kandidaadile",
-      "summary": "Serbias toimuvad pühapäeval presidendivalimised, kus oodatakse võitu üliõpilaste esitatud kandidaadile, keemiaprofessorile Radomir Saičićile.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 21:19:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933331h27a1t4.jpg"
-    },
-    {
-      "title": "Sõja 1768. päev:Seirekanalid: Ukraina ballistiline rakett tabas Brjanski elektroonikatehast",
-      "link": "https://www.err.ee/1610234266/soja-1768-paev-seirekanalid-ukraina-ballistiline-rakett-tabas-brjanski-elektroonikatehast",
-      "summary": "Ukraina sõjavägi korraldas 27. detsembri ööl rünnaku Venemaal Brjanski oblastis asuvale elektroonikatehasele, teatasid Telegrami seirekanalid. Esialgsetel andmetel kasutati rünnakus mitmesuguseid rakette, sealhulgas uusimat kodumaist ballistilist raketti FP-7.",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 06:58:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933085h05b8t4.jpg"
-    },
-    {
-      "title": "Henri Apri uue hooaja plaanidest: lähen U-23 EM-ile kulda jahtima",
-      "link": "https://sport.err.ee/1610234518/henri-apri-uue-hooaja-plaanidest-lahen-u-23-em-ile-kulda-jahtima",
-      "summary": "Aasta noorsportlase tiitli noormeeste seas pälvinud teivashüppaja Henri Apri tegi tänavu suure arenguhüppe, kerkides Eesti kõigi aegade edetabelis teisele kohale. Tuleva aasta sügisel siirdub Apri uusi kõrguseid püüdma Ameerikasse.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 22:30:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/22/3930640h9afft4.jpg"
-    },
-    {
-      "title": "Lill ja Kaare saavad MM-i peaproovil toetuda uuele treenerile",
-      "link": "https://sport.err.ee/1610234515/lill-ja-kaare-saavad-mm-i-peaproovil-toetuda-uuele-treenerile",
-      "summary": "Kurlingupaar Harri Lill - Karoliine Kaare asub esmaspäeval võistlema Göteborgis toimuval segapaaride maailma karika etapil, viimasel tuleproovil enne jaanuari alguses aset leidvat MM-i. Viimase aja tulemused annavad enesekindlust, ent MM-iks suuri pingeid sega",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 22:23:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/11/08/3876745heca2t4.jpg"
-    },
-    {
-      "title": "Arand loodab, et tema saavutus motiveerib ka järgmist eestlast proovima",
-      "link": "https://sport.err.ee/1610234512/arand-loodab-et-tema-saavutus-motiveerib-ka-jargmist-eestlast-proovima",
-      "summary": "Stefan Arandist sai nädal tagasi esimene eestlane, kes on võitnud veemoto F1 maailmameistri tiitli. Paariks päevaks koju saabunud sportlast võtsid lennujaamas vastu toetajad ja poolehoidjad.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 22:18:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933337haf6et4.jpg"
-    },
-    {
-      "title": "ETV spordisaade, 27. detsember",
-      "link": "https://sport.err.ee/1610234554/etv-spordisaade-27-detsember",
-      "summary": "Saatejuht Aet Süvari",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 22:17:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/27/3933334h90e5t4.jpg"
-    },
-    {
-      "title": "Aktuaalne kaamera kell 21:00",
-      "link": "https://www.err.ee/1610234548/aktuaalne-kaamera-kell-21-00",
-      "summary": "",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 21:41:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2023/06/26/1971386h8904t4.jpg"
-    },
-    {
-      "title": "Talvine linnutoitmine kogub eestlaste seas populaarsust",
-      "link": "https://www.err.ee/1610234530/talvine-linnutoitmine-kogub-eestlaste-seas-populaarsust",
-      "summary": "Talviste aialindude toitmine kogub eestlaste seas üha enam populaarsust. See pakub ühelt poolt võimalust loodust paremini tundma õppida ja lindude jälgimisest rõõmu tunda, teisalt tasub väikeste värvuliste talvine toitmine end aiapidajatele kuhjaga ära.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Sun, 27 Dec 2026 21:20:00 +0200",
-      "published_at": "2026-12-28T14:40:28.522598+02:00",
-      "image": "https://s.err.ee/photo/crop/2018/11/28/569957h3de1t4.jpg"
     },
     {
       "title": "Linnar Viik: Eesti (tehis)intellekti külluse ajastul. Osa III",
@@ -560,7 +560,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sun, 27 Dec 2026 07:53:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2025/04/04/2812856ha266t4.jpg"
     },
     {
@@ -571,7 +571,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Sat, 26 Dec 2026 07:58:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2025/04/04/2812850h6a9et4.jpg"
     },
     {
@@ -582,7 +582,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Sat, 26 Dec 2026 07:56:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2022/09/21/1616050hd2b5t4.jpg"
     },
     {
@@ -593,7 +593,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 25 Dec 2026 07:56:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931927hfa35t4.jpg"
     },
     {
@@ -604,7 +604,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 24 Dec 2026 10:07:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930103h3b0ft4.jpg"
     },
     {
@@ -615,7 +615,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Thu, 24 Dec 2026 10:06:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921763h5f3ft4.jpg"
     },
     {
@@ -626,7 +626,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 23 Dec 2026 11:43:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931705h7d62t4.jpg"
     },
     {
@@ -637,7 +637,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Wed, 23 Dec 2026 10:38:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925474hbdbdt4.jpg"
     },
     {
@@ -648,7 +648,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 23 Dec 2026 09:25:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931081h30c0t4.jpg"
     },
     {
@@ -659,7 +659,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Wed, 23 Dec 2026 09:15:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3924520hf671t4.jpg"
     },
     {
@@ -670,7 +670,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 23 Dec 2026 09:12:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930052hb2d6t4.png"
     },
     {
@@ -681,7 +681,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 11:41:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3929965h000at4.jpg"
     },
     {
@@ -692,7 +692,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 10:35:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3929854hc3fct4.jpg"
     },
     {
@@ -703,7 +703,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 10:32:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3929815h59c2t4.jpg"
     },
     {
@@ -714,7 +714,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 09:42:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3924454h19a4t4.jpg"
     },
     {
@@ -725,7 +725,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 08:57:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2021/10/14/1184796haa30t4.jpg"
     },
     {
@@ -736,7 +736,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 22 Dec 2026 06:31:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929077hf75at4.png"
     },
     {
@@ -747,7 +747,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 14:29:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3924496h01f0t4.jpg"
     },
     {
@@ -758,7 +758,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 11:44:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3928775h4c59t4.jpg"
     },
     {
@@ -769,7 +769,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 10:24:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2021/06/19/1044441h820at4.jpg"
     },
     {
@@ -780,7 +780,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 10:14:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3928663h87fet4.jpg"
     },
     {
@@ -791,7 +791,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 10:02:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3928633h15e0t4.jpg"
     },
     {
@@ -802,7 +802,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Mon, 21 Dec 2026 09:39:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3924436h6c6ct4.jpg"
     },
     {
@@ -813,7 +813,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Sat, 19 Dec 2026 07:32:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925012h2538t4.jpg"
     },
     {
@@ -824,7 +824,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Fri, 18 Dec 2026 13:35:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925237h57fet4.jpg"
     },
     {
@@ -835,7 +835,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 18 Dec 2026 12:12:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925195hd4b0t4.jpg"
     },
     {
@@ -846,7 +846,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 18 Dec 2026 10:05:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925018hf9fet4.jpg"
     },
     {
@@ -857,7 +857,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Fri, 18 Dec 2026 09:34:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3924994hfc8at4.jpg"
     },
     {
@@ -868,7 +868,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Fri, 18 Dec 2026 09:32:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3924979h17bft4.jpg"
     },
     {
@@ -879,7 +879,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 17 Dec 2026 11:06:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3923818hbc44t4.jpg"
     },
     {
@@ -890,7 +890,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 17 Dec 2026 10:52:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/13/3881176h6ea3t4.jpg"
     },
     {
@@ -901,7 +901,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 17 Dec 2026 10:37:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3923797h36a4t4.jpg"
     },
     {
@@ -912,7 +912,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Thu, 17 Dec 2026 10:06:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921823h4d31t4.jpg"
     },
     {
@@ -923,7 +923,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 11:23:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921607h8268t4.jpg"
     },
     {
@@ -934,7 +934,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 10:48:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2017/04/18/362885h60a6t4.jpg"
     },
     {
@@ -945,7 +945,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 10:40:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921568h772bt4.jpg"
     },
     {
@@ -956,7 +956,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 10:17:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921550haa55t4.jpg"
     },
     {
@@ -967,7 +967,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 10:06:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921544h5110t4.jpg"
     },
     {
@@ -978,7 +978,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Wed, 16 Dec 2026 09:30:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/16/3921436h5293t4.png"
     },
     {
@@ -989,7 +989,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 14:18:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/15/3920425h86cbt4.png"
     },
     {
@@ -1000,7 +1000,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 11:46:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/15/3919420h48aet4.jpg"
     },
     {
@@ -1011,7 +1011,7 @@
       "scope": "tartu",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 10:17:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/15/3919147hfd9ft4.jpg"
     },
     {
@@ -1022,7 +1022,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 09:47:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/15/3919102h6bf5t4.jpg"
     },
     {
@@ -1033,7 +1033,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 09:41:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/15/3919090h00a0t4.jpg"
     },
     {
@@ -1044,7 +1044,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Tue, 15 Dec 2026 09:29:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/14/3918190h562dt4.jpg"
     },
     {
@@ -1055,7 +1055,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 14 Dec 2026 13:42:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/14/3918301h6f72t4.jpg"
     },
     {
@@ -1066,7 +1066,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 14 Dec 2026 13:33:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2020/12/08/857572hbc66t4.jpg"
     },
     {
@@ -1077,7 +1077,7 @@
       "scope": "eesti",
       "source": "ERR Novaator",
       "published_raw": "Mon, 14 Dec 2026 10:23:00 +0200",
-      "published_at": "2026-12-28T14:40:29.260934+02:00",
+      "published_at": "2026-12-28T16:43:16.719712+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/14/3917608haa4ct4.jpg"
     },
     {
@@ -1088,7 +1088,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sun, 27 Dec 2026 12:21:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933154h203ct4.png"
     },
     {
@@ -1099,7 +1099,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sun, 27 Dec 2026 12:05:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933130hf507t4.png"
     },
     {
@@ -1110,7 +1110,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sun, 27 Dec 2026 11:13:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933127h0e4dt4.png"
     },
     {
@@ -1121,7 +1121,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sun, 27 Dec 2026 09:29:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933103h88e5t4.png"
     },
     {
@@ -1132,7 +1132,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 26 Dec 2026 15:15:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2014/12/01/267393h5c39t4.jpg"
     },
     {
@@ -1143,7 +1143,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 26 Dec 2026 13:38:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932968hc1a6t4.png"
     },
     {
@@ -1154,7 +1154,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 26 Dec 2026 12:17:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932932h2b1et4.jpg"
     },
     {
@@ -1165,7 +1165,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 26 Dec 2026 11:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932863h266bt4.jpg"
     },
     {
@@ -1176,7 +1176,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Sat, 26 Dec 2026 10:40:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932890h1a7et4.png"
     },
     {
@@ -1187,7 +1187,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 25 Dec 2026 13:16:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932389h2572t4.png"
     },
     {
@@ -1198,7 +1198,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Fri, 25 Dec 2026 11:38:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/20/3890266hc8adt4.jpg"
     },
     {
@@ -1209,7 +1209,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 24 Dec 2026 13:22:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2024/09/12/2544053h5e5ft4.jpg"
     },
     {
@@ -1220,7 +1220,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 24 Dec 2026 11:24:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/02/28/3233996haac8t4.jpg"
     },
     {
@@ -1231,7 +1231,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 24 Dec 2026 10:47:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2022/12/21/1721512h82f3t4.jpg"
     },
     {
@@ -1242,7 +1242,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Thu, 24 Dec 2026 09:27:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2024/11/22/2630404heecct4.jpg"
     },
     {
@@ -1253,7 +1253,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 15:22:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931858h2a22t4.jpg"
     },
     {
@@ -1264,7 +1264,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 15:17:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932392h5929t4.png"
     },
     {
@@ -1275,7 +1275,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 12:00:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930334hd5b8t4.jpg"
     },
     {
@@ -1286,7 +1286,7 @@
       "scope": "tartu",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 11:43:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931852h4de7t4.jpg"
     },
     {
@@ -1297,7 +1297,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 11:38:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/02/23/3222479h16b3t4.jpg"
     },
     {
@@ -1308,7 +1308,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 11:31:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931804h98a7t4.jpg"
     },
     {
@@ -1319,7 +1319,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 11:24:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931792hc968t4.jpg"
     },
     {
@@ -1330,7 +1330,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 10:50:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931201h775bt4.jpg"
     },
     {
@@ -1341,7 +1341,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 10:14:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931117h7502t4.jpg"
     },
     {
@@ -1352,7 +1352,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Wed, 23 Dec 2026 05:23:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931018h3c6at4.jpg"
     },
     {
@@ -1363,7 +1363,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 18:53:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2025/11/20/3095934h534ct4.jpg"
     },
     {
@@ -1374,7 +1374,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 18:45:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2024/10/07/2573395had82t4.jpg"
     },
     {
@@ -1385,7 +1385,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 18:45:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930469hcfddt4.jpg"
     },
     {
@@ -1396,7 +1396,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 18:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930463hdfd1t4.jpg"
     },
     {
@@ -1407,7 +1407,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 17:20:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930424h0a6dt4.jpg"
     },
     {
@@ -1418,7 +1418,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 15:07:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930253h8f80t4.jpg"
     },
     {
@@ -1429,7 +1429,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 14:32:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/07/22/3715315h4076t4.jpg"
     },
     {
@@ -1440,7 +1440,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 12:58:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930067h2a25t4.png"
     },
     {
@@ -1451,7 +1451,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 12:37:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/03/3870511h5c4dt4.jpg"
     },
     {
@@ -1462,7 +1462,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 12:02:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/01/20/3159773hdd1bt4.jpg"
     },
     {
@@ -1473,7 +1473,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 11:14:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929579hb243t4.jpg"
     },
     {
@@ -1484,7 +1484,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 09:05:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/09/01/3790297h8f52t4.jpg"
     },
     {
@@ -1495,7 +1495,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Tue, 22 Dec 2026 06:35:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/09/25/3819382h4cfct4.jpg"
     },
     {
@@ -1506,7 +1506,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Mon, 21 Dec 2026 19:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929503h0f6et4.png"
     },
     {
@@ -1517,7 +1517,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Mon, 21 Dec 2026 18:58:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929557h777ft4.png"
     },
     {
@@ -1528,7 +1528,7 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Mon, 21 Dec 2026 17:43:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929491he077t4.png"
     },
     {
@@ -1539,19 +1539,85 @@
       "scope": "eesti",
       "source": "ERR Kultuur",
       "published_raw": "Mon, 21 Dec 2026 15:15:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
+      "published_at": "2026-12-28T16:43:17.846254+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/21/3929152hae95t4.jpg"
     },
     {
-      "title": "Teater laulab | Katkendid Tallinna Linnateatri lavastusest \"Alguses oli laul\"",
-      "link": "https://kultuur.err.ee/1610230810/teater-laulab-katkendid-tallinna-linnateatri-lavastusest-alguses-oli-laul",
-      "summary": "Sel hooajal kostitab kultuurisaade \"OP\" vaatajaid rubriigiga \"Teater laulab\". Läinud nädalal võtsid stuudios koha sisse Tallinna Linnateatri näitlejad.",
-      "category": "Kultuur",
+      "title": "Paskotši aitas Gentil enne talvepuhkust mõõnale veenva punkti panna",
+      "link": "https://sport.err.ee/1610234686/paskotsi-aitas-gentil-enne-talvepuhkust-moonale-veenva-punkti-panna",
+      "summary": "Eesti jalgpallikoondise kaitsja Maksim Paskotši tööandja Gent lõpetas Belgia kõrgliigas neljamängulise võiduta seeria, alistades koduväljakul 3:0 Royal Antwerpi meeskonna.",
+      "category": "Sport",
       "scope": "eesti",
-      "source": "ERR Kultuur",
-      "published_raw": "Mon, 21 Dec 2026 13:41:00 +0200",
-      "published_at": "2026-12-28T14:40:30.232300+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/21/3928918h9162t4.jpg"
+      "source": "ERR Sport",
+      "published_raw": "Mon, 28 Dec 2026 08:05:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3933529hab48t4.jpg"
+    },
+    {
+      "title": "Eesti hokikoondislased tulid taas jõuluks koos jääle",
+      "link": "https://sport.err.ee/1610234533/eesti-hokikoondislased-tulid-taas-jouluks-koos-jaale",
+      "summary": "Jäähokikoondislastel on saanud traditsiooniks jõuluajal kokku tulla ja koos treenida. Ka tänavu peale edukat aastat jagasid koondisekaaslased taas jääd.",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 23:48:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/27/3933484h4eb7t4.jpg"
+    },
+    {
+      "title": "Anu Annus: see tähendab väga palju, et spordiala on nähtud ja tunnustatud",
+      "link": "https://sport.err.ee/1610234527/anu-annus-see-tahendab-vaga-palju-et-spordiala-on-nahtud-ja-tunnustatud",
+      "summary": "Tulevikutähtede kõrval pärjati \"Spordiaasta tähed 2026\" galal ka neid tegijaid, kes teevad ilma veteransportlaste klassis, kuigi ihult ja hingelt neid veteraniks ehk kuidagi nimetada ei saaks. Eesti aasta veteransportlane Anu Annus tunneb uue tiitli üle suurt ",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 23:04:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/27/3933481h72eft4.jpg"
+    },
+    {
+      "title": "Henri Apri uue hooaja plaanidest: lähen U-23 EM-ile kulda jahtima",
+      "link": "https://sport.err.ee/1610234518/henri-apri-uue-hooaja-plaanidest-lahen-u-23-em-ile-kulda-jahtima",
+      "summary": "Aasta noorsportlase tiitli noormeeste seas pälvinud teivashüppaja Henri Apri tegi tänavu suure arenguhüppe, kerkides Eesti kõigi aegade edetabelis teisele kohale. Tuleva aasta sügisel siirdub Apri uusi kõrguseid püüdma Ameerikasse.",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 22:30:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/22/3930640h9afft4.jpg"
+    },
+    {
+      "title": "Lill ja Kaare saavad MM-i peaproovil toetuda uuele treenerile",
+      "link": "https://sport.err.ee/1610234515/lill-ja-kaare-saavad-mm-i-peaproovil-toetuda-uuele-treenerile",
+      "summary": "Kurlingupaar Harri Lill - Karoliine Kaare asub esmaspäeval võistlema Göteborgis toimuval segapaaride maailma karika etapil, viimasel tuleproovil enne jaanuari alguses aset leidvat MM-i. Viimase aja tulemused annavad enesekindlust, ent MM-iks suuri pingeid sega",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 22:23:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/08/3876745heca2t4.jpg"
+    },
+    {
+      "title": "Arand loodab, et tema saavutus motiveerib ka järgmist eestlast proovima",
+      "link": "https://sport.err.ee/1610234512/arand-loodab-et-tema-saavutus-motiveerib-ka-jargmist-eestlast-proovima",
+      "summary": "Stefan Arandist sai nädal tagasi esimene eestlane, kes on võitnud veemoto F1 maailmameistri tiitli. Paariks päevaks koju saabunud sportlast võtsid lennujaamas vastu toetajad ja poolehoidjad.",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 22:18:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/27/3933337haf6et4.jpg"
+    },
+    {
+      "title": "ETV spordisaade, 27. detsember",
+      "link": "https://sport.err.ee/1610234554/etv-spordisaade-27-detsember",
+      "summary": "Saatejuht Aet Süvari",
+      "category": "Sport",
+      "scope": "eesti",
+      "source": "ERR Sport",
+      "published_raw": "Sun, 27 Dec 2026 22:17:00 +0200",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/27/3933334h90e5t4.jpg"
     },
     {
       "title": "Venemaa jalgpall piilub endiselt Aasia poole",
@@ -1561,7 +1627,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 21:05:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933241h4f34t4.jpg"
     },
     {
@@ -1572,7 +1638,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 20:43:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933226h77c3t4.jpg"
     },
     {
@@ -1583,7 +1649,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 20:29:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933208hd1a3t4.jpg"
     },
     {
@@ -1594,7 +1660,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 19:45:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933283h67bet4.jpg"
     },
     {
@@ -1605,7 +1671,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 18:43:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933217h3799t4.jpg"
     },
     {
@@ -1616,7 +1682,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 18:01:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933223h2651t4.jpg"
     },
     {
@@ -1627,7 +1693,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 17:02:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933214hd9fct4.jpg"
     },
     {
@@ -1638,7 +1704,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 16:41:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933211h2114t4.jpg"
     },
     {
@@ -1649,7 +1715,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 16:06:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933205hd05dt4.jpg"
     },
     {
@@ -1660,7 +1726,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 15:45:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2025/02/27/2761463h1a23t4.jpg"
     },
     {
@@ -1671,7 +1737,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 15:01:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2020/03/05/757248h8345t4.jpg"
     },
     {
@@ -1682,7 +1748,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 14:25:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933175hf628t4.jpg"
     },
     {
@@ -1693,7 +1759,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 13:49:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/06/3875167h469bt4.jpg"
     },
     {
@@ -1704,7 +1770,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 13:11:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/04/3871693h1ea5t4.jpg"
     },
     {
@@ -1715,7 +1781,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 12:28:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933151hcaf5t4.jpg"
     },
     {
@@ -1726,7 +1792,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 11:45:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933124h522at4.jpg"
     },
     {
@@ -1737,7 +1803,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 11:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933112h906at4.jpg"
     },
     {
@@ -1748,7 +1814,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 10:30:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/17/3924343hd887t4.jpg"
     },
     {
@@ -1759,7 +1825,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 10:07:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/02/3869410h5d9bt4.jpg"
     },
     {
@@ -1770,7 +1836,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 09:24:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933100h13f7t4.jpg"
     },
     {
@@ -1781,7 +1847,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 08:41:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933094hee93t4.jpg"
     },
     {
@@ -1792,7 +1858,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sun, 27 Dec 2026 08:06:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933091he190t4.jpg"
     },
     {
@@ -1803,7 +1869,7 @@
       "scope": "tartu",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 19:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933058h3197t4.jpg"
     },
     {
@@ -1814,7 +1880,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 18:18:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933034h433ct4.jpg"
     },
     {
@@ -1825,7 +1891,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 17:37:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933019h05bct4.jpg"
     },
     {
@@ -1836,7 +1902,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 16:52:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933001h1d72t4.jpg"
     },
     {
@@ -1847,7 +1913,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 16:28:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933010h9141t4.jpg"
     },
     {
@@ -1858,7 +1924,7 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 16:04:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3933007h61b2t4.jpg"
     },
     {
@@ -1869,52 +1935,8 @@
       "scope": "eesti",
       "source": "ERR Sport",
       "published_raw": "Sat, 26 Dec 2026 11:41:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
+      "published_at": "2026-12-28T16:43:18.424899+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932926h1f53t4.jpg"
-    },
-    {
-      "title": "GP-võitja Mao Shimada pidi Jaapani meistrivõitlustel pronksiga leppima",
-      "link": "https://sport.err.ee/1610234053/gp-voitja-mao-shimada-pidi-jaapani-meistrivoitlustel-pronksiga-leppima",
-      "summary": "Iluuisutamise Jaapani meistrivõistlustel võitis naiste üksiksõidus esimest korda kuldmedali Ami Nakai.",
-      "category": "Sport",
-      "scope": "eesti",
-      "source": "ERR Sport",
-      "published_raw": "Sat, 26 Dec 2026 14:46:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/26/3932992hbddct4.jpg"
-    },
-    {
-      "title": "Spordiajakirjanike valik: Niina Petrõkina tegi peaaegu puhta töö",
-      "link": "https://sport.err.ee/1610234035/spordiajakirjanike-valik-niina-petrokina-tegi-peaaegu-puhta-too",
-      "summary": "22. detsembril toimunud pidulikul galal \"Spordiaasta tähed 2026\" jagati kuldsed Kristjanid aasta parimatele sportlastele, treeneritele ja võistkondadele. Lõpptulemus selgus kolme hääletuse tulemuste liitmisel – rahvas, spordiorganisatsioonid ja spordiajakirjan",
-      "category": "Sport",
-      "scope": "eesti",
-      "source": "ERR Sport",
-      "published_raw": "Sat, 26 Dec 2026 14:17:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/26/3932989h86act4.jpg"
-    },
-    {
-      "title": "Hiina tennisetäht jääb agendi vea tõttu slämmiturniirilt kõrvale",
-      "link": "https://sport.err.ee/1610234026/hiina-tennisetaht-jaab-agendi-vea-tottu-slammiturniirilt-korvale",
-      "summary": "Hiina tennisist Zhang Zhizhen jääb aasta esimeselt slämmiturniirilt ehk Austraalia lahtistelt meistrivõistlustelt eemale, kuna väidetavalt unustas tema agent mängija nime kirja panna.",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR Sport",
-      "published_raw": "Sat, 26 Dec 2026 13:49:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/26/3932977ha228t4.jpg"
-    },
-    {
-      "title": "Kotsari koduklubi sai liidrilt suure kaotuse",
-      "link": "https://sport.err.ee/1610234011/kotsari-koduklubi-sai-liidrilt-suure-kaotuse",
-      "summary": "Eesti korvpallikoondislase Maik-Kalev Kotsari koduklubi Yokohama B-Corsairs pidi Jaapani kõrgliigas tunnistama kodupubliku ees liiga liidri Sendai 89ersi 92:64 paremust.",
-      "category": "Sport",
-      "scope": "eesti",
-      "source": "ERR Sport",
-      "published_raw": "Sat, 26 Dec 2026 13:15:00 +0200",
-      "published_at": "2026-12-28T14:40:30.958223+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/26/3932956h685ft4.jpg"
     },
     {
       "title": "Birk Rohelend: krimkad on ka vaimsele tervisele väga head",
@@ -1924,7 +1946,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sun, 27 Dec 2026 13:06:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925354hdff7t4.jpg"
     },
     {
@@ -1935,7 +1957,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sun, 27 Dec 2026 10:45:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3925240hf110t4.jpg"
     },
     {
@@ -1946,7 +1968,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sun, 27 Dec 2026 10:29:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/10/3913993h4d5dt4.jpg"
     },
     {
@@ -1957,7 +1979,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sun, 27 Dec 2026 10:05:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/18/3926581h5dc9t4.png"
     },
     {
@@ -1968,7 +1990,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sun, 27 Dec 2026 09:16:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2024/12/18/2660164h3837t4.jpg"
     },
     {
@@ -1979,7 +2001,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 16:17:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932749h49c5t4.jpg"
     },
     {
@@ -1990,7 +2012,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 14:22:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932698h2efet4.jpg"
     },
     {
@@ -2001,7 +2023,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 14:00:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932629h46bdt4.jpg"
     },
     {
@@ -2012,7 +2034,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 13:04:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932959heee3t4.png"
     },
     {
@@ -2023,7 +2045,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 11:53:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932734h9034t4.jpg"
     },
     {
@@ -2034,7 +2056,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 11:27:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932764h5878t4.jpg"
     },
     {
@@ -2045,7 +2067,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 11:05:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932785h664bt4.jpg"
     },
     {
@@ -2056,7 +2078,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Sat, 26 Dec 2026 10:08:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/26/3932881h7e81t4.png"
     },
     {
@@ -2067,7 +2089,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 21:22:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932722h6187t4.jpg"
     },
     {
@@ -2078,7 +2100,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 20:47:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932644hf394t4.jpg"
     },
     {
@@ -2089,7 +2111,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 20:20:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932413h595dt4.png"
     },
     {
@@ -2100,7 +2122,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 19:58:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932605h809et4.jpg"
     },
     {
@@ -2111,7 +2133,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 19:30:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932419h928bt4.png"
     },
     {
@@ -2122,7 +2144,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 19:21:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932539hae51t4.jpg"
     },
     {
@@ -2133,7 +2155,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 12:19:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932530h527dt4.jpg"
     },
     {
@@ -2144,7 +2166,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 13:04:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": ""
     },
     {
@@ -2155,7 +2177,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 12:42:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932233h1f04t4.jpg"
     },
     {
@@ -2166,7 +2188,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 12:27:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931234h9b29t4.webp"
     },
     {
@@ -2177,7 +2199,7 @@
       "scope": "tartu",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 12:08:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/25/3932377h027dt4.png"
     },
     {
@@ -2188,7 +2210,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 10:16:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932212ha0edt4.jpg"
     },
     {
@@ -2199,7 +2221,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Fri, 25 Dec 2026 09:00:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932230h18cat4.jpg"
     },
     {
@@ -2210,7 +2232,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 20:45:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932194h87e9t4.jpg"
     },
     {
@@ -2221,7 +2243,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 20:30:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932188h1286t4.jpg"
     },
     {
@@ -2232,7 +2254,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 12:47:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": ""
     },
     {
@@ -2243,7 +2265,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 11:58:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2019/02/02/595748hac64t4.jpg"
     },
     {
@@ -2254,7 +2276,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 10:15:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/24/3932080h0229t4.webp"
     },
     {
@@ -2265,7 +2287,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Thu, 24 Dec 2026 09:00:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931891h8654t4.png"
     },
     {
@@ -2276,7 +2298,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Wed, 23 Dec 2026 16:36:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/23/3931105h18d5t4.webp"
     },
     {
@@ -2287,7 +2309,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Wed, 23 Dec 2026 14:00:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2023/10/31/2131834h3aa9t4.jpg"
     },
     {
@@ -2298,7 +2320,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Wed, 23 Dec 2026 08:17:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930895h69edt4.jpg"
     },
     {
@@ -2309,7 +2331,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Wed, 23 Dec 2026 08:15:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930775h515at4.jpg"
     },
     {
@@ -2320,7 +2342,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Wed, 23 Dec 2026 08:11:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930655h5cc5t4.jpg"
     },
     {
@@ -2331,7 +2353,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Tue, 22 Dec 2026 20:28:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930505hb3cet4.png"
     },
     {
@@ -2342,7 +2364,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Tue, 22 Dec 2026 15:06:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2021/03/18/958654h83f6t4.jpg"
     },
     {
@@ -2353,7 +2375,7 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Tue, 22 Dec 2026 14:10:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3930106h9b76t4.png"
     },
     {
@@ -2364,41 +2386,8 @@
       "scope": "eesti",
       "source": "ERR Menu",
       "published_raw": "Tue, 22 Dec 2026 12:06:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
+      "published_at": "2026-12-28T16:43:19.564700+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3929983h486at4.png"
-    },
-    {
-      "title": "Toomas Tross: mul tuleb juba augustikuus pahvakas jõulutunnet peale",
-      "link": "https://eeter.err.ee/1610231446/toomas-tross-mul-tuleb-juba-augustikuus-pahvakas-joulutunnet-peale",
-      "summary": "Haide Männamäe rääkis \"Terevisioonis\", et tütred Emma ja Anni on nüüdseks kodust välja kolinud, aga ema süda on rahul, sest tüdrukud on neile väga lähedal ja jõulude ajal tulevad kõik kokku. Toomas Tross on pere kõige suurem jõuluentusiast, kellel on jõulude a",
-      "category": "Meelelahutus",
-      "scope": "eesti",
-      "source": "ERR Menu",
-      "published_raw": "Tue, 22 Dec 2026 11:04:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/22/3929899ha88et4.png"
-    },
-    {
-      "title": "Frederik Mustonen: olen suur südamepuistaja, aga on teemasid, millest pole julgenud avatult rääkida",
-      "link": "https://eeter.err.ee/1610231323/frederik-mustonen-olen-suur-sudamepuistaja-aga-on-teemasid-millest-pole-julgenud-avatult-raakida",
-      "summary": "Frederik Mustonen artistinimega Boipepperoni rääkis saates \"Käbi ei kuku...\", et ta on väga poputatud ja hea laps ning suur südamepuistaja, aga temalgi on saladusi, mida emaga jagada ei julgenud ning küsis abi pigem isa käest. Õpetajana töötava Katrini sõnul p",
-      "category": "Meelelahutus",
-      "scope": "eesti",
-      "source": "ERR Menu",
-      "published_raw": "Tue, 22 Dec 2026 10:29:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/19/3928216hb36ft4.webp"
-    },
-    {
-      "title": "Indrek Vaheoja: hevimuusika pani mu maailma paika juba 3. klassis",
-      "link": "https://eeter.err.ee/1610230939/indrek-vaheoja-hevimuusika-pani-mu-maailma-paika-juba-3-klassis",
-      "summary": "Hingelt ja südamelt hevimees Indrek Vaheoja rääkis saates \"Heli nälg\", et tema lapsepõlve iidol oli Gunnar Graps, kelle kontserdil ta käis juba 3. klassis. Vaheoja tõdes, et metal-festivalil käimine on tema jaoks nagu palverännak, kus ta elu põhimõtted lähevad",
-      "category": "Meelelahutus",
-      "scope": "eesti",
-      "source": "ERR Menu",
-      "published_raw": "Tue, 22 Dec 2026 08:18:00 +0200",
-      "published_at": "2026-12-28T14:40:33.016767+02:00",
-      "image": "https://s.err.ee/photo/crop/2018/11/21/583019hfe6ft4.jpg"
     },
     {
       "title": "Tartu jõululinn",
@@ -2408,7 +2397,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/886843038_1590258723129580_3376679451809166947_n.jpg"
     },
     {
@@ -2419,7 +2408,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/tartukunstimaja_aastanaitus_fb_1920x1005.jpg"
     },
     {
@@ -2430,7 +2419,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/33289/1920x1080_koduleht-UUS-1360x765.jpg"
     },
     {
@@ -2441,7 +2430,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-06/ek_630x360_aastalopp_tko.jpg"
     },
     {
@@ -2452,7 +2441,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/aastavahetus-tartus.jpg"
     },
     {
@@ -2463,7 +2452,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/talvine-linnalaager-2026.jpg"
     },
     {
@@ -2474,7 +2463,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/703/1920x1080_koduleht-1360x765.jpg"
     },
     {
@@ -2485,7 +2474,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/67473/faust_poster.jpg"
     },
     {
@@ -2496,7 +2485,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/61653/lepatriinude-joulud.jpg"
     },
     {
@@ -2507,7 +2496,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/23084/1920x1080_koduleht-9-1360x765.jpg"
     },
     {
@@ -2518,7 +2507,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-07/abba-1080.jpg"
     },
     {
@@ -2529,7 +2518,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-10/ines-1080.jpg"
     },
     {
@@ -2540,7 +2529,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/banner.uus_.jpg"
     },
     {
@@ -2551,7 +2540,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/66528/4cdIi901D3U2VWKKHNosCA45nXIDAb-metaS1BEX1lDU0VfMTA4MHgxOTIwX1N0b3J5LmpwZw%3D%3D-.jpg"
     },
     {
@@ -2562,36 +2551,36 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T14:40:35.582336+02:00",
+      "published_at": "2026-12-28T16:43:21.197678+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/66460/eQx6Kgdjhadn0R0axlts0tZ0MMBRZ1-metaS1BELUNsdWItS2lkXzI1OTJ4Mzg0MC5qcGc%3D-.jpg"
     }
   ],
   "digest": {
     "highlights": [
-      "Otse kell 18: mida otsustas Estonia nõukogu peadirektor Ott Maateni suhtes?",
-      "Keelenupp. Kas peame iga asja eest tänama?",
-      "Politsei sõitis pühade ajal 145 korda välja lähisuhtevägivalla pärast",
-      "Saksamaal varises kokku neljakorruseline kortermaja",
-      "NFL: San Franciscol ei õnnestunud Kansas City needust murda"
+      "Kai Leas: kõige riskantsem on jääda koju ja elu lihtsalt mööda saata",
+      "Naiste aastalõputurniiri võitis Harju Laagri",
+      "Michal: Kuuba ründamine viib tähelepanu Ukraina sõjalt",
+      "Kuressaare pikendas kogenud Sinilaiuga lepingut",
+      "Veidenberg: Kroonika muutus sotsiaalmeedia laienduseks ja sisuturundusajakirjaks"
     ],
     "regional_overview": "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates."
   },
   "fuel_prices": {
     "region": "Tartu",
     "bensiin_95": "1.574",
-    "bensiin_98": "1.589",
+    "bensiin_98": "1.634",
     "diisel": "--",
     "unit": "€/l",
     "source": "Circle K · Tartu",
-    "updated_at": "28.12.2026 14:40"
+    "updated_at": "28.12.2026 16:43"
   },
   "electricity_price": {
     "region": "Eesti (NP)",
-    "price_mwh": 25.48,
-    "price_kwh": 0.0255,
-    "price_senti_kwh": 2.55,
+    "price_mwh": 34.31,
+    "price_kwh": 0.0343,
+    "price_senti_kwh": 3.43,
     "unit": "EUR/MWh",
     "source": "Elering / Nord Pool",
-    "updated_at": "28.12.2026 14:40"
+    "updated_at": "28.12.2026 16:43"
   }
 }
