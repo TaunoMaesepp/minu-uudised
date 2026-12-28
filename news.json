@@ -1,7 +1,106 @@
 {
-  "updated_at": "28.12.2026 18:38",
-  "updated_iso": "2026-12-28T18:38:46.332422+02:00",
+  "updated_at": "28.12.2026 20:32",
+  "updated_iso": "2026-12-28T20:32:51.809306+02:00",
   "articles": [
+    {
+      "title": "Ülle Madise: Eestis ja maailmas on saanud moeks hakata õige hõlma",
+      "link": "https://www.err.ee/1610234866/ulle-madise-eestis-ja-maailmas-on-saanud-moeks-hakata-oige-holma",
+      "summary": "Eesti ja maailma suurim mure on usalduskriis ehk mood hakata õige hõlma: lõhkuda usaldusväärsete institutsioonide usaldust, et oma valijaid köita ja teiste mahategemise ja usalduse hävitamise teel punkte noppida, ütles president Ülle Madise ERR-ile antud aasta",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 20:19:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3933796h510at4.jpg"
+    },
+    {
+      "title": "Aigro pääses Nelja hüppemäe turneel lõppvõistlusele",
+      "link": "https://sport.err.ee/1610235187/aigro-paases-nelja-huppemae-turneel-loppvoistlusele",
+      "summary": "Saksamaal Oberstdorfis alanud Nelja hüppemäe turneel pääses Eesti suusahüppajatest kvalifikatsioonist edasi Artti Aigro.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 20:08:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934294h6a9at4.jpg"
+    },
+    {
+      "title": "USA andis Kuubale õhulöögi",
+      "link": "https://www.err.ee/1610234749/usa-andis-kuubale-ohuloogi",
+      "summary": "USA relvajõud korraldasid ööl vastu esmaspäeva õhurünnaku Kuuba vastu. President Donald Trump teatas, et USA ründas Havanna sadamas asuvat sõjaväerajatist ja mereväe laevatehast ning hoiatas Kuubat vastusammude eest.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 09:30:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3933553h0ed8t4.jpg"
+    },
+    {
+      "title": "Ott Maateni umbusaldamine Estonia nõukogus läks läbi",
+      "link": "https://kultuur.err.ee/1610234995/ott-maateni-umbusaldamine-estonia-noukogus-laks-labi",
+      "summary": "Esmaspäeval aset leidnud rahvusooper Estonia erakorralisel nõukogu istungil toimus peadirektor Ott Maateni umbusaldushääletus, mis sai häälteenamuse. Maateni viimane päev rahvusooperi peadirektorina on 31. detsembril.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 14:33:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934213h6b46t4.jpg"
+    },
+    {
+      "title": "Nelja hüppemäe turnee esimene võit kuulus norralannale",
+      "link": "https://sport.err.ee/1610235181/nelja-huppemae-turnee-esimene-voit-kuulus-norralannale",
+      "summary": "Suusahüppajate traditsiooniline Nelja hüppemäe turnee sai esmaspäeval avalöögi Saksamaal Oberstdorfis. Sellest hooajast on esmakordselt võistlustules ka naised ning esimene võit kuulus norralannale Eirin Maria Kvandalile.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 19:23:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934216h18adt4.jpg"
+    },
+    {
+      "title": "Putin helistas Stubbile: rakett sattus Soome tehnilise rikke tõttu",
+      "link": "https://www.err.ee/1610235145/putin-helistas-stubbile-rakett-sattus-soome-tehnilise-rikke-tottu",
+      "summary": "Soome president Alexander Stubb pidas esmaspäeval telefonivestluse Venemaa presidendi Vladimir Putiniga. Putin tunnistas, et Venemaa rakett sattus Soome tehnilise rikke tõttu.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 17:22:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/12/28/3934201hbf06t4.jpg"
+    },
+    {
+      "title": "Aktuaalne kaamera kell 18:30",
+      "link": "https://www.err.ee/1610235172/aktuaalne-kaamera-kell-18-30",
+      "summary": "",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 19:06:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2023/06/26/1971386h8904t4.jpg"
+    },
+    {
+      "title": "Kaare ja Lill alistasid nii Šveitsi kui ka Läti paari",
+      "link": "https://sport.err.ee/1610235160/kaare-ja-lill-alistasid-nii-sveitsi-kui-ka-lati-paari",
+      "summary": "Kurlingu segapaar Karoliine Kaare ja Harri Lill võitis Göteborgis toimuval MK-etapil avapäeval mõlemad kohtumised.",
+      "category": "Välismaailm",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 19:01:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/11/29/3901312hbb52t4.jpg"
+    },
+    {
+      "title": "Uimastite tarvitamine ja üledoosisurmade arv on Eestis taas kasvanud",
+      "link": "https://www.err.ee/1610235142/uimastite-tarvitamine-ja-uledoosisurmade-arv-on-eestis-taas-kasvanud",
+      "summary": "Reoveeuuringute esialgsed tulemused näitavad nii kanepi kui ka kokaiini tarvitamise tõusu. Ka narkokuritegusid on varasemast rohkem.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 18:41:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/02/11/3196841hcdb5t4.jpg"
+    },
     {
       "title": "Unibet Arena tegevjuht: paneb nördima, et riigil ega linnal ei ole huvi multihalli vastu",
       "link": "https://sport.err.ee/1610235154/unibet-arena-tegevjuht-paneb-nordima-et-riigil-ega-linnal-ei-ole-huvi-multihalli-vastu",
@@ -10,7 +109,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 18:36:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/05/26/3596905h7041t4.jpg"
     },
     {
@@ -21,30 +120,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 18:35:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
-    },
-    {
-      "title": "USA andis Kuubale õhulöögi",
-      "link": "https://www.err.ee/1610234749/usa-andis-kuubale-ohuloogi",
-      "summary": "USA relvajõud korraldasid ööl vastu esmaspäeva õhurünnaku Kuuba vastu. President Donald Trump teatas, et USA ründas Havanna sadamas asuvat sõjaväerajatist ja mereväe laevatehast ning hoiatas Kuubat vastusammude eest.",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 09:30:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933553h0ed8t4.jpg"
-    },
-    {
-      "title": "Otse kell 18: mida otsustas Estonia nõukogu peadirektor Ott Maateni suhtes?",
-      "link": "https://kultuur.err.ee/1610234995/otse-kell-18-mida-otsustas-estonia-noukogu-peadirektor-ott-maateni-suhtes",
-      "summary": "Rahvusooperi ja -balleti Estonia nõukogu esimees Merilin Piipuu ja peadirektor Ott Maaten annavad esmaspäeval algusega kell 18 pressikonverentsi, kus räägivad Estonia nõukogu erakorralise koosoleku otsustest. ERR-i portaalis näeb pressikonverentsi otsepildis.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 14:33:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/02/13/3201614h6676t4.jpg"
     },
     {
       "title": "USA rünnak Kuubale tekitab Eesti poliitikutes muret julgeoleku pärast",
@@ -54,7 +131,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 17:30:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -65,7 +142,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 17:28:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934186h9d02t4.jpg"
     },
     {
@@ -76,19 +153,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 17:27:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/22/3929746h15b9t4.jpg"
-    },
-    {
-      "title": "Putin helistas Stubbile: rakett sattus Soome tehnilise rikke tõttu",
-      "link": "https://www.err.ee/1610235145/putin-helistas-stubbile-rakett-sattus-soome-tehnilise-rikke-tottu",
-      "summary": "Soome president Alexander Stubb pidas esmaspäeval telefonivestluse Venemaa presidendi Vladimir Putiniga. Putin tunnistas, et Venemaa rakett sattus Soome tehnilise rikke tõttu.",
-      "category": "Välismaailm",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 17:22:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3934201hbf06t4.jpg"
     },
     {
       "title": "Tänavu alustatud sõiduki kustutamine võib jätkuda uuel aastal vana riigilõivuga",
@@ -98,7 +164,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 17:09:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/11/24/3893962h7839t4.jpg"
     },
     {
@@ -109,7 +175,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 16:43:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934177hca20t4.jpg"
     },
     {
@@ -120,7 +186,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 05:46:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933505hd9fat4.jpg"
     },
     {
@@ -131,7 +197,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 16:16:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934123h2287t4.webp"
     },
     {
@@ -142,7 +208,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 16:14:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934159haba4t4.jpg"
     },
     {
@@ -153,7 +219,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 16:08:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/11/3914749h48d4t4.jpg"
     },
     {
@@ -164,7 +230,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:56:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934144h4994t4.png"
     },
     {
@@ -175,7 +241,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:55:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934135h9bfet4.webp"
     },
     {
@@ -186,7 +252,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:35:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -197,7 +263,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:21:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934132h6849t4.jpg"
     },
     {
@@ -208,7 +274,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:20:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -219,7 +285,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:18:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934111h06e3t4.jpg"
     },
     {
@@ -230,7 +296,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:13:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934117h8cc5t4.jpg"
     },
     {
@@ -241,7 +307,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:12:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/05/06/3519685hb3e5t4.jpg"
     },
     {
@@ -252,7 +318,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:04:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934114hb76ct4.jpg"
     },
     {
@@ -263,7 +329,7 @@
       "scope": "tartu",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 15:03:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/27/3933394hddddt4.jpg"
     },
     {
@@ -274,7 +340,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:41:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934099h5b66t4.jpg"
     },
     {
@@ -285,7 +351,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:40:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -296,7 +362,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:24:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934096ha7c1t4.jpg"
     },
     {
@@ -307,7 +373,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:20:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -318,7 +384,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 14:09:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934084h0ecft4.jpg"
     },
     {
@@ -329,7 +395,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:58:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3934042h9cbct4.jpg"
     },
     {
@@ -340,7 +406,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:33:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/04/01/3286101h55a3t4.jpg"
     },
     {
@@ -351,7 +417,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 13:23:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933994h2409t4.jpg"
     },
     {
@@ -362,7 +428,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:54:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933973hdf8at4.jpg"
     },
     {
@@ -373,7 +439,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:50:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -384,7 +450,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:49:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933946h5cfdt4.jpg"
     },
     {
@@ -395,7 +461,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:20:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/05/21/3591226h3f27t4.jpg"
     },
     {
@@ -406,7 +472,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:15:01 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": ""
     },
     {
@@ -417,7 +483,7 @@
       "scope": "tartu",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:08:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933928hc14ct4.jpg"
     },
     {
@@ -428,7 +494,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 12:07:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933904h1383t4.jpg"
     },
     {
@@ -439,7 +505,7 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:54:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933910h10e2t4.jpg"
     },
     {
@@ -450,19 +516,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:32:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/12/28/3933838h9b84t4.jpg"
-    },
-    {
-      "title": "Mihkelson rünnakust Kuubale: mis takistab Venemaal midagi sarnast tegemast?",
-      "link": "https://www.err.ee/1610234812/mihkelson-runnakust-kuubale-mis-takistab-venemaal-midagi-sarnast-tegemast",
-      "summary": "Riigikogu väliskomisjoni esimees Marko Mihkelson (RE) ütles, et Ameerika Ühendriikide rünnak Kuuba vastu võib panna ka autoritaarseid riike, nagu Venemaa ja Hiina oma piire nihutama.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 11:30:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/01/05/3144976h8d29t4.jpg"
     },
     {
       "title": "Karuksi kuukommentaar: hüva spordiaasta, Eesti Ringhäälingu juubeliaasta",
@@ -472,8 +527,19 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 11:30:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/10/08/3835306had65t4.jpg"
+    },
+    {
+      "title": "Mihkelson rünnakust Kuubale: mis takistab Venemaal midagi sarnast tegemast?",
+      "link": "https://www.err.ee/1610234812/mihkelson-runnakust-kuubale-mis-takistab-venemaal-midagi-sarnast-tegemast",
+      "summary": "Riigikogu väliskomisjoni esimees Marko Mihkelson (RE) ütles, et Ameerika Ühendriikide rünnak Kuuba vastu võib panna ka autoritaarseid riike, nagu Venemaa ja Hiina oma piire nihutama.",
+      "category": "Varia",
+      "scope": "eesti",
+      "source": "ERR",
+      "published_raw": "Mon, 28 Dec 2026 11:30:00 +0200",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
+      "image": "https://s.err.ee/photo/crop/2026/01/05/3144976h8d29t4.jpg"
     },
     {
       "title": "VIDEO | Fenerbahce ja Galatasaray fännid panid põranda põlema",
@@ -483,74 +549,8 @@
       "scope": "eesti",
       "source": "ERR",
       "published_raw": "Mon, 28 Dec 2026 10:54:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
+      "published_at": "2026-12-28T20:32:52.362225+02:00",
       "image": "https://s.err.ee/photo/crop/2026/09/01/3789814h6100t4.jpg"
-    },
-    {
-      "title": "Sotsioloog: teavituskampaania mõju on raske hinnata, ent ära neid ei jätaks",
-      "link": "https://novaator.err.ee/1610231659/sotsioloog-teavituskampaania-moju-on-raske-hinnata-ent-ara-neid-ei-jataks",
-      "summary": "Kui uurida, mis üldse on tasuv sotsiaalkampaania, siis tunnistab ka sotsioloog Triin Vihalemm, et jääb täpse vastuse võlgu. Samas leiab ta, et päris ära jätta neid ei tohiks.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 10:52:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/21/3929446h88e6t4.jpg"
-    },
-    {
-      "title": "Manchester United teenis Rashfordi tabamuse toel võidulisa",
-      "link": "https://sport.err.ee/1610234794/manchester-united-teenis-rashfordi-tabamuse-toel-voidulisa",
-      "summary": "Manchester Unitedi jalgpalliklubi ronis Inglismaa kõrgliigas väljalangemistsoonist välja, alistades kodupubliku ees Nottingham Foresti 2:0.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 10:22:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933556he1b1t4.jpg"
-    },
-    {
-      "title": "Reet Hiiemäe: pühapaik annab ka linlasele hingepidet ja loob identiteeti",
-      "link": "https://eeter.err.ee/1610234722/reet-hiiemae-puhapaik-annab-ka-linlasele-hingepidet-ja-loob-identiteeti",
-      "summary": "Folklorist ja Eesti Kirjandusmuuseumi vanemteadur Reet Hiiemäe rääkis \"Vikerhommikus\", et ka kaasaegsed inimesed mõtisklevad hinge üle ning võivad tunda sidet ka kaugete pühapaikadega, mida tingimata ise ei külastatagi.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 10:19:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2023/12/30/2199835h4bc3t4.jpg"
-    },
-    {
-      "title": "Sada uut kosmilist kaja paljastasid mustade aukude kirju mineviku",
-      "link": "https://novaator.err.ee/1610234896/sada-uut-kosmilist-kaja-paljastasid-mustade-aukude-kirju-mineviku",
-      "summary": "Rahvusvaheline töörühm kirjeldab oma uues GWTC-6.0 kataloogis sadat uut võimalikku gravitatsioonilainet, mis kasvatas kümne aastaga kogunenud vaatluste arvu 490-ni. Kõik 67 selgemat signaali tekkisid teadlaste hinnangul kahe musta augu kokkupõrke tulemusel.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 10:15:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2017/09/27/408394h0760t4.jpg"
-    },
-    {
-      "title": "Katrin Tomson-Johanson: narkopoliitika tuleb tuua põlu alt välja",
-      "link": "https://www.err.ee/1610234782/katrin-tomson-johanson-narkopoliitika-tuleb-tuua-polu-alt-valja",
-      "summary": "Narkootikumid hävitavad töövõimelist maksumaksjat ja kõige tavalisemast perest noori, kirjutab Katrin Tomson-Johanson.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 10:07:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933574hc79bt4.jpg"
-    },
-    {
-      "title": "Golden State teenis napi võidu, aga Curry vigastas põlve",
-      "link": "https://sport.err.ee/1610234776/golden-state-teenis-napi-voidu-aga-curry-vigastas-polve",
-      "summary": "Golden State Warriors lõpetas korvpalliliigas NBA oma kolmemängulise kaotusteseeria, kuid tähtmängija Stephen Curry vigastas põlve. Läänekonverentsi liider San Antonio jätkas oma võimsat hooaega, võidu teenis ka teisel kohal olev Los Angeles Lakers.",
-      "category": "Varia",
-      "scope": "eesti",
-      "source": "ERR",
-      "published_raw": "Mon, 28 Dec 2026 09:48:00 +0200",
-      "published_at": "2026-12-28T18:38:46.733896+02:00",
-      "image": "https://s.err.ee/photo/crop/2026/12/28/3933544h418ct4.jpg"
     },
     {
       "title": "Tartu jõululinn",
@@ -560,7 +560,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/886843038_1590258723129580_3376679451809166947_n.jpg"
     },
     {
@@ -571,7 +571,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/tartukunstimaja_aastanaitus_fb_1920x1005.jpg"
     },
     {
@@ -582,7 +582,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/33289/1920x1080_koduleht-UUS-1360x765.jpg"
     },
     {
@@ -593,7 +593,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-06/ek_630x360_aastalopp_tko.jpg"
     },
     {
@@ -604,7 +604,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/aastavahetus-tartus.jpg"
     },
     {
@@ -615,7 +615,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-11/talvine-linnalaager-2026.jpg"
     },
     {
@@ -626,30 +626,8 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/703/1920x1080_koduleht-1360x765.jpg"
-    },
-    {
-      "title": "Kinokunsti 131. sünnipäev ja F. W Murnau \"Faust\"",
-      "link": "https://kultuuriaken.tartu.ee/et/syndmus/kinokunsti-131-sunnipaev-ja-f-w-murnau-faust?event=219300",
-      "summary": "Syndmus Tartus - Kultuuriaken",
-      "category": "Üritused",
-      "scope": "tartu",
-      "source": "Kultuuriaken",
-      "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
-      "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/67473/faust_poster.jpg"
-    },
-    {
-      "title": "Lepatriinude jõulud",
-      "link": "https://kultuuriaken.tartu.ee/et/syndmus/lepatriinude-joulud-2?event=219807",
-      "summary": "Syndmus Tartus - Kultuuriaken",
-      "category": "Üritused",
-      "scope": "tartu",
-      "source": "Kultuuriaken",
-      "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
-      "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/61653/lepatriinude-joulud.jpg"
     },
     {
       "title": "Silva",
@@ -659,7 +637,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/vanemuine/23084/1920x1080_koduleht-9-1360x765.jpg"
     },
     {
@@ -670,30 +648,8 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-07/abba-1080.jpg"
-    },
-    {
-      "title": "Ines - Jõuluajakontsert \"Kus kulgeb kuu\"",
-      "link": "https://kultuuriaken.tartu.ee/et/syndmus/ines-jouluajakontsert-kus-kulgeb-kuu?event=217249",
-      "summary": "Syndmus Tartus - Kultuuriaken",
-      "category": "Üritused",
-      "scope": "tartu",
-      "source": "Kultuuriaken",
-      "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
-      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-10/ines-1080.jpg"
-    },
-    {
-      "title": "Big Wolf Company x Tartu Uus Teater: Valgusaed",
-      "link": "https://kultuuriaken.tartu.ee/et/syndmus/big-wolf-company-x-tartu-uus-teater-valgusaed-0?event=220107",
-      "summary": "Syndmus Tartus - Kultuuriaken",
-      "category": "Üritused",
-      "scope": "tartu",
-      "source": "Kultuuriaken",
-      "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
-      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/banner.uus_.jpg"
     },
     {
       "title": "Sa võid näha kõike",
@@ -703,7 +659,7 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/66528/4cdIi901D3U2VWKKHNosCA45nXIDAb-metaS1BEX1lDU0VfMTA4MHgxOTIwX1N0b3J5LmpwZw%3D%3D-.jpg"
     },
     {
@@ -714,17 +670,61 @@
       "scope": "tartu",
       "source": "Kultuuriaken",
       "published_raw": "",
-      "published_at": "2026-12-28T18:38:50.768438+02:00",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
       "image": "https://kultuuriaken.tartu.ee/sites/default/files/api/elektriteater/66460/eQx6Kgdjhadn0R0axlts0tZ0MMBRZ1-metaS1BELUNsdWItS2lkXzI1OTJ4Mzg0MC5qcGc%3D-.jpg"
+    },
+    {
+      "title": "Jõuluaja jumalateenistused",
+      "link": "https://kultuuriaken.tartu.ee/et/syndmus/jouluaja-jumalateenistused?event=220064",
+      "summary": "Syndmus Tartus - Kultuuriaken",
+      "category": "Üritused",
+      "scope": "tartu",
+      "source": "Kultuuriaken",
+      "published_raw": "",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/jouluaeg_ekraan.png"
+    },
+    {
+      "title": "Inimene-objekt-ruum: suhestumise praktikad",
+      "link": "https://kultuuriaken.tartu.ee/et/syndmus/inimene-objekt-ruum-suhestumise-praktikad?event=220009",
+      "summary": "Syndmus Tartus - Kultuuriaken",
+      "category": "Üritused",
+      "scope": "tartu",
+      "source": "Kultuuriaken",
+      "published_raw": "",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/inimene-objekt-ruum-v1_fb-07.jpg"
+    },
+    {
+      "title": "MATERJAL POLE SÜÜDI. Kõrgema Kunstikooli Pallas nahadisaini osakonna näitus",
+      "link": "https://kultuuriaken.tartu.ee/et/syndmus/materjal-pole-suudi-korgema-kunstikooli-pallas-nahadisaini-osakonna-naitus?event=220013",
+      "summary": "Syndmus Tartus - Kultuuriaken",
+      "category": "Üritused",
+      "scope": "tartu",
+      "source": "Kultuuriaken",
+      "published_raw": "",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/materjal-pole-syydi-fb.jpg"
+    },
+    {
+      "title": "Mosaiik ei mossita. Pallase üliõpilaste mosaiigitööde näitus",
+      "link": "https://kultuuriaken.tartu.ee/et/syndmus/mosaiik-ei-mossita-pallase-uliopilaste-mosaiigitoode-naitus?event=220017",
+      "summary": "Syndmus Tartus - Kultuuriaken",
+      "category": "Üritused",
+      "scope": "tartu",
+      "source": "Kultuuriaken",
+      "published_raw": "",
+      "published_at": "2026-12-28T20:32:57.203784+02:00",
+      "image": "https://kultuuriaken.tartu.ee/sites/default/files/2026-12/mosaiik-ei-mossita.png"
     }
   ],
   "digest": {
     "highlights": [
-      "Unibet Arena tegevjuht: paneb nördima, et riigil ega linnal ei ole huvi multihalli vastu",
-      "Päevakaja (28.12.2026 18:00:00)",
+      "Ülle Madise: Eestis ja maailmas on saanud moeks hakata õige hõlma",
+      "Aigro pääses Nelja hüppemäe turneel lõppvõistlusele",
       "USA andis Kuubale õhulöögi",
-      "Otse kell 18: mida otsustas Estonia nõukogu peadirektor Ott Maateni suhtes?",
-      "USA rünnak Kuubale tekitab Eesti poliitikutes muret julgeoleku pärast"
+      "Ott Maateni umbusaldamine Estonia nõukogus läks läbi",
+      "Nelja hüppemäe turnee esimene võit kuulus norralannale"
     ],
     "regional_overview": "Viimaste paevade olulisemad Eesti ja Tartu teemad uhes vaates."
   },
@@ -735,15 +735,15 @@
     "diisel": "--",
     "unit": "€/l",
     "source": "Circle K · Tartu",
-    "updated_at": "28.12.2026 18:39"
+    "updated_at": "28.12.2026 20:33"
   },
   "electricity_price": {
     "region": "Eesti (NP)",
-    "price_mwh": 29.99,
-    "price_kwh": 0.03,
-    "price_senti_kwh": 3.0,
+    "price_mwh": 26.29,
+    "price_kwh": 0.0263,
+    "price_senti_kwh": 2.63,
     "unit": "EUR/MWh",
     "source": "Elering / Nord Pool",
-    "updated_at": "28.12.2026 18:39"
+    "updated_at": "28.12.2026 20:33"
   }
 }
